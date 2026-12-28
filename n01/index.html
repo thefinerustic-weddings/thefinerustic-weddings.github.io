@@ -537,6 +537,208 @@ html[data-tone="bw"] .fv-frame::after{opacity:0;}
   padding:10px 18px;border-radius:999px;background:var(--espresso);color:var(--ivory);box-shadow:0 10px 26px -10px rgba(0,0,0,.5);
   font-family:'Jost',var(--cjk);font-size:11px;font-weight:500;letter-spacing:.06em;transition:opacity .3s ease, transform .3s var(--ease);max-width:88vw;text-align:center;}
 .toast.is-on{opacity:1;transform:translate(-50%,0);}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   TYPOGRAPHY UNIFICATION — Invitation N° 01 · Ivory Chantilly (2026-12-28)
+   Golden reference: N° 02 Blush Pearl (Pinyon Script · Marcellus · Jost)
+   ① Pinyon Script — couple names only (hero · gatefold doors · vellum · seal · footer)
+   ② Marcellus — section, card, menu and venue titles
+   ③ Jost 400–500 — body copy 15–16px, lh 1.38 (KO 1.40 · JA/ZH 1.42), gaps 13–25px
+   ④ Jost 600 — micro / course labels, ALL CAPS, deep antique bronze
+   ⑤ Ink: #241F1A (15.5:1 on ivory) · #43392F (≈9.5:1) · #665A4B (≈6.3:1) · #6E5630 (≈6.6:1)
+   Palette, artwork, layout, scratch medallion and all six languages are unchanged.
+   ═══════════════════════════════════════════════════════════════════════════ */
+@font-face{font-family:'Marcellus';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/Marcellus-subset.woff2') format('woff2');}
+@font-face{font-family:'Pinyon Script';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/PinyonScript-subset.woff2') format('woff2');}
+
+:root{
+  --f-display:'Marcellus',var(--cjk);
+  --f-script:'Pinyon Script','Marcellus',var(--cjk);
+  --f-ui:'Jost',var(--cjk);
+  --lh-body:1.38;
+  --ink:#241F1A;
+  --ink-2:#43392F;
+  --muted:#665A4B;
+  --champ-deep:#6E5630;
+  --accent:#6E5630;
+  --foot-ink:#EFE7D9;
+  --foot-ink-2:#CFC5B2;
+}
+html[lang="ko"]{--lh-body:1.40;}
+html[lang="ja"],html[lang="zh-Hans"]{--lh-body:1.42;}
+
+body{font-family:var(--f-ui);font-size:16px;line-height:var(--lh-body);color:var(--ink-2);overflow-wrap:break-word;}
+html[lang="ko"] p,html[lang="ko"] li,html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,html[lang="ko"] button,html[lang="ko"] label,html[lang="ko"] legend,html[lang="ko"] span{word-break:keep-all;}
+html[lang="ja"] p,html[lang="ja"] li,html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ja"] h3{letter-spacing:.02em;}
+html[lang="zh-Hans"] p,html[lang="zh-Hans"] li,html[lang="zh-Hans"] h1,html[lang="zh-Hans"] h2,html[lang="zh-Hans"] h3{letter-spacing:.03em;}
+
+/* ── micro labels — Jost 600, ALL CAPS, point colour ─────────────────── */
+.eyebrow{font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--champ-deep);line-height:1.35;}
+html[lang="ko"] .eyebrow,html[lang="ja"] .eyebrow,html[lang="zh-Hans"] .eyebrow{letter-spacing:.12em;}
+.hero-head .eyebrow{color:var(--champ-deep);}
+.lead{font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,4vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;margin-top:14px;}
+
+/* ── titles — Marcellus ──────────────────────────────────────────────── */
+.h2{font-family:var(--f-display);font-weight:400;font-size:clamp(30px,8.4vw,46px);line-height:1.16;letter-spacing:.004em;color:var(--ink);text-wrap:balance;}
+.h2 em{font-style:normal;font-weight:400;color:var(--champ-deep);}
+.gf-collection{font-family:var(--f-display);font-style:normal;font-size:14px;letter-spacing:.12em;color:var(--champ-deep);line-height:1.4;}
+.hero-collection{font-family:var(--f-display);font-style:normal;font-size:14px;letter-spacing:.12em;color:var(--champ-deep);line-height:1.4;}
+
+/* ── Gatefold opening ────────────────────────────────────────────────── */
+.gf-door--l .gf-doortag,.gf-door--r .gf-doortag{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.22em;color:var(--champ-deep);line-height:1.4;}
+.gf-name{font-family:var(--f-script);font-style:normal;font-weight:400;font-size:clamp(32px,9.2vw,40px);line-height:1.05;letter-spacing:0;color:var(--ink);}
+.gf-amp{font-family:var(--f-display);font-style:normal;font-size:22px;color:var(--champ-deep);}
+.gf-year{font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.22em;}
+.gf-hint{font-family:var(--f-ui);font-weight:500;font-size:13px;letter-spacing:.02em;text-transform:none;color:var(--ink-2);line-height:1.4;}
+.gf-open{font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);}
+.gf-skip{font-family:var(--f-ui);font-weight:500;font-size:12.5px;letter-spacing:.04em;text-transform:none;color:var(--muted);}
+.gf-brand{font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.16em;color:var(--muted);opacity:.9;}
+.lang-btn{font-family:var(--f-ui);font-size:11.5px;min-width:29px;height:26px;padding:0 6px;letter-spacing:.02em;color:var(--ink-2);}
+.lang-switch--env .lang-btn{min-width:32px;height:30px;font-size:12px;letter-spacing:.02em;}
+.topbar .lang-btn{min-width:22px;height:24px;font-size:11.5px;padding:0 2px;}
+
+/* ── Top bar ─────────────────────────────────────────────────────────── */
+.mono-mark{font-family:var(--f-display);font-style:normal;font-size:11.5px;letter-spacing:.02em;width:30px;height:26px;}
+.mono-text{font-family:var(--f-display);font-weight:400;font-size:11.5px;letter-spacing:.05em;line-height:1.25;color:var(--ink);}
+.mono-text i{font-style:normal;font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.02em;color:var(--champ-deep);}
+.topbar-right{gap:6px;}
+.top-rsvp{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.04em;}
+
+/* ── Hero ────────────────────────────────────────────────────────────── */
+.hero-invite{font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--champ-deep);}
+.names{margin:6px 0 10px;font-family:var(--f-script);font-weight:400;line-height:1.02;letter-spacing:0;color:var(--ink);}
+.names .name{font-family:var(--f-script);font-weight:400;font-size:clamp(60px,18vw,92px);line-height:1.02;letter-spacing:0;}
+.names .amp{font-family:var(--f-display);font-style:normal;font-weight:400;font-size:clamp(20px,5.4vw,24px);line-height:1;margin:0 0 2px;color:var(--champ-deep);}
+.hero-date{font-family:var(--f-display);font-size:clamp(16px,4.4vw,19px);font-weight:400;letter-spacing:.035em;text-transform:none;line-height:1.35;color:var(--ink);margin-top:2px;}
+.hero-place{margin:8px auto 0;max-width:34em;font-family:var(--f-ui);font-size:15px;font-weight:500;letter-spacing:.012em;text-transform:none;color:var(--ink-2);line-height:1.42;text-wrap:balance;}
+.hero-place .hp-dot{margin:0 .5em;color:var(--champ-deep);}
+@media (max-width:640px){.hero-place .hp-a,.hero-place .hp-b{display:block}.hero-place .hp-dot{display:none}}
+.scroll-cue span{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.18em;color:var(--muted);}
+
+/* ── Scratch medallion ───────────────────────────────────────────────── */
+.su-mono{font-family:var(--f-script);font-size:clamp(17px,4.8vw,20px);font-weight:400;letter-spacing:.01em;color:var(--champ-deep);line-height:1.15;}
+.su-date{font-family:var(--f-display);font-weight:400;font-size:clamp(26px,7.4vw,32px);letter-spacing:.04em;line-height:1.08;}
+.su-sub{font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.015em;text-transform:none;line-height:1.35;color:var(--ink-2);}
+.scratch-hint{font-family:var(--f-ui);font-style:normal;font-weight:500;font-size:clamp(15.5px,4.2vw,17px);line-height:1.4;color:var(--ink);text-wrap:balance;}
+.scratch-skip{font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.08em;color:var(--champ-deep);}
+.scratch-done{font-family:var(--f-ui);font-style:normal;font-weight:500;font-size:15.5px;line-height:var(--lh-body);color:var(--accent);text-wrap:balance;}
+.cal-keep-btn{font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.12em;min-height:46px;}
+.cal-keep-btn .chev{font-size:11.5px;}
+.cal-item{font-family:var(--f-ui);font-weight:500;font-size:14px;letter-spacing:.01em;}
+
+/* ── Countdown · espresso ledger ─────────────────────────────────────── */
+.countdown .eyebrow{color:var(--champ-2);letter-spacing:.18em;}
+.cd-num{font-family:var(--f-display);font-weight:400;font-size:clamp(32px,9.6vw,40px);letter-spacing:.02em;}
+.cd-lab{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.16em;color:var(--champ-2);}
+.cd-date{font-family:var(--f-ui);font-style:normal;font-weight:500;font-size:14.5px;letter-spacing:.01em;color:#E8DFCF;line-height:1.4;text-wrap:balance;}
+
+/* ── The invitation · vellum wording ─────────────────────────────────── */
+.inv-lead{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.18em;color:var(--champ-deep);}
+.inv-name{font-family:var(--f-script);font-weight:400;font-size:clamp(30px,8.6vw,36px);line-height:1.16;letter-spacing:0;color:var(--ink);text-wrap:balance;}
+.inv-and{font-family:var(--f-display);font-style:normal;font-size:17px;color:var(--champ-deep);margin:2px 0;}
+.inv-body{font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,4vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;max-width:17em;}
+.inv-date{font-family:var(--f-ui);font-weight:500;font-size:14px;letter-spacing:.01em;text-transform:none;line-height:1.5;color:var(--ink);text-wrap:balance;}
+.inv-time{font-family:var(--f-ui);font-weight:400;font-size:14px;letter-spacing:.01em;text-transform:none;line-height:1.5;color:var(--ink-2);text-wrap:balance;}
+.inv-place{font-family:var(--f-display);font-style:normal;font-size:16px;line-height:1.45;letter-spacing:.015em;color:var(--champ-deep);text-wrap:balance;}
+.inv-note{margin:20px 4px 0;font-family:var(--f-ui);font-style:normal;font-size:clamp(15px,4vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;}
+.inv-sign{margin:18px 0 0;font-family:var(--f-display);font-weight:400;font-size:15px;letter-spacing:.02em;text-transform:none;color:var(--ink);}
+
+/* ── Our story ───────────────────────────────────────────────────────── */
+.story-p{font-size:clamp(15px,4vw,16px);line-height:var(--lh-body);text-wrap:pretty;margin-top:0;}
+html[lang="ko"] .story-p{text-wrap:pretty;}
+html[lang="ko"] .scrap{grid-template-columns:minmax(0,1fr) 100px;}
+.story-ms li{grid-template-columns:66px minmax(0,1fr);}
+.ms-yr{font-family:var(--f-display);font-style:normal;font-size:22px;color:var(--champ-deep);white-space:nowrap;}
+.ms-title{font-family:var(--f-display);font-weight:400;font-size:clamp(18px,4.9vw,20px);line-height:1.22;color:var(--ink);text-wrap:balance;}
+.ms-line{margin-top:6px;font-family:var(--f-ui);font-weight:400;font-size:clamp(14.5px,3.9vw,15.5px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;}
+.booth-cap{font-family:var(--f-ui);font-style:normal;font-weight:500;font-size:11.5px;line-height:1.4;letter-spacing:.015em;color:var(--muted);text-wrap:balance;}
+
+/* ── Venue ───────────────────────────────────────────────────────────── */
+.venue-sub{margin-top:14px;font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,4vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:balance;}
+.venue-plate figcaption{font-family:var(--f-ui);font-style:normal;font-weight:500;font-size:11.5px;line-height:1.4;letter-spacing:.015em;color:var(--muted);text-wrap:balance;}
+.badge{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.14em;color:var(--champ-deep);padding:5px 11px;line-height:1.4;}
+.venue-name{font-family:var(--f-display);font-weight:400;font-size:clamp(24px,6.6vw,30px);line-height:1.2;text-wrap:balance;}
+.venue-addr{margin-top:10px;font-family:var(--f-ui);font-weight:500;font-size:clamp(15px,4vw,16px);letter-spacing:.005em;text-transform:none;line-height:var(--lh-body);color:var(--ink);text-wrap:balance;}
+.venue-note{margin-top:14px;font-family:var(--f-ui);font-weight:400;font-size:clamp(14.5px,3.9vw,15.5px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;max-width:30em;}
+.btn-line{font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.1em;min-height:44px;padding:12px 22px;}
+
+/* ── The day · scalloped menu card (course label → dish title → note) ── */
+.menu-wrap{width:min(100%,336px);}
+.menu-content{padding:11% 17% 9% 19%;}
+.menu-kicker{margin:0 0 6px;font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.18em;color:var(--champ-deep);line-height:1.35;}
+.menu-list{display:flex;flex-direction:column;gap:0;}
+.menu-list li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1px;padding:9px 0 8px;border-bottom:1px dashed rgba(110,86,48,.5);}
+.menu-list li:last-child{border-bottom:0;padding-bottom:2px;}
+.ml-time{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--champ-deep);line-height:1.35;}
+.ml-name{font-family:var(--f-display);font-weight:400;font-size:clamp(16.5px,4.5vw,18px);line-height:1.22;letter-spacing:.006em;color:var(--ink);text-wrap:balance;}
+.ml-desc{margin-top:3px;font-family:var(--f-ui);font-weight:400;font-size:clamp(14.2px,3.8vw,15.4px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:balance;}
+.cal-btn{font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.12em;min-height:46px;}
+
+/* ── Dress code ──────────────────────────────────────────────────────── */
+.dress-note{margin-top:20px;font-family:var(--f-ui);font-style:normal;font-size:clamp(15px,3.95vw,16px);line-height:var(--lh-body);color:var(--ink-2);text-wrap:balance;}
+.palette{gap:4px;}
+.sw-name{margin-top:8px;font-family:var(--f-display);font-weight:400;font-size:11.5px;letter-spacing:0;text-transform:none;line-height:1.3;color:var(--ink);text-wrap:balance;overflow-wrap:normal;word-break:normal;hyphens:none;}
+
+/* ── Where to stay ───────────────────────────────────────────────────── */
+.stay-sub{margin-top:14px;font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,3.95vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:balance;}
+.stay-num{font-family:var(--f-display);font-style:normal;font-size:30px;color:var(--champ-deep);}
+.stay-name{font-family:var(--f-display);font-weight:400;font-size:clamp(22px,6vw,26px);line-height:1.2;text-wrap:balance;}
+.stay-meta{margin-top:8px;font-family:var(--f-ui);font-weight:500;font-size:13px;letter-spacing:.015em;text-transform:none;line-height:1.4;color:var(--champ-deep);text-wrap:balance;}
+.stay-note{margin:14px 0 14px;font-family:var(--f-ui);font-weight:400;font-size:clamp(14.5px,3.9vw,15.5px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;}
+.stay-link{font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.1em;padding-bottom:4px;}
+
+/* ── FAQ ─────────────────────────────────────────────────────────────── */
+.faq-figure figcaption{font-family:var(--f-ui);font-style:normal;font-weight:500;font-size:11.5px;line-height:1.4;letter-spacing:.015em;color:var(--muted);text-wrap:balance;}
+.faq-q{padding:17px 2px;font-family:var(--f-display);font-weight:400;font-size:clamp(18.5px,4.9vw,21px);line-height:1.3;color:var(--ink);}
+.q-text{text-wrap:balance;}
+.faq-num{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.1em;color:var(--champ-deep);}
+.faq-a{padding:0 2px 22px 27px;}
+.faq-a p{font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,3.95vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;}
+
+/* ── RSVP ────────────────────────────────────────────────────────────── */
+.rsvp-sub{margin-top:12px;font-family:var(--f-ui);font-weight:500;font-size:14px;letter-spacing:.01em;text-transform:none;color:var(--ink-2);}
+.demo-pill{margin-bottom:18px;font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.01em;line-height:1.4;color:var(--ink-2);text-wrap:balance;}
+.label{margin-bottom:6px;font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.12em;color:var(--champ-deep);line-height:1.4;}
+.input{padding:11px 13px;font-family:var(--f-ui);font-weight:400;font-size:16px;line-height:1.4;letter-spacing:.005em;color:var(--ink);}
+.input::placeholder{color:#7A6E5E;opacity:1;}
+.field-err{font-family:var(--f-ui);font-size:12px;line-height:1.45;color:#8F3A22;}
+.attend-btn{font-family:var(--f-ui);font-weight:500;font-size:13px;letter-spacing:.02em;min-height:46px;}
+.step-val{font-family:var(--f-display);font-size:24px;}
+.btn-primary{font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.14em;min-height:48px;}
+.thanks-title{font-family:var(--f-display);font-weight:400;font-size:clamp(24px,6.4vw,27px);line-height:1.2;text-wrap:balance;}
+.thanks-msg{margin-top:10px;font-family:var(--f-ui);font-style:normal;font-size:15.5px;line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:balance;}
+.thanks-sum{margin-top:14px;font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.02em;text-transform:none;color:var(--champ-deep);line-height:1.4;}
+.thanks-demo{font-family:var(--f-ui);font-weight:400;font-size:12px;letter-spacing:.01em;color:var(--muted);}
+.link-btn{font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.1em;}
+
+/* ── Signature collections ───────────────────────────────────────────── */
+.col-note{margin-top:14px;font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,3.95vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;}
+.col-no{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.14em;color:var(--champ-deep);}
+.col-name{font-family:var(--f-display);font-weight:400;font-size:clamp(17px,4.6vw,19px);line-height:1.2;text-wrap:balance;}
+.col-live{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.06em;padding:4px 9px;}
+
+/* ── Footer · espresso ───────────────────────────────────────────────── */
+.foot-mono{font-family:var(--f-script);font-weight:400;font-size:clamp(34px,9.4vw,42px);letter-spacing:.01em;line-height:1.1;color:#FBF6EC;}
+.foot-mono i{font-family:var(--f-display);font-style:normal;color:var(--champ-2);font-size:.72em;vertical-align:.06em;}
+.footer-date{margin-top:8px;font-family:var(--f-ui);font-weight:500;font-size:13px;letter-spacing:.02em;text-transform:none;color:var(--champ-2);line-height:1.4;}
+.footer-replay{font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.1em;color:#F5EFE4;}
+.tone-label{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.16em;color:var(--champ-2);}
+.tone-btn{font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.02em;text-transform:none;min-height:30px;padding:7px 12px;color:#D8CEBB;}
+.tone-note{margin-top:12px;font-family:var(--f-ui);font-weight:400;font-size:12.5px;line-height:1.5;letter-spacing:.01em;color:var(--foot-ink-2);text-wrap:balance;}
+.footer-credit{margin-top:30px;max-width:340px;font-family:var(--f-ui);font-style:normal;font-weight:400;font-size:12.5px;line-height:1.5;letter-spacing:.01em;color:var(--foot-ink-2);text-wrap:balance;}
+.footer-demo{margin-top:12px;max-width:340px;font-family:var(--f-ui);font-weight:400;font-size:12.5px;line-height:1.5;letter-spacing:.01em;color:var(--foot-ink-2);text-wrap:balance;}
+.footer-mail{margin-top:24px;font-size:12.5px;}
+.footer-mail a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 30px;border-radius:999px;border:1px solid rgba(228,213,184,.8);background:rgba(255,253,249,.10);font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#F5EFE4;text-decoration:none;line-height:1.2;box-shadow:0 14px 24px -20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12);transition:background .25s,color .25s,border-color .25s,transform .25s;}
+.footer-mail a::after{content:'↗';font-size:12px;font-weight:500;letter-spacing:0;transform:translateY(-.08em);}
+.footer-mail a:hover,.footer-mail a:focus-visible{background:var(--champ-2);border-color:var(--champ-2);color:var(--espresso);transform:translateY(-1px);}
+.footer-mail a:focus-visible{outline:2px solid var(--champ-2);outline-offset:3px;}
+html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans"] .footer-mail a{letter-spacing:.08em;}
+.footer-top{margin-top:22px;font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.1em;color:#D8CEBB;}
+.footer-top:hover{color:#F5EFE4;}
+
+.toast{font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.01em;}
+.demo-wm{font-family:var(--f-ui);font-size:11.5px;letter-spacing:.22em;color:rgba(43,37,32,.32);}
+
 </style>
 </head>
 <body>
@@ -1017,7 +1219,7 @@ html[data-tone="bw"] .fv-frame::after{opacity:0;}
 
     <p class="footer-credit" data-i18n="footer_credit">Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com</p>
     <p class="footer-demo" data-i18n="footer_demo">Demo invitation · Claire &amp; Thomas are fictional · Venue, address and hotels are samples.</p>
-    <p class="footer-mail"><a href="mailto:thefinerustic@gmail.com">thefinerustic@gmail.com</a></p>
+    <p class="footer-mail"><a href="mailto:thefinerustic@gmail.com" data-i18n="footer_inquiries">Inquiries</a></p>
     <a class="footer-top" href="#top" data-i18n="footer_top">Back to top</a>
   </footer>
 </div>
@@ -1159,7 +1361,7 @@ var CONFIG = {
       tone_label: 'Photo tone', tone_natural: 'Natural', tone_warm: 'Editorial Warm', tone_bw: 'Classic B&W',
       tone_note: 'Every couple photo is graded the same gentle, skin-safe way. Pick the finish that suits your photos.',
       footer_replay: 'Replay the gatefold', footer_demo: 'Demo invitation · Claire & Thomas are fictional · Venue, address and hotels are samples.',
-      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_top: 'Back to top',
+      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: 'Inquiries', footer_top: 'Back to top',
       reveal_eyebrow: 'Reserved for you', reveal_title_a: 'A Date Held Beneath', reveal_title_b: 'Pearl & Gold',
       reveal_hint: 'Trace the pearl leaf to find our day', reveal_skip: 'Lift gently to view',
       reveal_revealed: 'Pressed softly into memory — we await you.',
@@ -1241,7 +1443,7 @@ var CONFIG = {
       tone_label: '사진 톤', tone_natural: '내추럴', tone_warm: '에디토리얼 웜', tone_bw: '클래식 흑백',
       tone_note: '모든 커플 사진에는 피부톤을 해치지 않는 같은 방식의 그레이딩을 적용했어요. 사진에 어울리는 톤을 골라 보세요.',
       footer_replay: '게이트폴드 다시 열기', footer_demo: '데모 초대장 · Claire & Thomas는 가상 인물 · 장소·주소·숙소는 샘플입니다.',
-      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_top: '맨 위로',
+      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: '문의', footer_top: '맨 위로',
       reveal_eyebrow: '오직 여러분을 위해', reveal_title_a: '진주와 금빛 아래', reveal_title_b: '감춰진 날',
       reveal_hint: '진주빛 금박을 따라 두 사람의 날을 열어 주세요', reveal_skip: '살며시 들어 올려 보기',
       reveal_revealed: '마음에 조용히 새긴 날 — 그날 뵙기를 기다립니다.',
@@ -1324,7 +1526,7 @@ var CONFIG = {
       tone_label: 'Tono de la foto', tone_natural: 'Natural', tone_warm: 'Cálido editorial', tone_bw: 'Blanco y negro clásico',
       tone_note: 'Todas las fotos de la pareja reciben el mismo tratamiento suave y respetuoso con la piel. Elige el acabado que mejor vaya con tus fotos.',
       footer_replay: 'Repetir la tarjeta gatefold', footer_demo: 'Invitación de demostración · Claire y Thomas son ficticios · Lugar, dirección y hoteles son ejemplos.',
-      footer_credit: 'Invitación N° 01 — Ivory Chantilly · un concepto original de The Fine Rustic · weddings.thefinerustic.com', footer_top: 'Volver arriba',
+      footer_credit: 'Invitación N° 01 — Ivory Chantilly · un concepto original de The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: 'Consultas', footer_top: 'Volver arriba',
       reveal_eyebrow: 'Reservado para ti', reveal_title_a: 'Una fecha guardada bajo', reveal_title_b: 'perla y oro',
       reveal_hint: 'Sigue la hoja de perla para descubrir nuestro día', reveal_skip: 'Levantar con suavidad para ver',
       reveal_revealed: 'Grabado con ternura en la memoria — te esperamos.',
@@ -1407,7 +1609,7 @@ var CONFIG = {
       tone_label: 'Tonalité photo', tone_natural: 'Naturel', tone_warm: 'Chaleur éditoriale', tone_bw: 'Noir & blanc classique',
       tone_note: 'Toutes les photos du couple reçoivent le même traitement doux et respectueux de la peau. Choisissez la finition qui convient à vos photos.',
       footer_replay: 'Rejouer le pliage', footer_demo: 'Invitation de démonstration · Claire & Thomas sont fictifs · Lieu, adresse et hôtels sont des exemples.',
-      footer_credit: 'Invitation N° 01 — Ivory Chantilly · un concept original de The Fine Rustic · weddings.thefinerustic.com', footer_top: 'Retour en haut',
+      footer_credit: 'Invitation N° 01 — Ivory Chantilly · un concept original de The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: 'Renseignements', footer_top: 'Retour en haut',
       reveal_eyebrow: 'Réservé pour vous', reveal_title_a: 'Une date gardée sous', reveal_title_b: 'perle & or',
       reveal_hint: 'Suivez la feuille de nacre pour trouver notre jour', reveal_skip: 'Soulever doucement pour voir',
       reveal_revealed: 'Gravé tout en douceur dans la mémoire — nous vous attendons.',
@@ -1489,7 +1691,7 @@ var CONFIG = {
       tone_label: '写真のトーン', tone_natural: 'ナチュラル', tone_warm: 'エディトリアル ウォーム', tone_bw: 'クラシック モノクロ',
       tone_note: 'カップルの写真にはすべて、肌色を損なわない同じやさしいグレーディングを施しています。お好みの仕上がりをお選びください。',
       footer_replay: 'ゲートフォールドを再生', footer_demo: 'デモ招待状 · Claire & Thomas は架空の人物 · 会場・住所・宿はサンプルです。',
-      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_top: 'トップへ戻る',
+      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: 'お問い合わせ', footer_top: 'トップへ戻る',
       reveal_eyebrow: 'あなたのために', reveal_title_a: 'パールと金の下に', reveal_title_b: 'しまわれた日',
       reveal_hint: '真珠の箔をなぞって、二人の日を開いてください', reveal_skip: 'そっとめくって見る',
       reveal_revealed: '記憶にそっと刻んで — お会いできる日を待っています。',
@@ -1571,7 +1773,7 @@ var CONFIG = {
       tone_label: '照片色调', tone_natural: '自然', tone_warm: '杂志暖调', tone_bw: '经典黑白',
       tone_note: '所有新人照片都采用同样温和、不损肤色的调色处理。请选择最适合您照片的质感。',
       footer_replay: '重播折页请柬', footer_demo: '演示请柬 · Claire 与 Thomas 为虚构人物 · 场地、地址与酒店均为示例。',
-      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_top: '回到顶部',
+      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: '咨询', footer_top: '回到顶部',
       reveal_eyebrow: '为你留的席位', reveal_title_a: '藏在珍珠与金箔下的', reveal_title_b: '那一天',
       reveal_hint: '沿着珍珠金箔轻轻描画，找出我们的日子', reveal_skip: '轻轻揭开查看',
       reveal_revealed: '已悄然印在心上 — 我们等你。',
@@ -1614,6 +1816,17 @@ var CONFIG = {
       var k = el.getAttribute('data-i18n');
       if (d[k] != null) el.textContent = d[k];
     });
+    /* hero place — venue on line 1, region on line 2 on phones (" · " separator hidden while stacked) */
+    var hp = document.querySelector('.hero-place');
+    if (hp) {
+      var hv = (hp.textContent || '').replace(/\s+/g, ' ').trim(), hi = hv.indexOf(' · ');
+      if (hi > 0) {
+        var h1 = document.createElement('span'); h1.className = 'hp-a'; h1.textContent = hv.slice(0, hi).trim();
+        var hd = document.createElement('span'); hd.className = 'hp-dot'; hd.setAttribute('aria-hidden', 'true'); hd.textContent = '·';
+        var h2 = document.createElement('span'); h2.className = 'hp-b'; h2.textContent = hv.slice(hi + 3).trim();
+        hp.textContent = ''; hp.appendChild(h1); hp.appendChild(hd); hp.appendChild(h2);
+      }
+    }
     $$('[data-i18n-aria]').forEach(function(el){
       var k = el.getAttribute('data-i18n-aria');
       if (d[k] != null) el.setAttribute('aria-label', d[k]);

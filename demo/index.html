@@ -543,6 +543,202 @@ html[lang="ko"] .faq-fig figcaption, html[lang="ja"] .faq-fig figcaption, html[l
   html{scroll-behavior:auto;}
   .reveal{opacity:1 !important;transform:none !important;}
 }
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   TYPOGRAPHY UNIFICATION — Invitation N° 03 · Heirloom Couture / Sage Garden (2026-12-28)
+   Golden reference: N° 02 Blush Pearl (Pinyon Script · Marcellus · Jost)
+   ① Pinyon Script — couple names only (envelope · hero · footer signature)
+   ② Marcellus — section, card, menu and venue titles
+   ③ Jost 400–500 — body copy 15–16px, lh 1.38 (KO 1.40 · JA/ZH 1.42), gaps 13–25px
+   ④ Jost 600 — micro labels, ALL CAPS, deep forest / antique gold ink
+   ⑤ Ink on ivory: #25302A (12.9:1) · #3A473F (9.2:1) · #4C5B52 (6.8:1) · #3A5446 (7.8:1) · #6F5527 (6.6:1)
+      Ink on the forest card (#495E54): #FBF9F4 (6.6:1) · #DDE4DF (5.4:1) · #F1E6CC (5.6:1)
+   Palette, artwork, layout, envelope, scratch and all six languages are unchanged.
+   ═══════════════════════════════════════════════════════════════════════════ */
+@font-face{font-family:'Marcellus';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/Marcellus-subset.woff2') format('woff2');}
+@font-face{font-family:'Pinyon Script';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/PinyonScript-subset.woff2') format('woff2');}
+
+:root{
+  --f-display:'Marcellus',var(--cjk);
+  --f-script:'Pinyon Script','Marcellus',var(--cjk);
+  --f-ui:'Jost',var(--cjk);
+  --lh-body:1.38;
+  --ink:#25302A;
+  --ink-2:#3A473F;
+  --muted:#4C5B52;
+  --forest-text:#3A5446;
+  --gold-ink:#6F5527;
+}
+html[lang="ko"]{--lh-body:1.40;}
+html[lang="ja"],html[lang="zh-Hans"]{--lh-body:1.42;}
+
+body{font-family:var(--f-ui);font-size:16px;line-height:var(--lh-body);color:var(--ink-2);overflow-wrap:break-word;}
+html[lang="ko"] p,html[lang="ko"] li,html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3,html[lang="ko"] button,html[lang="ko"] label,html[lang="ko"] legend,html[lang="ko"] span{word-break:keep-all;}
+html[lang="ja"] p,html[lang="ja"] li,html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ja"] h3{letter-spacing:.02em;}
+html[lang="zh-Hans"] p,html[lang="zh-Hans"] li,html[lang="zh-Hans"] h1,html[lang="zh-Hans"] h2,html[lang="zh-Hans"] h3{letter-spacing:.03em;}
+
+/* ── micro labels — Jost 600, ALL CAPS, point colour ─────────────────── */
+.eyebrow{font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--forest-text);line-height:1.35;}
+.hero-eyebrow{color:var(--forest-text);}
+html[lang="ko"] .eyebrow,html[lang="ja"] .eyebrow,html[lang="zh-Hans"] .eyebrow{font-size:12px;letter-spacing:.1em;}
+html[lang="ja"] .eyebrow{letter-spacing:.06em;}
+html[lang="zh-Hans"] .eyebrow{letter-spacing:.08em;}
+
+/* ── titles — Marcellus ──────────────────────────────────────────────── */
+.h2{font-family:var(--f-display);font-weight:400;font-size:clamp(31px,8.6vw,44px);line-height:1.16;letter-spacing:.004em;color:var(--ink);text-wrap:balance;}
+.h2 em{font-style:normal;font-weight:400;color:var(--forest-text);}
+.day .h2{color:#FBF9F4;font-size:clamp(26px,7.4vw,36px);line-height:1.18;}
+html[lang="ko"] .h2,html[lang="ja"] .h2,html[lang="zh-Hans"] .h2{font-size:clamp(27px,7.6vw,37px);line-height:1.28;letter-spacing:0;}
+html[lang="ja"] .h2,html[lang="zh-Hans"] .h2{line-height:1.32;}
+html[lang="ko"] .day .h2,html[lang="ja"] .day .h2,html[lang="zh-Hans"] .day .h2{font-size:clamp(24px,6.8vw,30px);line-height:1.32;}
+
+/* ── Envelope overlay ────────────────────────────────────────────────── */
+.env-letter-mono{font-family:var(--f-display);font-size:34px;letter-spacing:.14em;line-height:1;}
+.env-letter-mono i{font-style:normal;color:var(--forest-text);}
+.env-letter-date{font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.16em;color:var(--muted);}
+.env-names{font-family:var(--f-script);font-weight:400;font-size:clamp(30px,8.4vw,36px);letter-spacing:0;line-height:1.1;color:var(--ink);}
+.env-date{margin-top:6px;font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.1em;text-transform:none;color:var(--ink-2);}
+.env-open{margin-top:clamp(18px,3.8vh,28px);padding:9px 4px 10px;font-family:var(--f-ui);font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);}
+.env-skip{font-family:var(--f-ui);font-weight:500;font-size:12.5px;letter-spacing:.04em;text-transform:none;color:var(--muted);}
+.env-brand{font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.16em;color:var(--muted);opacity:.9;}
+.lang-btn{font-family:var(--f-ui);font-size:11.5px;min-width:29px;height:26px;padding:0 6px;letter-spacing:.02em;color:var(--ink-2);}
+.lang-switch--env .lang-btn{min-width:32px;height:30px;font-size:12px;}
+html[lang="ko"] .env-names,html[lang="ja"] .env-names,html[lang="zh-Hans"] .env-names{font-size:clamp(26px,7.4vw,32px);letter-spacing:.02em;}
+
+/* ── Top bar ─────────────────────────────────────────────────────────── */
+.mono{font-family:var(--f-display);font-size:20px;font-weight:400;letter-spacing:.12em;line-height:1;}
+.mono i{font-family:var(--f-display);font-style:normal;font-weight:400;font-size:16px;color:var(--forest-text);}
+.top-rsvp{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.1em;}
+html[lang="ko"] .top-rsvp,html[lang="ja"] .top-rsvp,html[lang="zh-Hans"] .top-rsvp{letter-spacing:.06em;}
+
+/* ── Hero ────────────────────────────────────────────────────────────── */
+.names{margin:0 0 12px;font-family:var(--f-script);font-weight:400;line-height:1.02;letter-spacing:0;color:var(--ink);}
+.names .name{font-family:var(--f-script);font-weight:400;font-size:clamp(62px,18.5vw,96px);line-height:1.02;letter-spacing:0;}
+.names .amp{font-family:var(--f-display);font-style:normal;font-weight:400;font-size:clamp(20px,5.4vw,24px);line-height:1;margin:2px 0 4px;color:var(--gold-ink);}
+.hero-date{margin:0;font-family:var(--f-display);font-size:clamp(16px,4.4vw,19px);font-weight:400;letter-spacing:.035em;text-transform:none;line-height:1.35;color:var(--ink);}
+.hero-place{margin:8px auto 0;max-width:34em;font-family:var(--f-ui);font-size:15px;font-weight:500;letter-spacing:.014em;text-transform:none;color:var(--ink-2);line-height:1.42;text-wrap:balance;}
+.hero-place .hp-dot{margin:0 .5em;color:var(--gold-ink);}
+html[lang="en"] .hero-place,html[lang="fr"] .hero-place,html[lang="es"] .hero-place,html[lang="ko"] .hero-place,html[lang="ja"] .hero-place,html[lang="zh-Hans"] .hero-place{font-size:15px;letter-spacing:.012em;}
+@media (max-width:640px){.hero-place .hp-a,.hero-place .hp-b{display:block}.hero-place .hp-dot{display:none}}
+.scroll-cue span{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.18em;color:var(--muted);}
+
+/* ── Countdown ───────────────────────────────────────────────────────── */
+.cd-num{font-family:var(--f-display);font-weight:400;font-size:clamp(34px,10.4vw,44px);letter-spacing:.02em;}
+.cd-lab{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.16em;color:var(--forest-text);}
+
+/* ── Note ────────────────────────────────────────────────────────────── */
+.note-lead{margin:18px auto 0;max-width:18em;font-family:var(--f-display);font-weight:400;font-size:clamp(21px,5.6vw,26px);line-height:1.34;letter-spacing:.004em;color:var(--ink);text-wrap:balance;}
+.note-sign{font-family:var(--f-display);font-style:normal;font-size:clamp(17px,4.6vw,20px);letter-spacing:.02em;line-height:1.35;color:var(--forest-text);}
+html[lang="ko"] .note-lead,html[lang="ja"] .note-lead,html[lang="zh-Hans"] .note-lead{font-size:clamp(19px,5.2vw,24px);line-height:1.5;letter-spacing:0;}
+html[lang="ja"] .note-lead{line-height:1.58;}
+html[lang="ko"] .note-sign,html[lang="ja"] .note-sign,html[lang="zh-Hans"] .note-sign{font-size:clamp(16px,4.4vw,19px);letter-spacing:.02em;}
+
+/* ── Our story ───────────────────────────────────────────────────────── */
+.lead{font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,4vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;}
+.story-p{margin-top:20px;}
+.milestones{margin-top:26px;}
+.milestones li{padding:16px 0 15px;}
+.ms-year{font-family:var(--f-display);font-style:normal;font-weight:400;font-size:26px;line-height:1.05;color:var(--forest-text);white-space:nowrap;}
+.ms-title{font-family:var(--f-display);font-weight:400;font-size:clamp(18px,4.9vw,20px);letter-spacing:.01em;text-transform:none;line-height:1.25;color:var(--ink);text-wrap:balance;}
+.ms-line{margin-top:6px;font-family:var(--f-ui);font-weight:400;font-size:clamp(14.5px,3.9vw,15.5px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;}
+html[lang="ko"] .ms-line,html[lang="ja"] .ms-line,html[lang="zh-Hans"] .ms-line{font-size:clamp(14.5px,3.9vw,15.5px);}
+html[lang="ko"] .ms-year,html[lang="ja"] .ms-year,html[lang="zh-Hans"] .ms-year{font-size:26px;transform:none;}
+html[lang="ko"] .ms-title,html[lang="ja"] .ms-title,html[lang="zh-Hans"] .ms-title{letter-spacing:.02em;font-size:clamp(18px,4.9vw,20px);}
+html[lang="ko"] .lead,html[lang="ja"] .lead,html[lang="zh-Hans"] .lead{font-size:clamp(15px,4vw,16px);line-height:var(--lh-body);letter-spacing:.004em;}
+
+/* ── The day · deep forest card ──────────────────────────────────────── */
+.day .eyebrow{color:#F5EBD3;}
+.timeline{margin-top:30px;}
+.tl-item{padding-bottom:28px;}
+.tl-time{padding-top:2px;font-family:var(--f-ui);font-style:normal;font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;color:#F5EBD3;white-space:nowrap;}
+.tl-title{font-family:var(--f-display);font-weight:400;font-size:clamp(19px,5.2vw,23px);line-height:1.25;color:#FBF9F4;text-wrap:balance;}
+.tl-desc{margin-top:6px;font-family:var(--f-ui);font-weight:400;font-size:clamp(14.5px,3.9vw,15.5px);line-height:var(--lh-body);letter-spacing:.004em;color:#EEF2EE;text-wrap:pretty;}
+.cal-btn{margin-top:30px;font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.14em;min-height:48px;}
+html[lang="ko"] .tl-title,html[lang="ja"] .tl-title,html[lang="zh-Hans"] .tl-title{font-size:clamp(19px,5.2vw,22px);line-height:1.35;}
+html[lang="ko"] .tl-time,html[lang="ja"] .tl-time,html[lang="zh-Hans"] .tl-time{font-style:normal;font-size:12px;letter-spacing:.08em;padding-top:4px;}
+html[lang="ko"] .tl-desc,html[lang="ja"] .tl-desc,html[lang="zh-Hans"] .tl-desc{font-size:clamp(14.5px,3.9vw,15.5px);}
+html[lang="ko"] .cal-btn,html[lang="ja"] .cal-btn,html[lang="zh-Hans"] .cal-btn{font-size:12.5px;letter-spacing:.1em;}
+
+/* ── Venue ───────────────────────────────────────────────────────────── */
+.venue-sub{margin-top:14px;font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,4vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:balance;}
+.venue-badge{display:inline-block;margin:0;padding:5px 11px;border:1px solid rgba(196,168,119,.7);border-radius:999px;font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.12em;line-height:1.4;color:var(--gold-ink);background:rgba(255,254,251,.7);}
+.venue-addr{margin-top:12px;font-family:var(--f-ui);font-weight:500;font-size:clamp(15px,4vw,16px);line-height:var(--lh-body);letter-spacing:.005em;color:var(--ink);text-wrap:balance;}
+.venue-note{margin-top:14px;font-family:var(--f-ui);font-weight:400;font-size:clamp(14.5px,3.9vw,15.5px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;}
+.btn-outline{font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.1em;min-height:46px;line-height:1.4;}
+html[lang="ko"] .btn-outline,html[lang="ja"] .btn-outline,html[lang="zh-Hans"] .btn-outline{font-size:12.5px;letter-spacing:.06em;}
+
+/* ── Dress code ──────────────────────────────────────────────────────── */
+.dress .sec-head{margin-bottom:24px;}
+.dress-desc{text-align:center;max-width:32em;margin:0 auto;}
+.swatches{gap:0;margin:26px -8px 0;}
+.heart-date text{font-family:var(--f-display);font-weight:400;letter-spacing:.04em;}
+.sw-name{font-family:var(--f-display);font-weight:400;font-size:11.5px;letter-spacing:0;text-transform:none;line-height:1.3;color:var(--ink);text-align:center;text-wrap:balance;overflow-wrap:normal;word-break:normal;hyphens:none;}
+html[lang="ko"] .sw-name,html[lang="ja"] .sw-name,html[lang="zh-Hans"] .sw-name{font-size:11.5px;letter-spacing:0;}
+
+/* ── Where to stay ───────────────────────────────────────────────────── */
+.stay-sub{margin-top:14px;font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,3.95vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:balance;}
+.stay-card{margin-top:18px;}
+.stay-badge{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.12em;line-height:1.4;color:var(--gold-ink);padding:5px 11px;}
+.stay-name{margin-top:12px;font-family:var(--f-display);font-weight:400;font-size:clamp(22px,6vw,26px);line-height:1.2;color:var(--ink);text-wrap:balance;}
+.stay-meta{margin-top:8px;font-family:var(--f-ui);font-weight:500;font-size:13px;letter-spacing:.015em;text-transform:none;line-height:1.4;color:var(--forest-text);text-wrap:balance;}
+.stay-note{margin-top:14px;font-family:var(--f-ui);font-weight:400;font-size:clamp(14.5px,3.9vw,15.5px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;}
+.stay-btn{margin-top:16px;min-height:46px;}
+html[lang="ko"] .stay-name,html[lang="ja"] .stay-name,html[lang="zh-Hans"] .stay-name{font-size:clamp(22px,6vw,26px);}
+html[lang="ko"] .stay-meta,html[lang="ja"] .stay-meta,html[lang="zh-Hans"] .stay-meta{letter-spacing:.015em;font-size:13px;}
+html[lang="ko"] .stay-btn,html[lang="ja"] .stay-btn,html[lang="zh-Hans"] .stay-btn{font-size:12.5px;letter-spacing:.06em;}
+
+/* ── FAQ ─────────────────────────────────────────────────────────────── */
+.faq-fig figcaption{padding:10px 4px 4px;font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.015em;text-transform:none;color:var(--muted);line-height:1.4;text-wrap:balance;}
+.faq-q{padding:17px 2px;font-family:var(--f-display);font-weight:400;font-size:clamp(18.5px,4.9vw,21px);line-height:1.3;color:var(--ink);text-wrap:balance;}
+.faq-a{padding:0 2px 22px;}
+.faq-a p{font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,3.95vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;}
+html[lang="ko"] .faq-q,html[lang="ja"] .faq-q,html[lang="zh-Hans"] .faq-q{font-size:clamp(18px,4.7vw,20px);line-height:1.42;letter-spacing:0;}
+html[lang="ja"] .faq-q{font-size:clamp(17.5px,4.6vw,19.5px);}
+
+/* ── RSVP ────────────────────────────────────────────────────────────── */
+.rsvp-sub{margin-top:12px;font-family:var(--f-ui);font-weight:500;font-size:14px;letter-spacing:.01em;color:var(--ink-2);text-wrap:balance;}
+.demo-pill{font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.01em;line-height:1.4;color:var(--ink-2);text-wrap:balance;}
+.label{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.12em;line-height:1.4;color:var(--forest-text);}
+.input{padding:8px 2px 10px;font-family:var(--f-ui);font-weight:400;font-size:16px;line-height:1.45;letter-spacing:.005em;color:var(--ink);}
+.input::placeholder{color:#5E6D63;opacity:.85;font-style:normal;}
+.textarea{font-size:16px;line-height:1.45;}
+.attend-btn{font-family:var(--f-ui);font-weight:500;font-size:13px;letter-spacing:.02em;line-height:1.35;color:var(--ink);}
+.field-err{font-family:var(--f-ui);font-weight:400;font-size:12px;line-height:1.45;letter-spacing:.01em;color:#8F3A22;}
+.step-val{font-family:var(--f-display);font-size:24px;}
+.btn-primary{font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.14em;line-height:1.4;}
+.thanks-title{font-family:var(--f-display);font-weight:400;font-size:clamp(24px,6.4vw,27px);line-height:1.22;color:var(--ink);text-wrap:balance;}
+.thanks-msg{font-family:var(--f-ui);font-weight:400;font-size:clamp(15px,3.95vw,16px);line-height:var(--lh-body);color:var(--ink-2);text-wrap:pretty;}
+.thanks-sum{font-family:var(--f-display);font-style:normal;font-size:17px;line-height:1.45;letter-spacing:.01em;color:var(--forest-text);text-wrap:balance;}
+.thanks-demo{font-family:var(--f-ui);font-weight:400;font-size:12px;letter-spacing:.01em;color:var(--muted);}
+.link-btn{font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.1em;}
+html[lang="ko"] .input,html[lang="ja"] .input,html[lang="zh-Hans"] .input{font-size:16px;}
+html[lang="ko"] .textarea,html[lang="ja"] .textarea,html[lang="zh-Hans"] .textarea{font-size:16px;line-height:1.45;}
+html[lang="ko"] .attend-btn,html[lang="ja"] .attend-btn,html[lang="zh-Hans"] .attend-btn{font-size:13px;letter-spacing:0;}
+html[lang="ko"] .btn-primary,html[lang="ja"] .btn-primary,html[lang="zh-Hans"] .btn-primary{letter-spacing:.1em;font-size:12.5px;}
+html[lang="ko"] .thanks-title,html[lang="ja"] .thanks-title,html[lang="zh-Hans"] .thanks-title{font-size:clamp(24px,6.4vw,27px);line-height:1.32;}
+
+/* ── Footer ──────────────────────────────────────────────────────────── */
+.footer-mono{font-family:var(--f-script);font-weight:400;font-size:clamp(32px,9vw,40px);letter-spacing:.01em;line-height:1.1;color:var(--ink);}
+.footer-mono i{font-family:var(--f-display);font-style:normal;font-size:.72em;color:var(--forest-text);vertical-align:.06em;}
+.footer-date{margin-top:8px;font-family:var(--f-ui);font-weight:500;font-size:13px;letter-spacing:.02em;text-transform:none;color:var(--ink-2);line-height:1.4;}
+.footer-replay{min-height:44px;padding:12px 22px;font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.1em;line-height:1.3;}
+.tone-label{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.16em;color:var(--forest-text);}
+.tone-btn{height:30px;padding:0 12px;font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.02em;text-transform:none;color:var(--ink-2);}
+html[lang="ko"] .tone-btn,html[lang="ja"] .tone-btn,html[lang="zh-Hans"] .tone-btn{font-size:12px;letter-spacing:.02em;padding:0 10px;}
+.tone-note{margin-top:10px;font-family:var(--f-ui);font-weight:400;font-size:12.5px;line-height:1.5;letter-spacing:.01em;color:var(--muted);text-wrap:balance;}
+.footer-demo{margin-top:28px;max-width:340px;font-family:var(--f-ui);font-weight:400;font-size:12.5px;line-height:1.5;letter-spacing:.01em;color:var(--muted);text-wrap:balance;}
+.footer-credit{margin-top:12px;max-width:340px;font-family:var(--f-ui);font-weight:400;font-size:12.5px;letter-spacing:.01em;text-transform:none;line-height:1.5;color:var(--muted);opacity:1;text-wrap:balance;}
+.footer-mail{margin-top:22px;font-size:12.5px;}
+.footer-mail a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 30px;border-radius:999px;border:1px solid var(--forest-text);background:rgba(255,254,251,.82);font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--forest-text);text-decoration:none;line-height:1.2;box-shadow:0 14px 24px -20px rgba(37,48,42,.55),inset 0 1px 0 rgba(255,255,255,.75);transition:background .25s,color .25s,border-color .25s,transform .25s;}
+.footer-mail a::after{content:'↗';font-size:12px;font-weight:500;letter-spacing:0;transform:translateY(-.08em);}
+.footer-mail a:hover,.footer-mail a:focus-visible{background:var(--forest-text);border-color:var(--forest-text);color:#FAF8F4;transform:translateY(-1px);}
+.footer-mail a:focus-visible{outline:2px solid var(--forest-text);outline-offset:3px;}
+html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans"] .footer-mail a{letter-spacing:.08em;}
+.footer-top{margin-top:22px;font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.1em;color:var(--ink-2);}
+
+.toast{font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.01em;}
+.demo-wm{font-family:var(--f-ui);font-size:11.5px;letter-spacing:.22em;color:rgba(73,94,84,.3);}
+
 </style>
 </head>
 <body>
@@ -927,7 +1123,7 @@ html[lang="ko"] .faq-fig figcaption, html[lang="ja"] .faq-fig figcaption, html[l
     </div>
     <p class="footer-demo" data-i18n="footer_demo">Demo invitation · Clara &amp; Daniel are fictional · Venue and address are samples.</p>
     <p class="footer-credit" data-i18n="footer_credit">Invitation N° 03 — Heirloom Couture · an original concept by The Fine Rustic · weddings.thefinerustic.com</p>
-    <p class="footer-mail"><a href="mailto:thefinerustic@gmail.com">thefinerustic@gmail.com</a></p>
+    <p class="footer-mail"><a href="mailto:thefinerustic@gmail.com" data-i18n="footer_inquiries">Inquiries</a></p>
     <a class="footer-top" href="#top" data-i18n="footer_top">Back to top</a>
   </footer>
 </div>
@@ -1025,6 +1221,7 @@ html[lang="ko"] .faq-fig figcaption, html[lang="ja"] .faq-fig figcaption, html[l
       img_alt_faq: 'An open white cotton envelope lined with a sage-green garden gazebo engraving, beside an ivory satin bow and a sage wax seal',
       img_alt_oval: 'A bride in an ivory gown and a groom in a sage suit walk hand in hand down a sunlit olive-tree path, seen from behind',
       img_alt_booth: 'A black-and-white photo booth strip of three frames: a couple laughing, kissing a cheek and touching noses',
+      footer_inquiries: 'Inquiries',
       footer_top: 'Back to top'
     },
     kr: {
@@ -1111,6 +1308,7 @@ html[lang="ko"] .faq-fig figcaption, html[lang="ja"] .faq-fig figcaption, html[l
       img_alt_faq: '세이지빛 정자 펜화가 안감으로 인쇄된 열린 화이트 코튼 봉투와 아이보리 새틴 리본, 세이지 왁스 씰',
       img_alt_oval: '아이보리 드레스의 신부와 세이지 수트의 신랑이 햇살 드는 올리브 길을 손을 잡고 뒷모습으로 걷는 사진',
       img_alt_booth: '웃고, 뺨에 입을 맞추고, 이마를 맞대는 커플의 흑백 포토부스 3칸 스트립',
+      footer_inquiries: '문의',
       footer_top: '맨 위로'
     },
     es: {
@@ -1197,6 +1395,7 @@ html[lang="ko"] .faq-fig figcaption, html[lang="ja"] .faq-fig figcaption, html[l
       img_alt_faq: 'Un sobre abierto de algodón blanco con forro de un templete de jardín en verde salvia, junto a un lazo de satén marfil y un sello de cera salvia',
       img_alt_oval: 'Una novia con vestido marfil y un novio con traje salvia caminan de la mano por un sendero de olivos al sol, vistos de espaldas',
       img_alt_booth: 'Tira de fotomatón en blanco y negro con tres fotos: una pareja riendo, un beso en la mejilla y nariz con nariz',
+      footer_inquiries: 'Consultas',
       footer_top: 'Volver arriba'
     },
     fr: {
@@ -1283,6 +1482,7 @@ html[lang="ko"] .faq-fig figcaption, html[lang="ja"] .faq-fig figcaption, html[l
       img_alt_faq: 'Une enveloppe ouverte en coton blanc doublée d’une gravure de kiosque de jardin vert sauge, près d’un nœud de satin ivoire et d’un sceau de cire sauge',
       img_alt_oval: 'Une mariée en robe ivoire et un marié en costume sauge marchent main dans la main sur un sentier d’oliviers ensoleillé, vus de dos',
       img_alt_booth: 'Bande de photomaton noir et blanc en trois images : un couple qui rit, un baiser sur la joue, un nez contre nez',
+      footer_inquiries: 'Renseignements',
       footer_top: 'Retour en haut'
     },
     jp: {
@@ -1369,6 +1569,7 @@ html[lang="ko"] .faq-fig figcaption, html[lang="ja"] .faq-fig figcaption, html[l
       img_alt_faq: 'セージ色の庭のあずまやのペン画を裏地にした開いた白いコットンの封筒と、アイボリーのサテンのリボン、セージの封蝋',
       img_alt_oval: 'アイボリーのドレスを着た花嫁とセージ色のスーツの花婿が、日差しの差すオリーブの小道を手をつないで歩く後ろ姿',
       img_alt_booth: '笑い合い、頬にキスをし、額を寄せるカップルのモノクロのフォトブース3コマ',
+      footer_inquiries: 'お問い合わせ',
       footer_top: 'ページ上部へ'
     },
     zh: {
@@ -1455,6 +1656,7 @@ html[lang="ko"] .faq-fig figcaption, html[lang="ja"] .faq-fig figcaption, html[l
       img_alt_faq: '打开的白色棉纸信封，内衬鼠尾草绿花园凉亭版画，旁有象牙色缎带蝴蝶结与鼠尾草绿火漆印',
       img_alt_oval: '身穿象牙白婚纱的新娘与身着鼠尾草绿西装的新郎手牵手走在阳光洒落的橄榄小径上的背影',
       img_alt_booth: '黑白照相亭三格照片：一对情侣大笑、亲吻脸颊、鼻尖相触',
+      footer_inquiries: '咨询',
       footer_top: '回到顶部'
     }
   };
@@ -1492,6 +1694,17 @@ html[lang="ko"] .faq-fig figcaption, html[lang="ja"] .faq-fig figcaption, html[l
       var k = el.getAttribute('data-i18n');
       if (d[k] != null) el.textContent = d[k];
     });
+    /* hero place — venue on line 1, region on line 2 on phones (" · " separator hidden while stacked) */
+    var hp = document.querySelector('.hero-place');
+    if (hp) {
+      var hv = (hp.textContent || '').replace(/\s+/g, ' ').trim(), hi = hv.indexOf(' · ');
+      if (hi > 0) {
+        var h1 = document.createElement('span'); h1.className = 'hp-a'; h1.textContent = hv.slice(0, hi).trim();
+        var hd = document.createElement('span'); hd.className = 'hp-dot'; hd.setAttribute('aria-hidden', 'true'); hd.textContent = '·';
+        var h2 = document.createElement('span'); h2.className = 'hp-b'; h2.textContent = hv.slice(hi + 3).trim();
+        hp.textContent = ''; hp.appendChild(h1); hp.appendChild(hd); hp.appendChild(h2);
+      }
+    }
     $$('[data-i18n-aria]').forEach(function(el){
       var k = el.getAttribute('data-i18n-aria');
       if (d[k] != null) el.setAttribute('aria-label', d[k]);

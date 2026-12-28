@@ -1,18 +1,48 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "site": {
     "brand": "The Fine Rustic · Weddings",
     "email": "thefinerustic@gmail.com",
     "baseUrl": "https://thefinerustic-weddings.github.io/",
     "currency": "USD",
     "languages": [
-      { "code": "en", "label": "EN", "families": "Together with our families", "rsvp": "RSVP" },
-      { "code": "kr", "label": "KR", "families": "양가 가족과 함께", "rsvp": "참석 답변" },
-      { "code": "es", "label": "ES", "families": "Junto a nuestras familias", "rsvp": "Confirmar" },
-      { "code": "fr", "label": "FR", "families": "Entourés de nos familles", "rsvp": "Répondre" },
-      { "code": "jp", "label": "JP", "families": "両家の家族とともに", "rsvp": "出欠" },
-      { "code": "zh", "label": "ZH", "families": "与我们的家人一起", "rsvp": "回复" }
+      {
+        "code": "en",
+        "label": "EN",
+        "families": "Together with our families",
+        "rsvp": "RSVP"
+      },
+      {
+        "code": "kr",
+        "label": "KR",
+        "families": "양가 가족과 함께",
+        "rsvp": "참석 답변"
+      },
+      {
+        "code": "es",
+        "label": "ES",
+        "families": "Junto a nuestras familias",
+        "rsvp": "Confirmar"
+      },
+      {
+        "code": "fr",
+        "label": "FR",
+        "families": "Entourés de nos familles",
+        "rsvp": "Répondre"
+      },
+      {
+        "code": "jp",
+        "label": "JP",
+        "families": "両家の家族とともに",
+        "rsvp": "出欠"
+      },
+      {
+        "code": "zh",
+        "label": "ZH",
+        "families": "与我们的家人一起",
+        "rsvp": "回复"
+      }
     ]
   },
   "plans": {
@@ -54,9 +84,24 @@
     }
   },
   "addons": [
-    { "id": "lang", "name": "Extra Language", "price": 15, "meta": "Any language · right-to-left ready" },
-    { "id": "sketch", "name": "Custom Venue Pen-Ink Sketch", "price": 29, "meta": "Your venue, hand-inked" },
-    { "id": "prints", "name": "Matching Print Suite PDF", "price": 19, "meta": "Menus · table cards · thank-you cards" }
+    {
+      "id": "lang",
+      "name": "Extra Language",
+      "price": 15,
+      "meta": "Any language · right-to-left ready"
+    },
+    {
+      "id": "sketch",
+      "name": "Custom Venue Pen-Ink Sketch",
+      "price": 29,
+      "meta": "Your venue, hand-inked"
+    },
+    {
+      "id": "prints",
+      "name": "Matching Print Suite PDF",
+      "price": 19,
+      "meta": "Menus · table cards · thank-you cards"
+    }
   ],
   "featuredDemo": "sage",
   "collections": [
@@ -71,14 +116,43 @@
       "tagline": "An olive grove, pressed in cotton.",
       "description": "Hand-painted olive branch, a sage botanical wax seal and a gazebo engraving printed inside the envelope. The collection that opened the house — and the live demo you can walk through right now.",
       "palette": [
-        { "name": "Sage", "hex": "#7E9388" },
-        { "name": "Forest", "hex": "#495E54" },
-        { "name": "Champagne", "hex": "#C4A877" },
-        { "name": "Cotton", "hex": "#FAF8F4" }
+        {
+          "name": "Sage",
+          "hex": "#7E9388"
+        },
+        {
+          "name": "Forest",
+          "hex": "#495E54"
+        },
+        {
+          "name": "Champagne",
+          "hex": "#C4A877"
+        },
+        {
+          "name": "Cotton",
+          "hex": "#FAF8F4"
+        }
       ],
-      "textures": ["Cold-press cotton", "hand-painted olive watercolour", "botanical wax seal", "sage pen-and-ink gazebo liner"],
-      "languages": ["EN", "KR", "ES", "FR", "JP", "ZH"],
-      "prices": { "template": 29, "fullSuite": 49, "standard": 79, "concierge": 129 },
+      "textures": [
+        "Cold-press cotton",
+        "hand-painted olive watercolour",
+        "botanical wax seal",
+        "sage pen-and-ink gazebo liner"
+      ],
+      "languages": [
+        "EN",
+        "KR",
+        "ES",
+        "FR",
+        "JP",
+        "ZH"
+      ],
+      "prices": {
+        "template": 29,
+        "fullSuite": 49,
+        "standard": 79,
+        "concierge": 129
+      },
       "fromPrice": "$29",
       "priceAlt": "Template $29 · Full Suite $49 · Custom from $79",
       "coverCard": {
@@ -98,7 +172,16 @@
         "foot": "THE FINE RUSTIC",
         "footNo": "N° 03 · SAGE GARDEN",
         "swatchBg": "linear-gradient(160deg,#EDF1EE,#D6E0D9 60%,#C4D2C9)",
-        "deck": { "dx": -20, "dy": -4, "fy": -14, "r": -2.5, "md": 1, "mr": 4, "fr": -3, "z": 4 }
+        "deck": {
+          "dx": -20,
+          "dy": -4,
+          "fy": -14,
+          "r": -2.5,
+          "md": 1,
+          "mr": 4,
+          "fr": -3,
+          "z": 4
+        }
       },
       "waxSeal": "assets/img/wax-seal-sage-botanical.png",
       "phone": {
@@ -140,21 +223,50 @@
       "number": 1,
       "slug": "ivory-chantilly",
       "name": "Ivory Chantilly",
-      "status": "preview",
-      "statusLabel": "Preview",
+      "status": "live",
+      "statusLabel": "Live",
       "tagline": "Chantilly lace, cream silk and candlelight.",
-      "description": "Thick ivory cotton with a Chantilly lace corner, a champagne satin bow and a gold wax seal — a black-and-white photobooth strip tucked into the collage. Previewed live in the phone now; the kit arrives next.",
+      "description": "Thick ivory cotton with a Chantilly lace corner, a champagne satin bow and a gold wax seal — a black-and-white photobooth strip tucked into the collage. Open the gatefold and walk through the live demo right now.",
       "palette": [
-        { "name": "Ivory", "hex": "#FFFDF8" },
-        { "name": "Champagne", "hex": "#C4A877" },
-        { "name": "Pearl", "hex": "#E8DFCE" },
-        { "name": "Ink", "hex": "#3A413B" }
+        {
+          "name": "Ivory",
+          "hex": "#FFFDF8"
+        },
+        {
+          "name": "Champagne",
+          "hex": "#C4A877"
+        },
+        {
+          "name": "Pearl",
+          "hex": "#E8DFCE"
+        },
+        {
+          "name": "Ink",
+          "hex": "#3A413B"
+        }
       ],
-      "textures": ["Chantilly lace", "champagne satin bow", "gold wax seal", "black-and-white photobooth strip"],
-      "languages": ["EN", "KR", "ES", "FR", "JP", "ZH"],
-      "prices": { "template": null, "fullSuite": null, "standard": 79, "concierge": 129 },
-      "fromPrice": "$79",
-      "priceAlt": "Preview live · Custom Studio from $79 · Kit arriving next",
+      "textures": [
+        "Chantilly lace",
+        "champagne satin bow",
+        "gold wax seal",
+        "black-and-white photobooth strip"
+      ],
+      "languages": [
+        "EN",
+        "KR",
+        "ES",
+        "FR",
+        "JP",
+        "ZH"
+      ],
+      "prices": {
+        "template": 29,
+        "fullSuite": 49,
+        "standard": 79,
+        "concierge": 129
+      },
+      "fromPrice": "$29",
+      "priceAlt": "Template $29 · Full Suite $49 · Custom from $79",
       "coverCard": {
         "theme": "ivory",
         "wash": "assets/img/watercolor-wash-champagne.jpg",
@@ -172,7 +284,16 @@
         "foot": "THE FINE RUSTIC",
         "footNo": "N° 01 · IVORY CHANTILLY",
         "swatchBg": "linear-gradient(160deg,#FFFDF8,#F4E9D4 60%,#E8D8BA)",
-        "deck": { "dx": -122, "dy": 14, "fy": -38, "r": -11.5, "md": 1.7, "mr": 7, "fr": -8, "z": 2 }
+        "deck": {
+          "dx": -122,
+          "dy": 14,
+          "fy": -38,
+          "r": -11.5,
+          "md": 1.7,
+          "mr": 7,
+          "fr": -8,
+          "z": 2
+        }
       },
       "waxSeal": "assets/img/wax-seal-champagne.png",
       "phone": {
@@ -204,9 +325,9 @@
       "saveTheDateLabel": null,
       "payhipTemplateUrl": "",
       "payhipFullSuiteUrl": "",
-      "orderMeta": "Preview — studio only",
-      "statusNote": "Preview live in the phone · Custom Studio open now · the $29–$49 kit arrives next.",
-      "orderHint": "N° 01 Ivory Chantilly is in preview — the kit arrives next. Custom Studio orders are open for it now."
+      "orderMeta": "Live — kits & studio",
+      "statusNote": null,
+      "orderHint": null
     },
     {
       "id": "blush",
@@ -214,21 +335,50 @@
       "number": 2,
       "slug": "blush-pearl",
       "name": "Blush Pearl",
-      "status": "coming_soon",
-      "statusLabel": "Coming soon",
+      "status": "live",
+      "statusLabel": "Live",
       "tagline": "A blush wash and baby’s breath in pearl light.",
-      "description": "Blush watercolour, hand-painted baby’s breath and a rose wax seal on pearl-toned cotton. In the studio now — joining the showroom soon.",
+      "description": "Blush watercolour, hand-painted baby’s breath and a rose wax seal on pearl-toned cotton. Unroll the satin ribbon and walk through the live demo right now.",
       "palette": [
-        { "name": "Blush", "hex": "#E7C6C2" },
-        { "name": "Rose", "hex": "#C88E88" },
-        { "name": "Pearl", "hex": "#F4ECE9" },
-        { "name": "Taupe", "hex": "#8C7B74" }
+        {
+          "name": "Blush",
+          "hex": "#E7C6C2"
+        },
+        {
+          "name": "Rose",
+          "hex": "#C88E88"
+        },
+        {
+          "name": "Pearl",
+          "hex": "#F4ECE9"
+        },
+        {
+          "name": "Taupe",
+          "hex": "#8C7B74"
+        }
       ],
-      "textures": ["Blush watercolour wash", "hand-painted baby’s breath", "rose wax seal", "pearl cotton"],
-      "languages": ["EN", "KR", "ES", "FR", "JP", "ZH"],
-      "prices": { "template": 29, "fullSuite": 49, "standard": 79, "concierge": 129 },
+      "textures": [
+        "Blush watercolour wash",
+        "hand-painted baby’s breath",
+        "rose wax seal",
+        "pearl cotton"
+      ],
+      "languages": [
+        "EN",
+        "KR",
+        "ES",
+        "FR",
+        "JP",
+        "ZH"
+      ],
+      "prices": {
+        "template": 29,
+        "fullSuite": 49,
+        "standard": 79,
+        "concierge": 129
+      },
       "fromPrice": "$29",
-      "priceAlt": "At launch · Template $29 · Full Suite $49 · Custom from $79",
+      "priceAlt": "Template $29 · Full Suite $49 · Custom from $79",
       "coverCard": {
         "theme": "blush",
         "wash": "assets/img/watercolor-wash-blush.jpg",
@@ -246,7 +396,16 @@
         "foot": "THE FINE RUSTIC",
         "footNo": "N° 02 · BLUSH PEARL",
         "swatchBg": "linear-gradient(160deg,#FBF0EE,#F2D6D2 60%,#E7C6C2)",
-        "deck": { "dx": 96, "dy": 6, "fy": 20, "r": 7.5, "md": 1.5, "mr": -6, "fr": 6, "z": 3 }
+        "deck": {
+          "dx": 96,
+          "dy": 6,
+          "fy": 20,
+          "r": 7.5,
+          "md": 1.5,
+          "mr": -6,
+          "fr": 6,
+          "z": 3
+        }
       },
       "waxSeal": "assets/img/wax-seal-blush.png",
       "phone": {
@@ -272,14 +431,14 @@
           "zh": "意大利 科莫湖 · 塞雷纳别墅"
         }
       },
-      "demoUrl": null,
-      "demoLabel": null,
+      "demoUrl": "https://thefinerustic-weddings.github.io/n02/",
+      "demoLabel": "N° 02 Blush Pearl — Live invitation demo",
       "saveTheDateUrl": null,
       "saveTheDateLabel": null,
       "payhipTemplateUrl": "",
       "payhipFullSuiteUrl": "",
-      "orderMeta": "Coming soon",
-      "statusNote": "In the studio now — the collection opens at launch. Join the waitlist and we’ll write the day it is ready.",
+      "orderMeta": "Live — kits & studio",
+      "statusNote": null,
       "orderHint": null
     },
     {
@@ -288,21 +447,50 @@
       "number": 4,
       "slug": "dusty-blue-lace",
       "name": "Dusty Blue Lace",
-      "status": "coming_soon",
-      "statusLabel": "Coming soon",
+      "status": "live",
+      "statusLabel": "Live",
       "tagline": "Dusty blue lace over an engraved garden arch.",
-      "description": "A dusty-blue watercolour wash, lace trim and a slate-blue wax seal around a pen-and-ink garden engraving. In the studio now — joining the showroom soon.",
+      "description": "A dusty-blue watercolour wash, lace trim and a slate-blue wax seal around a pen-and-ink garden engraving. Lift the lace pocket and walk through the live demo right now.",
       "palette": [
-        { "name": "Dusty Blue", "hex": "#7C93A8" },
-        { "name": "Slate", "hex": "#4F6377" },
-        { "name": "Silver", "hex": "#D8DEE4" },
-        { "name": "Ivory", "hex": "#FAF8F4" }
+        {
+          "name": "Dusty Blue",
+          "hex": "#7C93A8"
+        },
+        {
+          "name": "Slate",
+          "hex": "#4F6377"
+        },
+        {
+          "name": "Silver",
+          "hex": "#D8DEE4"
+        },
+        {
+          "name": "Ivory",
+          "hex": "#FAF8F4"
+        }
       ],
-      "textures": ["Dusty blue watercolour", "Chantilly lace trim", "slate-blue wax seal", "pen-and-ink engraving"],
-      "languages": ["EN", "KR", "ES", "FR", "JP", "ZH"],
-      "prices": { "template": 29, "fullSuite": 49, "standard": 79, "concierge": 129 },
+      "textures": [
+        "Dusty blue watercolour",
+        "Chantilly lace trim",
+        "slate-blue wax seal",
+        "pen-and-ink engraving"
+      ],
+      "languages": [
+        "EN",
+        "KR",
+        "ES",
+        "FR",
+        "JP",
+        "ZH"
+      ],
+      "prices": {
+        "template": 29,
+        "fullSuite": 49,
+        "standard": 79,
+        "concierge": 129
+      },
       "fromPrice": "$29",
-      "priceAlt": "At launch · Template $29 · Full Suite $49 · Custom from $79",
+      "priceAlt": "Template $29 · Full Suite $49 · Custom from $79",
       "coverCard": {
         "theme": "blue",
         "wash": "assets/img/watercolor-wash-blue.jpg",
@@ -320,7 +508,16 @@
         "foot": "THE FINE RUSTIC",
         "footNo": "N° 04 · DUSTY BLUE LACE",
         "swatchBg": "linear-gradient(160deg,#F1F5F8,#D8E2EA 60%,#BFD0DD)",
-        "deck": { "dx": 206, "dy": 34, "fy": 40, "r": 15.5, "md": 2.1, "mr": -8, "fr": 9, "z": 1 }
+        "deck": {
+          "dx": 206,
+          "dy": 34,
+          "fy": 40,
+          "r": 15.5,
+          "md": 2.1,
+          "mr": -8,
+          "fr": 9,
+          "z": 1
+        }
       },
       "waxSeal": "assets/img/wax-seal-blue.png",
       "phone": {
@@ -346,14 +543,14 @@
           "zh": "希腊 圣托里尼 · 盐屋"
         }
       },
-      "demoUrl": null,
-      "demoLabel": null,
+      "demoUrl": "https://thefinerustic-weddings.github.io/n04/",
+      "demoLabel": "N° 04 Dusty Blue Lace — Live invitation demo",
       "saveTheDateUrl": null,
       "saveTheDateLabel": null,
       "payhipTemplateUrl": "",
       "payhipFullSuiteUrl": "",
-      "orderMeta": "Coming soon",
-      "statusNote": "In the studio now — the collection opens at launch. Join the waitlist and we’ll write the day it is ready.",
+      "orderMeta": "Live — kits & studio",
+      "statusNote": null,
       "orderHint": null
     }
   ]

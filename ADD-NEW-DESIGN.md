@@ -16,6 +16,8 @@ rendered at runtime from **`data/collections.json`**.
 | `/` | Boutique showroom (this data-driven hub) | `index.html` + `assets/img/` + `assets/fonts/` + `data/collections.json` |
 | `/demo/` | **N° 03 Sage Garden** — wax-seal envelope live invitation demo | `demo/index.html`, `demo/images/`, `demo/assets/fonts/` |
 | `/n01/` | **N° 01 Ivory Chantilly** — gatefold + pearl-cameo scratch demo | `n01/index.html`, `n01/images/`, `n01/assets/fonts/` |
+| `/n02/` | **N° 02 Blush Pearl** — satin-ribbon scroll + rose-gold leaf scratch demo | `n02/index.html`, `n02/images/`, `n02/assets/fonts/` |
+| `/n04/` | **N° 04 Dusty Blue Lace** — lace pocket + silver-stamp scratch demo | `n04/index.html`, `n04/images/`, `n04/assets/fonts/` |
 | `/save-the-date/` | **N° 03 Save the Date** — scratch-to-reveal card (single HTML) | `save-the-date/index.html`, `save-the-date/images/` |
 | `/data/collections.json` | **The single source of truth** for the showroom | `data/collections.json` |
 | `/data/catalog-60.json` | Read-only copy of the 60-card catalogue plan | `data/catalog-60.json` |
@@ -30,7 +32,7 @@ collections/<slug>/
   assets/fonts/       ← optional (only if the HTML loads fonts by URL)
 ```
 
-Existing legacy URLs (`/demo/`, `/n01/`, `/save-the-date/`) stay as they are and are
+Existing legacy URLs (`/demo/`, `/n01/`, `/n02/`, `/n04/`, `/save-the-date/`) stay as they are and are
 pointed to from the JSON (`demoUrl`, `saveTheDateUrl`).
 
 ---
@@ -205,7 +207,7 @@ projects/digital-wedding-studio/
   showroom/build/{head.html,body.html,styles.css,app.js,assemble.py}
   showroom/index.html                 ← python3 showroom/build/assemble.py (embeds a fallback copy of the JSON)
   ADD-NEW-DESIGN.md                   ← this file (copied to the deploy root)
-  scripts/build_deploy_site.py        ← assembles deploy-site/ (root + demo/ + n01/ + save-the-date/ + data/)
+  scripts/build_deploy_site.py        ← assembles deploy-site/ (root + demo/ + n01/ + n02/ + n04/ + save-the-date/ + data/)
   deploy-site/                        ← upload these files to the thefinerustic-weddings.github.io repo
 ```
 

@@ -10,6 +10,8 @@ Deployed `$0` on GitHub Pages: <https://thefinerustic-weddings.github.io/>
 | `/` | Boutique showroom — data-driven hub (collections, prices, live demo, Order Sheet) |
 | `/demo/` | **N° 03 Sage Garden** — wax-seal envelope live invitation demo |
 | `/n01/` | **N° 01 Ivory Chantilly** — gatefold + pearl-cameo scratch demo |
+| `/n02/` | **N° 02 Blush Pearl** — satin-ribbon scroll + rose-gold leaf scratch demo |
+| `/n04/` | **N° 04 Dusty Blue Lace** — lace pocket + silver-stamp scratch demo |
 | `/save-the-date/` | **N° 03 Save the Date** — scratch-to-reveal card (single HTML) |
 | `/data/collections.json` | Showroom data index — **edit this to add a design** |
 | `/data/catalog-60.json` | Read-only copy of the 60-card catalogue plan |

@@ -1,16 +1,31 @@
-# The Fine Rustic · Weddings — GitHub Pages deploy bundle
+# The Fine Rustic · Weddings — GitHub Pages site
 
-Static, single-page site for **The Fine Rustic · Weddings** (Invitation N° 03 — Heirloom Couture).
-Deployed `$0` on GitHub Pages: `https://thefinerustic-weddings.github.io/` → custom domain `https://weddings.thefinerustic.com/`.
+Public site for **The Fine Rustic · Weddings** (digital stationery house).
+Deployed `$0` on GitHub Pages: <https://thefinerustic-weddings.github.io/>
 
-```
-index.html              single-file invitation (all CSS + JS inline)
-images/                 original generated artwork + og-1200x630.jpg share card
-assets/fonts/           self-hosted OFL webfonts (Cormorant Garamond, Jost, Gowun Batang, Noto Serif JP/SC)
-CNAME                   weddings.thefinerustic.com   (activate only after the DNS record exists)
-.nojekyll               serve files as-is (skip Jekyll)
-```
+## Pages
 
-- All asset paths are relative (`images/…`, `assets/fonts/…`), so the site works at both the `github.io` URL and the custom domain.
-- Fictional couple (`Clara & Daniel · June 14, 2027 · Sonoma`). Public contact: thefinerustic@gmail.com.
-- `og-1200x630.jpg` is linked from `index.html` as `og:image` / `twitter:image` (absolute URL on `weddings.thefinerustic.com`).
+| URL | What it is |
+| --- | --- |
+| `/` | Boutique showroom — data-driven hub (collections, prices, live demo, Order Sheet) |
+| `/demo/` | **N° 03 Sage Garden** — wax-seal envelope live invitation demo |
+| `/n01/` | **N° 01 Ivory Chantilly** — gatefold + pearl-cameo scratch demo |
+| `/save-the-date/` | **N° 03 Save the Date** — scratch-to-reveal card (single HTML) |
+| `/data/collections.json` | Showroom data index — **edit this to add a design** |
+| `/data/catalog-60.json` | Read-only copy of the 60-card catalogue plan |
+| `/images/og-1200x630.jpg` | Social share card (1200×630) |
+| `/collections/<slug>/` | Standard folder for every **new** design |
+
+## Adding a new design (no showroom code edits)
+
+1. Add a folder `collections/<slug>/` with its `index.html` + `images/`
+2. Add one object to `data/collections.json`
+3. `git add collections/<slug> data/collections.json && git commit && git push`
+
+Full guide and the JSON field reference: [`ADD-NEW-DESIGN.md`](ADD-NEW-DESIGN.md)
+
+## Notes
+
+- Plain static files (`.nojekyll`), all asset paths relative so the site works on `github.io` and any future custom domain.
+- Sample couples and venues are fictional. Public contact: thefinerustic@gmail.com.
+- Share cards (`og:image`) use the live `github.io` URLs until the custom domain is connected.

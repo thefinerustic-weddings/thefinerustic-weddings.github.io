@@ -26,7 +26,7 @@
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="images/ivory-chantilly-embossed-hd.jpg" as="image">
-<link rel="preload" href="images/pearl-cameo-clasp.png" as="image">
+<link rel="preload" href="images/pearl-cameo-clasp-clean.png" as="image">
 <link rel="preload" href="images/linen-cream-fine.jpg" as="image">
 <style>
 /* ───────────────────────── Fonts (self-hosted, OFL) ───────────────────────── */
@@ -101,17 +101,28 @@ main{display:block;outline:none;}
 
 .vw-frame{position:absolute;inset:0;width:100vw;height:100dvh;perspective:1500px;perspective-origin:50% 50%;}
 .vw-inner{position:absolute;inset:0;padding:0;overflow:hidden;background:#F9F5EE url('images/linen-cream-fine.jpg') center/cover no-repeat;}
-.vw-card{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12vh 9%;text-align:center;opacity:0;transition:opacity .6s ease .55s;
-  background-color:#FAF6EF;
+.vw-card{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12vh 9%;text-align:center;opacity:0;transform:scale(1.035);
+  transition:opacity .95s cubic-bezier(.33,.02,.2,1) .26s, transform 1.5s cubic-bezier(.42,.05,.18,1) .05s;
+  background-color:#F7F2E8;
   background-image:
-    radial-gradient(110% 72% at 32% 20%, rgba(255,255,255,.86), rgba(255,255,255,0) 62%),
-    linear-gradient(180deg, rgba(255,253,248,.24), rgba(243,235,220,.44)),
+    radial-gradient(118% 80% at 30% 15%, rgba(255,253,247,.60), rgba(255,253,247,0) 60%),
+    radial-gradient(130% 105% at 50% 50%, rgba(255,250,240,0) 52%, rgba(118,94,64,.13) 100%),
     url('images/linen-cream-fine.jpg');
-  background-size:cover,cover,cover;background-position:center;}
+  background-size:cover,cover,cover;background-position:center;
+  box-shadow:inset 0 0 70px rgba(110,86,56,.12);}
 .vw-card::before{content:"";position:absolute;inset:16px;border:1px solid rgba(201,174,130,.55);pointer-events:none;}
 .vw-card::after{content:"";position:absolute;inset:22px;border:1px solid rgba(201,174,130,.24);pointer-events:none;}
+.vw-card > *{opacity:0;transform:translateY(10px);transition:opacity .7s ease .78s, transform .9s cubic-bezier(.42,.05,.18,1) .78s;}
 .pocket:not(.is-opening):not(.is-open) .vw-card{visibility:hidden;}
-.pocket.is-opening .vw-card,.pocket.is-open .vw-card{opacity:1;}
+.pocket.is-opening .vw-card,.pocket.is-open .vw-card{opacity:1;transform:none;}
+.pocket.is-opening .vw-card > *,.pocket.is-open .vw-card > *{opacity:1;transform:none;}
+/* soft light sweep across the revealed card as the flaps part (no white flash) */
+.vw-sheen{position:absolute;inset:0;z-index:3;pointer-events:none;opacity:0;
+  background:linear-gradient(112deg, rgba(255,252,244,0) 34%, rgba(255,252,242,.42) 50%, rgba(255,252,244,0) 66%);
+  background-size:260% 100%;background-position:120% 0;}
+.pocket.is-opening .vw-sheen{opacity:1;animation:vwSheen 1.5s cubic-bezier(.42,.05,.18,1) .18s both;}
+.pocket.is-open .vw-sheen{opacity:0;transition:opacity .5s ease;}
+@keyframes vwSheen{0%{background-position:120% 0;}55%{opacity:.9;}100%{background-position:-40% 0;opacity:0;}}
 .vw-kicker{position:relative;z-index:1;margin:0;font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--champ-deep);line-height:1.4;}
 html[lang="ko"] .vw-kicker,html[lang="ja"] .vw-kicker,html[lang="zh-Hans"] .vw-kicker{letter-spacing:.12em;}
 .vw-names{position:relative;z-index:1;margin:14px 0 0;font-family:var(--f-script);font-weight:400;font-size:clamp(58px,16.5vw,96px);line-height:.94;color:var(--ink);}
@@ -125,27 +136,38 @@ html[lang="ko"] .vw-kicker,html[lang="ja"] .vw-kicker,html[lang="zh-Hans"] .vw-k
 .vw-place{margin:14px 0 0;max-width:16em;font-family:var(--f-ui);font-size:14.5px;font-weight:500;line-height:1.45;letter-spacing:.01em;color:var(--ink-2);text-wrap:balance;}
 
 .vw-flap{position:absolute;inset:0;z-index:5;transform-style:preserve-3d;pointer-events:none;will-change:transform;
-  transition:transform 1.25s cubic-bezier(.52,.04,.2,1), opacity .42s ease 0s;}
+  transition:transform 1.3s cubic-bezier(.42,.05,.18,1), opacity .5s ease 0s;}
 .vw-flap .vw-face{position:absolute;inset:-2.8%;display:block;background-image:url('images/ivory-chantilly-embossed-hd.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;
   -webkit-backface-visibility:hidden;backface-visibility:hidden;}
+/* couture-stock shading — the lifting leaf turns away from the upper-left light and warms toward its free tip */
+.vw-flap .vw-face::after{content:"";position:absolute;inset:0;opacity:0;pointer-events:none;
+  transition:opacity 1.3s cubic-bezier(.42,.05,.18,1);}
+.vw-flap.is-top .vw-face::after{background:linear-gradient(180deg, rgba(86,70,50,0) 0%, rgba(86,70,50,.08) 42%, rgba(72,58,40,.34) 100%);}
+.vw-flap.is-bottom .vw-face::after{background:linear-gradient(0deg, rgba(86,70,50,0) 0%, rgba(86,70,50,.08) 42%, rgba(72,58,40,.34) 100%);}
+.vw-flap.is-left .vw-face::after{background:linear-gradient(90deg, rgba(86,70,50,0) 0%, rgba(86,70,50,.08) 42%, rgba(72,58,40,.30) 100%);}
+.vw-flap.is-right .vw-face::after{background:linear-gradient(270deg, rgba(86,70,50,0) 0%, rgba(86,70,50,.08) 42%, rgba(72,58,40,.30) 100%);}
 .vw-flap.is-top{clip-path:polygon(0 0, 100% 0, 50% 50%);transform-origin:50% 0%;}
 .vw-flap.is-right{clip-path:polygon(100% 0, 100% 100%, 50% 50%);transform-origin:100% 50%;}
 .vw-flap.is-bottom{clip-path:polygon(100% 100%, 0 100%, 50% 50%);transform-origin:50% 100%;}
 .vw-flap.is-left{clip-path:polygon(0 100%, 0 0, 50% 50%);transform-origin:0% 50%;}
-.vw-flap.is-left,.vw-flap.is-right{transition-delay:.08s;}
-.pocket.is-opening .vw-flap{filter:drop-shadow(0 10px 16px rgba(43,37,32,.30));}
-.pocket.is-opening .vw-flap.is-top{transform:rotateX(106deg);}
-.pocket.is-opening .vw-flap.is-bottom{transform:rotateX(-106deg);}
-.pocket.is-opening .vw-flap.is-right{transform:rotateY(106deg);}
-.pocket.is-opening .vw-flap.is-left{transform:rotateY(-106deg);}
-.pocket.is-open .vw-flap{opacity:0;transition:transform 1.25s cubic-bezier(.52,.04,.2,1), opacity .42s ease 1.08s;}
+.vw-flap.is-left,.vw-flap.is-right{transition-delay:.09s;}
+.pocket.is-opening .vw-flap{filter:drop-shadow(0 14px 22px rgba(43,37,32,.34)) drop-shadow(0 3px 5px rgba(43,37,32,.20));}
+.pocket.is-opening .vw-flap .vw-face::after{opacity:1;}
+.pocket.is-opening .vw-flap.is-top{transform:rotateX(108deg);}
+.pocket.is-opening .vw-flap.is-bottom{transform:rotateX(-108deg);}
+.pocket.is-opening .vw-flap.is-right{transform:rotateY(108deg);}
+.pocket.is-opening .vw-flap.is-left{transform:rotateY(-108deg);}
+.pocket.is-open .vw-flap{opacity:0;transition:transform 1.3s cubic-bezier(.42,.05,.18,1), opacity .5s ease 1.14s;}
 
-.pk-seal{position:absolute;left:50%;top:50%;width:clamp(102px,29vw,138px);transform:translate(-50%,-50%);z-index:8;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;
+.pk-seal{position:absolute;left:50%;top:50%;width:clamp(116px,31vw,148px);transform:translate(-50%,-50%);z-index:8;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;
   transition:opacity .5s ease, transform .55s ease;}
-.pk-seal img{width:100%;height:auto;filter:drop-shadow(0 12px 14px rgba(60,48,36,.42)) drop-shadow(0 2px 3px rgba(60,48,36,.38));transition:transform .25s var(--ease);}
+.pk-seal img{width:100%;height:auto;filter:drop-shadow(0 2px 2px rgba(60,48,36,.34)) drop-shadow(0 10px 12px rgba(60,48,36,.26));transition:transform .25s var(--ease);}
 .pk-seal:hover img{transform:scale(1.05);}
 .pk-seal:active img{transform:scale(.96);}
-.pk-seal::before{content:"";position:absolute;left:14%;right:14%;top:56%;height:40%;border-radius:50%;background:radial-gradient(ellipse at 50% 50%, rgba(43,37,32,.34), rgba(43,37,32,0) 70%);filter:blur(7px);z-index:-1;pointer-events:none;}
+/* realistic contact shadow under the cameo and its pendant pearl (light from upper-left → shadow down-right) */
+.pk-seal::before{content:"";position:absolute;left:15%;right:13%;top:57%;height:36%;border-radius:50%;
+  background:radial-gradient(ellipse at 50% 44%, rgba(43,37,32,.42) 0%, rgba(43,37,32,.26) 30%, rgba(43,37,32,.10) 54%, rgba(43,37,32,0) 76%);
+  filter:blur(8px);z-index:-1;pointer-events:none;}
 .pk-seal::after{content:"";position:absolute;inset:-8% -14%;border-radius:50%;pointer-events:none;animation:sealPulse 2.8s ease-out infinite;}
 @keyframes sealPulse{0%{box-shadow:0 0 0 0 rgba(201,174,130,.5);}70%{box-shadow:0 0 0 13px rgba(201,174,130,0);}100%{box-shadow:0 0 0 0 rgba(201,174,130,0);}}
 .pk-seal:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:50%;}
@@ -254,16 +276,16 @@ html[data-tone="bw"] .fv-frame::after{opacity:0;}
    An original N° 01 interaction: a scalloped pearl-and-champagne cameo oval (no heart) hiding the date.
    Trace it with a finger (HTML5 canvas, destination-out) — at 50% cleared the foil folds away with soft pearl dust. */
 .rv-sec{padding-top:46px;}
-.scratch-wrap{position:relative;max-width:360px;margin:0 auto;text-align:center;}
-.scratch-med{position:relative;width:min(60vw,236px);aspect-ratio:100/124;margin:2px auto 0;filter:drop-shadow(3px 10px 16px rgba(60,48,36,.30));}
-.med-mask{position:absolute;inset:0;overflow:hidden;background:#F7F1E6;
-  -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 124'%3E%3Cpath d='M96.3%2062.0%2096.3%2063.7%2096.0%2065.4%2095.6%2067.0%2095.0%2068.7%2094.3%2070.2%2093.5%2071.7%2092.6%2073.1%2092.0%2074.6%2092.4%2076.4%2092.6%2078.2%2092.8%2080.0%2092.8%2081.7%2092.7%2083.5%2092.4%2085.2%2092.0%2086.8%2091.4%2088.3%2090.6%2089.8%2089.7%2091.1%2088.7%2092.3%2087.6%2093.3%2086.4%2094.3%2085.1%2095.1%2083.8%2095.8%2083.4%2097.5%2083.0%2099.2%2082.6%20101.0%2082.1%20102.6%2081.4%20104.2%2080.7%20105.6%2079.8%20106.9%2078.7%20108.1%2077.6%20109.0%2076.4%20109.8%2075.1%20110.3%2073.7%20110.7%2072.3%20111.0%2070.9%20111.1%2069.5%20111.1%2068.3%20111.7%2067.4%20113.1%2066.5%20114.5%2065.4%20115.7%2064.4%20116.9%2063.2%20117.8%2062.0%20118.6%2060.7%20119.1%2059.4%20119.5%2058.0%20119.6%2056.6%20119.5%2055.3%20119.2%2053.9%20118.7%2052.6%20118.0%2051.3%20117.3%2050.0%20116.4%2048.7%20117.3%2047.4%20118.0%2046.1%20118.7%2044.7%20119.2%2043.4%20119.5%2042.0%20119.6%2040.6%20119.5%2039.3%20119.1%2038.0%20118.6%2036.8%20117.8%2035.6%20116.9%2034.6%20115.7%2033.5%20114.5%2032.6%20113.1%2031.7%20111.7%2030.5%20111.1%2029.1%20111.1%2027.7%20111.0%2026.3%20110.7%2024.9%20110.3%2023.6%20109.8%2022.4%20109.0%2021.3%20108.1%2020.2%20106.9%2019.3%20105.6%2018.6%20104.2%2017.9%20102.6%2017.4%20101.0%2017.0%2099.2%2016.6%2097.5%2016.2%2095.8%2014.9%2095.1%2013.6%2094.3%2012.4%2093.3%2011.3%2092.3%2010.3%2091.1%209.4%2089.8%208.6%2088.3%208.0%2086.8%207.6%2085.2%207.3%2083.5%207.2%2081.7%207.2%2080.0%207.4%2078.2%207.6%2076.4%208.0%2074.6%207.4%2073.1%206.5%2071.7%205.7%2070.2%205.0%2068.7%204.4%2067.0%204.0%2065.4%203.7%2063.7%203.6%2062.0%203.7%2060.3%204.0%2058.6%204.4%2057.0%205.0%2055.3%205.7%2053.8%206.5%2052.3%207.4%2050.9%208.0%2049.4%207.6%2047.6%207.4%2045.8%207.2%2044.0%207.2%2042.3%207.3%2040.5%207.6%2038.8%208.0%2037.2%208.6%2035.7%209.4%2034.2%2010.3%2032.9%2011.3%2031.7%2012.4%2030.7%2013.6%2029.7%2014.9%2028.9%2016.2%2028.2%2016.6%2026.5%2017.0%2024.8%2017.4%2023.0%2017.9%2021.4%2018.6%2019.8%2019.3%2018.4%2020.2%2017.1%2021.3%2015.9%2022.4%2015.0%2023.6%2014.2%2024.9%2013.7%2026.3%2013.3%2027.7%2013.0%2029.1%2012.9%2030.5%2012.9%2031.7%2012.3%2032.6%2010.9%2033.5%209.5%2034.6%208.3%2035.6%207.1%2036.8%206.2%2038.0%205.4%2039.3%204.9%2040.6%204.5%2042.0%204.4%2043.4%204.5%2044.7%204.8%2046.1%205.3%2047.4%206.0%2048.7%206.7%2050.0%207.6%2051.3%206.7%2052.6%206.0%2053.9%205.3%2055.3%204.8%2056.6%204.5%2058.0%204.4%2059.4%204.5%2060.7%204.9%2062.0%205.4%2063.2%206.2%2064.4%207.1%2065.4%208.3%2066.5%209.5%2067.4%2010.9%2068.3%2012.3%2069.5%2012.9%2070.9%2012.9%2072.3%2013.0%2073.7%2013.3%2075.1%2013.7%2076.4%2014.2%2077.6%2015.0%2078.7%2015.9%2079.8%2017.1%2080.7%2018.4%2081.4%2019.8%2082.1%2021.4%2082.6%2023.0%2083.0%2024.8%2083.4%2026.5%2083.8%2028.2%2085.1%2028.9%2086.4%2029.7%2087.6%2030.7%2088.7%2031.7%2089.7%2032.9%2090.6%2034.2%2091.4%2035.7%2092.0%2037.2%2092.4%2038.8%2092.7%2040.5%2092.8%2042.3%2092.8%2044.0%2092.6%2045.8%2092.4%2047.6%2092.0%2049.4%2092.6%2050.9%2093.5%2052.3%2094.3%2053.8%2095.0%2055.3%2095.6%2057.0%2096.0%2058.6%2096.3%2060.3Z' fill='%23000'/%3E%3C/svg%3E");
-  mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 124'%3E%3Cpath d='M96.3%2062.0%2096.3%2063.7%2096.0%2065.4%2095.6%2067.0%2095.0%2068.7%2094.3%2070.2%2093.5%2071.7%2092.6%2073.1%2092.0%2074.6%2092.4%2076.4%2092.6%2078.2%2092.8%2080.0%2092.8%2081.7%2092.7%2083.5%2092.4%2085.2%2092.0%2086.8%2091.4%2088.3%2090.6%2089.8%2089.7%2091.1%2088.7%2092.3%2087.6%2093.3%2086.4%2094.3%2085.1%2095.1%2083.8%2095.8%2083.4%2097.5%2083.0%2099.2%2082.6%20101.0%2082.1%20102.6%2081.4%20104.2%2080.7%20105.6%2079.8%20106.9%2078.7%20108.1%2077.6%20109.0%2076.4%20109.8%2075.1%20110.3%2073.7%20110.7%2072.3%20111.0%2070.9%20111.1%2069.5%20111.1%2068.3%20111.7%2067.4%20113.1%2066.5%20114.5%2065.4%20115.7%2064.4%20116.9%2063.2%20117.8%2062.0%20118.6%2060.7%20119.1%2059.4%20119.5%2058.0%20119.6%2056.6%20119.5%2055.3%20119.2%2053.9%20118.7%2052.6%20118.0%2051.3%20117.3%2050.0%20116.4%2048.7%20117.3%2047.4%20118.0%2046.1%20118.7%2044.7%20119.2%2043.4%20119.5%2042.0%20119.6%2040.6%20119.5%2039.3%20119.1%2038.0%20118.6%2036.8%20117.8%2035.6%20116.9%2034.6%20115.7%2033.5%20114.5%2032.6%20113.1%2031.7%20111.7%2030.5%20111.1%2029.1%20111.1%2027.7%20111.0%2026.3%20110.7%2024.9%20110.3%2023.6%20109.8%2022.4%20109.0%2021.3%20108.1%2020.2%20106.9%2019.3%20105.6%2018.6%20104.2%2017.9%20102.6%2017.4%20101.0%2017.0%2099.2%2016.6%2097.5%2016.2%2095.8%2014.9%2095.1%2013.6%2094.3%2012.4%2093.3%2011.3%2092.3%2010.3%2091.1%209.4%2089.8%208.6%2088.3%208.0%2086.8%207.6%2085.2%207.3%2083.5%207.2%2081.7%207.2%2080.0%207.4%2078.2%207.6%2076.4%208.0%2074.6%207.4%2073.1%206.5%2071.7%205.7%2070.2%205.0%2068.7%204.4%2067.0%204.0%2065.4%203.7%2063.7%203.6%2062.0%203.7%2060.3%204.0%2058.6%204.4%2057.0%205.0%2055.3%205.7%2053.8%206.5%2052.3%207.4%2050.9%208.0%2049.4%207.6%2047.6%207.4%2045.8%207.2%2044.0%207.2%2042.3%207.3%2040.5%207.6%2038.8%208.0%2037.2%208.6%2035.7%209.4%2034.2%2010.3%2032.9%2011.3%2031.7%2012.4%2030.7%2013.6%2029.7%2014.9%2028.9%2016.2%2028.2%2016.6%2026.5%2017.0%2024.8%2017.4%2023.0%2017.9%2021.4%2018.6%2019.8%2019.3%2018.4%2020.2%2017.1%2021.3%2015.9%2022.4%2015.0%2023.6%2014.2%2024.9%2013.7%2026.3%2013.3%2027.7%2013.0%2029.1%2012.9%2030.5%2012.9%2031.7%2012.3%2032.6%2010.9%2033.5%209.5%2034.6%208.3%2035.6%207.1%2036.8%206.2%2038.0%205.4%2039.3%204.9%2040.6%204.5%2042.0%204.4%2043.4%204.5%2044.7%204.8%2046.1%205.3%2047.4%206.0%2048.7%206.7%2050.0%207.6%2051.3%206.7%2052.6%206.0%2053.9%205.3%2055.3%204.8%2056.6%204.5%2058.0%204.4%2059.4%204.5%2060.7%204.9%2062.0%205.4%2063.2%206.2%2064.4%207.1%2065.4%208.3%2066.5%209.5%2067.4%2010.9%2068.3%2012.3%2069.5%2012.9%2070.9%2012.9%2072.3%2013.0%2073.7%2013.3%2075.1%2013.7%2076.4%2014.2%2077.6%2015.0%2078.7%2015.9%2079.8%2017.1%2080.7%2018.4%2081.4%2019.8%2082.1%2021.4%2082.6%2023.0%2083.0%2024.8%2083.4%2026.5%2083.8%2028.2%2085.1%2028.9%2086.4%2029.7%2087.6%2030.7%2088.7%2031.7%2089.7%2032.9%2090.6%2034.2%2091.4%2035.7%2092.0%2037.2%2092.4%2038.8%2092.7%2040.5%2092.8%2042.3%2092.8%2044.0%2092.6%2045.8%2092.4%2047.6%2092.0%2049.4%2092.6%2050.9%2093.5%2052.3%2094.3%2053.8%2095.0%2055.3%2095.6%2057.0%2096.0%2058.6%2096.3%2060.3Z' fill='%23000'/%3E%3C/svg%3E");
-  -webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;}
-.scratch-under{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:23% 14% 12%;text-align:center;
-  background-color:#FBF7EE;background-image:radial-gradient(85% 62% at 30% 20%, rgba(255,255,255,.78), rgba(255,255,255,0) 62%), url('images/paper-tile.jpg');
+.scratch-wrap{position:relative;max-width:370px;margin:0 auto;text-align:center;}
+/* landscape 3D brushed champagne-gold foil medallion (pearl-foil-scratch-hd.png · 640×488) */
+.scratch-med{position:relative;width:min(87vw,352px);aspect-ratio:640/488;margin:6px auto 0;filter:drop-shadow(2px 10px 14px rgba(60,48,36,.28));}
+.med-mask{position:absolute;inset:0;overflow:hidden;background:#FBF7EE;
+  -webkit-mask:url('images/pearl-foil-scratch-hd.png') center/100% 100% no-repeat;
+  mask:url('images/pearl-foil-scratch-hd.png') center/100% 100% no-repeat;}
+.scratch-under{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20.5% 25% 19.5% 26%;text-align:center;
+  background-color:#F8F2E7;background-image:radial-gradient(85% 62% at 30% 20%, rgba(255,255,255,.55), rgba(255,255,255,0) 62%), url('images/paper-tile.jpg');
   background-size:cover, 240px 240px;}
-.su-mono{margin:0 0 6px;font-family:'Jost',sans-serif;font-size:7px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--champ-deep);}
+.su-mono{margin:0 0 3px;font-family:'Jost',sans-serif;font-size:7px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--champ-deep);}
 .su-date{margin:0;font-family:'Cormorant Garamond',var(--cjk);font-weight:400;font-size:clamp(28px,8.2vw,34px);line-height:1;letter-spacing:.02em;color:var(--ink);white-space:nowrap;}
 .su-rule{display:block;width:28px;height:1px;margin:9px auto 8px;background:var(--champ);}
 .su-sub{margin:0;font-family:'Jost',var(--cjk);font-size:7px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;line-height:1.6;color:var(--ink-2);}
@@ -383,8 +405,10 @@ html[data-tone="bw"] .fv-frame::after{opacity:0;}
 /* ───────────────────────── The Day · Scalloped menu card + tassel ───────────────────────── */
 .menu-wrap{position:relative;width:min(100%,330px);margin:6px auto 0;}
 .menu-card{position:relative;width:100%;}
-.menu-bg{display:block;width:100%;height:auto;}
-.menu-content{position:absolute;inset:0;padding:16% 20.5% 13% 23.5%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+.menu-bg{display:block;width:100%;height:auto;filter:brightness(1.075) contrast(.97) saturate(1.02);
+  -webkit-mask-image:linear-gradient(90deg, transparent 0, #000 3.6%, #000 96.4%, transparent 100%), linear-gradient(180deg, transparent 0, #000 2.8%, #000 97.2%, transparent 100%);
+  -webkit-mask-composite:source-in; mask-image:linear-gradient(90deg, transparent 0, #000 3.6%, #000 96.4%, transparent 100%), linear-gradient(180deg, transparent 0, #000 2.8%, #000 97.2%, transparent 100%); mask-composite:intersect;}
+.menu-content{position:absolute;inset:0;padding:17.7% 16% 13.3% 25%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
 .menu-kicker{margin:0 0 8px;font-family:'Jost',var(--cjk);font-size:8px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--champ-deep);}
 .menu-list{list-style:none;margin:0;padding:0;width:100%;}
 .menu-list li{display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:7px;align-items:baseline;text-align:left;padding:8px 0;border-bottom:1px dashed rgba(154,124,79,.55);}
@@ -538,6 +562,7 @@ html[data-tone="bw"] .fv-frame::after{opacity:0;}
 @media (prefers-reduced-motion: reduce){
   .reveal{opacity:1;transform:none;transition:none;}
   .gf-clasp,.clasp-glow,.scroll-cue i::after{animation:none;}
+  .pocket.is-opening .vw-sheen{animation:none;opacity:0;}
   html{scroll-behavior:auto;}
 }
 .demo-wm{position:fixed;right:4px;top:56%;z-index:40;transform:rotate(90deg);transform-origin:right center;pointer-events:none;
@@ -624,9 +649,9 @@ html[lang="ko"] .eyebrow,html[lang="ja"] .eyebrow,html[lang="zh-Hans"] .eyebrow{
 .scroll-cue span{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.18em;color:var(--muted);}
 
 /* ── Scratch medallion ───────────────────────────────────────────────── */
-.su-mono{font-family:var(--f-script);font-size:clamp(17px,4.8vw,20px);font-weight:400;letter-spacing:.01em;color:var(--champ-deep);line-height:1.15;}
-.su-date{font-family:var(--f-display);font-weight:400;font-size:clamp(26px,7.4vw,32px);letter-spacing:.04em;line-height:1.08;}
-.su-sub{font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.015em;text-transform:none;line-height:1.35;color:var(--ink-2);}
+.su-mono{font-family:var(--f-script);font-size:clamp(16px,4.7vw,20px);font-weight:400;letter-spacing:.01em;color:var(--champ-deep);line-height:1.15;}
+.su-date{font-family:var(--f-display);font-weight:400;font-size:clamp(21px,6.05vw,25px);letter-spacing:.02em;line-height:1.08;}
+.su-sub{font-family:var(--f-ui);font-weight:500;font-size:clamp(9.6px,2.6vw,10.8px);letter-spacing:.02em;text-transform:none;line-height:1.34;color:var(--ink-2);}
 .scratch-hint{font-family:var(--f-ui);font-style:normal;font-weight:500;font-size:clamp(15.5px,4.2vw,17px);line-height:1.4;color:var(--ink);text-wrap:balance;}
 .scratch-skip{font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.08em;color:var(--champ-deep);}
 .scratch-done{font-family:var(--f-ui);font-style:normal;font-weight:500;font-size:15.5px;line-height:var(--lh-body);color:var(--accent);text-wrap:balance;}
@@ -670,16 +695,17 @@ html[lang="ko"] .scrap{grid-template-columns:minmax(0,1fr) 100px;}
 .venue-note{margin-top:14px;font-family:var(--f-ui);font-weight:400;font-size:clamp(14.5px,3.9vw,15.5px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:pretty;max-width:30em;}
 .btn-line{font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.1em;min-height:44px;padding:12px 22px;}
 
-/* ── The day · scalloped menu card (course label → dish title → note) ── */
+/* ── The day · scalloped menu card (course label → dish title → note) ──
+   Content is centred inside the painted lily-vine frame (inner clear box x 127–437 / y 92–620 of the 518×690 art). */
 .menu-wrap{width:min(100%,336px);}
-.menu-content{padding:11% 17% 9% 19%;}
-.menu-kicker{margin:0 0 6px;font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.18em;color:var(--champ-deep);line-height:1.35;}
+.menu-content{padding:17.7% 16% 13.3% 25%;}
+.menu-kicker{margin:0 0 5px;font-family:var(--f-ui);font-weight:600;font-size:clamp(10px,2.85vw,11.5px);letter-spacing:.16em;color:var(--champ-deep);line-height:1.35;}
 .menu-list{display:flex;flex-direction:column;gap:0;}
-.menu-list li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1px;padding:9px 0 8px;border-bottom:1px dashed rgba(110,86,48,.5);}
+.menu-list li{display:flex;flex-direction:column;align-items:center;text-align:center;gap:1px;padding:7.5px 0 6.5px;border-bottom:1px dashed rgba(110,86,48,.5);}
 .menu-list li:last-child{border-bottom:0;padding-bottom:2px;}
-.ml-time{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--champ-deep);line-height:1.35;}
-.ml-name{font-family:var(--f-display);font-weight:400;font-size:clamp(16.5px,4.5vw,18px);line-height:1.22;letter-spacing:.006em;color:var(--ink);text-wrap:balance;}
-.ml-desc{margin-top:3px;font-family:var(--f-ui);font-weight:400;font-size:clamp(14.2px,3.8vw,15.4px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:balance;}
+.ml-time{font-family:var(--f-ui);font-weight:600;font-size:clamp(10px,2.85vw,11.5px);letter-spacing:.16em;text-transform:uppercase;color:var(--champ-deep);line-height:1.35;}
+.ml-name{font-family:var(--f-display);font-weight:400;font-size:clamp(14.2px,4.1vw,16.6px);line-height:1.18;letter-spacing:.004em;color:var(--ink);text-wrap:balance;}
+.ml-desc{margin-top:2px;font-family:var(--f-ui);font-weight:400;font-size:clamp(12.2px,3.45vw,13.8px);line-height:1.34;letter-spacing:.004em;color:var(--ink-2);text-wrap:balance;}
 .cal-btn{font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.12em;min-height:46px;}
 
 /* ── Dress code ──────────────────────────────────────────────────────── */
@@ -815,12 +841,13 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
           <p class="vw-place" data-i18n="pk_card_place">The Glass Conservatory · Carmel-by-the-Sea</p>
         </div>
       </div>
+      <div class="vw-sheen" aria-hidden="true"></div>
       <div class="vw-flap is-top" aria-hidden="true"><i class="vw-face"></i></div>
       <div class="vw-flap is-right" aria-hidden="true"><i class="vw-face"></i></div>
       <div class="vw-flap is-bottom" aria-hidden="true"><i class="vw-face"></i></div>
       <div class="vw-flap is-left" aria-hidden="true"><i class="vw-face"></i></div>
       <button class="pk-seal" id="pk-seal" type="button" aria-label="Open the invitation" data-i18n-aria="pk_seal_aria">
-        <img src="images/pearl-cameo-clasp.png" alt="">
+        <img src="images/pearl-cameo-clasp-clean.png" width="368" height="512" alt="">
       </button>
     </div>
   </div>
@@ -889,7 +916,7 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
               <span class="su-rule" aria-hidden="true"></span>
               <p class="su-sub" data-i18n="hero_date">Saturday · September 18, 2027</p>
             </div>
-            <canvas class="scratch-canvas" id="scratch-canvas" width="600" height="744" role="img" aria-label="Pearl-gilded scalloped medallion — trace it to reveal the wedding date" data-i18n-aria="scratch_aria"></canvas>
+            <canvas class="scratch-canvas" id="scratch-canvas" width="640" height="488" role="img" aria-label="Pearl-gilded scalloped medallion — trace it to reveal the wedding date" data-i18n-aria="scratch_aria"></canvas>
           </div>
           <div class="sparkles" id="sparkles" aria-hidden="true"></div>
         </div>
@@ -1172,7 +1199,7 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
         </form>
 
         <div class="rsvp-thanks" id="rsvp-thanks" role="status" tabindex="-1" hidden>
-          <img class="thanks-mark dec" src="images/pearl-cameo-clasp.png" alt="" aria-hidden="true">
+          <img class="thanks-mark dec" src="images/pearl-cameo-clasp-clean.png" alt="" aria-hidden="true" width="368" height="512">
           <h3 class="thanks-title" id="thanks-title"></h3>
           <p class="thanks-msg" id="thanks-msg"></p>
           <p class="thanks-sum" id="thanks-sum"></p>
@@ -1185,7 +1212,7 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
 
   <!-- ───────── FOOTER ───────── -->
   <footer class="footer">
-    <img class="foot-cameo dec" src="images/pearl-cameo-clasp.png" alt="" aria-hidden="true" width="424" height="705" loading="lazy">
+    <img class="foot-cameo dec" src="images/pearl-cameo-clasp-clean.png" alt="" aria-hidden="true" width="368" height="512" loading="lazy">
     <p class="foot-mono">Claire <i>&amp;</i> Thomas</p>
     <p class="footer-date" data-i18n="hero_date">Saturday · September 18, 2027</p>
     <div class="footer-rule" aria-hidden="true"></div>
@@ -1640,9 +1667,10 @@ var CONFIG = {
   }
 
   /* ─────────────── The Pearl & Gold Medallion — HTML5 canvas scratch foil ───────────────
-     A scalloped cameo oval (no heart): pearl-gilded leaf foil + lace filigree edge hiding the date.
-     Trace with finger/mouse (destination-out) → a cleared-cell grid counts progress → at 50% it folds away
-     with a soft pearl-dust sparkle. "Lift gently to view" is the keyboard / accessibility fallback. */
+     The 3D brushed champagne-gold foil medallion (images/pearl-foil-scratch-hd.png, 640×488) is drawn
+     straight onto the canvas 1:1; tracing it (destination-out) erases real foil in a cleared-cell grid.
+     At 50% cleared the foil folds away with a soft pearl-dust sparkle and the date on cotton paper shows.
+     "Lift gently to view" is the keyboard / accessibility fallback. */
   var scratchMed = $('#scratch-med');
   var scratchWrap = $('#scratch-wrap');
   var scratchCanvas = $('#scratch-canvas');
@@ -1653,91 +1681,46 @@ var CONFIG = {
     (function(){
       var cvs = scratchCanvas;
       var ctx = cvs.getContext('2d');
-      var W = cvs.width, H = cvs.height;                 // 600 × 744 (viewBox 100 × 124)
-      var MED_D = 'M96.3 62.0 96.3 63.7 96.0 65.4 95.6 67.0 95.0 68.7 94.3 70.2 93.5 71.7 92.6 73.1 92.0 74.6 92.4 76.4 92.6 78.2 92.8 80.0 92.8 81.7 92.7 83.5 92.4 85.2 92.0 86.8 91.4 88.3 90.6 89.8 89.7 91.1 88.7 92.3 87.6 93.3 86.4 94.3 85.1 95.1 83.8 95.8 83.4 97.5 83.0 99.2 82.6 101.0 82.1 102.6 81.4 104.2 80.7 105.6 79.8 106.9 78.7 108.1 77.6 109.0 76.4 109.8 75.1 110.3 73.7 110.7 72.3 111.0 70.9 111.1 69.5 111.1 68.3 111.7 67.4 113.1 66.5 114.5 65.4 115.7 64.4 116.9 63.2 117.8 62.0 118.6 60.7 119.1 59.4 119.5 58.0 119.6 56.6 119.5 55.3 119.2 53.9 118.7 52.6 118.0 51.3 117.3 50.0 116.4 48.7 117.3 47.4 118.0 46.1 118.7 44.7 119.2 43.4 119.5 42.0 119.6 40.6 119.5 39.3 119.1 38.0 118.6 36.8 117.8 35.6 116.9 34.6 115.7 33.5 114.5 32.6 113.1 31.7 111.7 30.5 111.1 29.1 111.1 27.7 111.0 26.3 110.7 24.9 110.3 23.6 109.8 22.4 109.0 21.3 108.1 20.2 106.9 19.3 105.6 18.6 104.2 17.9 102.6 17.4 101.0 17.0 99.2 16.6 97.5 16.2 95.8 14.9 95.1 13.6 94.3 12.4 93.3 11.3 92.3 10.3 91.1 9.4 89.8 8.6 88.3 8.0 86.8 7.6 85.2 7.3 83.5 7.2 81.7 7.2 80.0 7.4 78.2 7.6 76.4 8.0 74.6 7.4 73.1 6.5 71.7 5.7 70.2 5.0 68.7 4.4 67.0 4.0 65.4 3.7 63.7 3.6 62.0 3.7 60.3 4.0 58.6 4.4 57.0 5.0 55.3 5.7 53.8 6.5 52.3 7.4 50.9 8.0 49.4 7.6 47.6 7.4 45.8 7.2 44.0 7.2 42.3 7.3 40.5 7.6 38.8 8.0 37.2 8.6 35.7 9.4 34.2 10.3 32.9 11.3 31.7 12.4 30.7 13.6 29.7 14.9 28.9 16.2 28.2 16.6 26.5 17.0 24.8 17.4 23.0 17.9 21.4 18.6 19.8 19.3 18.4 20.2 17.1 21.3 15.9 22.4 15.0 23.6 14.2 24.9 13.7 26.3 13.3 27.7 13.0 29.1 12.9 30.5 12.9 31.7 12.3 32.6 10.9 33.5 9.5 34.6 8.3 35.6 7.1 36.8 6.2 38.0 5.4 39.3 4.9 40.6 4.5 42.0 4.4 43.4 4.5 44.7 4.8 46.1 5.3 47.4 6.0 48.7 6.7 50.0 7.6 51.3 6.7 52.6 6.0 53.9 5.3 55.3 4.8 56.6 4.5 58.0 4.4 59.4 4.5 60.7 4.9 62.0 5.4 63.2 6.2 64.4 7.1 65.4 8.3 66.5 9.5 67.4 10.9 68.3 12.3 69.5 12.9 70.9 12.9 72.3 13.0 73.7 13.3 75.1 13.7 76.4 14.2 77.6 15.0 78.7 15.9 79.8 17.1 80.7 18.4 81.4 19.8 82.1 21.4 82.6 23.0 83.0 24.8 83.4 26.5 83.8 28.2 85.1 28.9 86.4 29.7 87.6 30.7 88.7 31.7 89.7 32.9 90.6 34.2 91.4 35.7 92.0 37.2 92.4 38.8 92.7 40.5 92.8 42.3 92.8 44.0 92.6 45.8 92.4 47.6 92.0 49.4 92.6 50.9 93.5 52.3 94.3 53.8 95.0 55.3 95.6 57.0 96.0 58.6 96.3 60.3Z';
-      var medPath = new Path2D();
-      medPath.addPath(new Path2D(MED_D), new DOMMatrix([W / 100, 0, 0, H / 124, 0, 0]));
-      var GW = 60, GH = 74, cw = W / GW, ch = H / GH;
-      var heartGrid = new Uint8Array(GW * GH), clearedGrid = new Uint8Array(GW * GH);
-      var totalCells = 0, clearedCells = 0;
-      for (var gy = 0; gy < GH; gy++) for (var gx = 0; gx < GW; gx++){
-        if (ctx.isPointInPath(medPath, (gx + 0.5) * cw, (gy + 0.5) * ch)){ heartGrid[gy * GW + gx] = 1; totalCells++; }
-      }
+      var W = cvs.width, H = cvs.height;                 // 640 × 488 — same aspect as pearl-foil-scratch-hd.png
+      var FOIL_SRC = 'images/pearl-foil-scratch-hd.png';
+      var GW = 64, GH = 48, cw = W / GW, ch = H / GH;
+      var cellGrid = new Uint8Array(GW * GH), clearedGrid = new Uint8Array(GW * GH);
+      var totalCells = 0, clearedCells = 0, foilReady = false;
       var RAD = 30;                                       // erase brush radius (canvas px)
       var scratching = false, lastX = null, lastY = null;
       var hintEl = $('#scratch-hint'), skipEl = $('#scratch-skip'), doneEl = $('#scratch-done'), sparklesEl = $('#sparkles');
 
-      /* ── foil artwork ── */
-      function leafPath(x, y, ang, L, Wd){
-        ctx.save(); ctx.translate(x, y); ctx.rotate(ang);
-        ctx.beginPath(); ctx.moveTo(0, 0);
-        ctx.bezierCurveTo(L * 0.32, -Wd, L * 0.72, -Wd * 0.92, L, 0);
-        ctx.bezierCurveTo(L * 0.72, Wd * 0.92, L * 0.32, Wd, 0, 0);
-        ctx.closePath();
-        var lg = ctx.createLinearGradient(0, -Wd, L, Wd);
-        lg.addColorStop(0, 'rgba(255,252,244,.55)'); lg.addColorStop(.5, 'rgba(247,236,214,.28)'); lg.addColorStop(1, 'rgba(154,124,79,.28)');
-        ctx.fillStyle = lg; ctx.fill();
-        ctx.strokeStyle = 'rgba(255,252,244,.78)'; ctx.lineWidth = 2.4; ctx.stroke();
-        ctx.beginPath(); ctx.moveTo(L * 0.08, 0); ctx.lineTo(L * 0.9, 0);
-        ctx.strokeStyle = 'rgba(154,124,79,.5)'; ctx.lineWidth = 1.6; ctx.stroke();
-        ctx.restore();
-      }
-      function pearl(x, y, r){
-        var rg = ctx.createRadialGradient(x - r * 0.35, y - r * 0.4, r * 0.1, x, y, r);
-        rg.addColorStop(0, '#FFFFFF'); rg.addColorStop(.45, '#F7EFE0'); rg.addColorStop(.82, '#D8C9AF'); rg.addColorStop(1, '#A9967A');
-        ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fillStyle = rg; ctx.fill();
-        ctx.strokeStyle = 'rgba(255,252,244,.7)'; ctx.lineWidth = 1.2; ctx.stroke();
-      }
-      function drawFoil(){
-        var u = W / 100;                                  // 1 unit = 6 px
-        ctx.clearRect(0, 0, W, H);
-        ctx.save(); ctx.clip(medPath);
-        /* 1 · pearl-champagne silk base */
-        var g = ctx.createLinearGradient(0, 0, W, H);
-        g.addColorStop(0, '#F4E9D4'); g.addColorStop(.28, '#E2CDA6'); g.addColorStop(.55, '#CDB080'); g.addColorStop(.78, '#DCC59A'); g.addColorStop(1, '#B89662');
-        ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-        /* 2 · pearl lustre from the upper-left light */
-        var r = ctx.createRadialGradient(W * 0.30, H * 0.24, 8, W * 0.30, H * 0.24, W * 0.78);
-        r.addColorStop(0, 'rgba(255,253,247,.90)'); r.addColorStop(.34, 'rgba(255,247,232,.42)'); r.addColorStop(1, 'rgba(255,247,232,0)');
-        ctx.fillStyle = r; ctx.fillRect(0, 0, W, H);
-        /* 3 · soft shade at lower-right */
-        var s = ctx.createRadialGradient(W * 0.84, H * 0.86, 8, W * 0.84, H * 0.86, W * 0.74);
-        s.addColorStop(0, 'rgba(118,86,44,.30)'); s.addColorStop(1, 'rgba(118,86,44,0)');
-        ctx.fillStyle = s; ctx.fillRect(0, 0, W, H);
-        /* 4 · dotted lace net */
-        ctx.fillStyle = 'rgba(255,252,244,.17)';
-        for (var yy = 12; yy < H; yy += 22) for (var xx = 0; xx < W; xx += 22){
-          var ox = (Math.round(yy / 22) % 2) ? 11 : 0;
-          ctx.beginPath(); ctx.arc(xx + ox, yy, 3.6, 0, Math.PI * 2); ctx.fill();
+      /* ── foil artwork · the real 3D brushed champagne-gold medallion (HD transparent PNG, drawn 1:1) ── */
+      function buildGridFromAlpha(data){
+        for (var gy = 0; gy < GH; gy++) for (var gx = 0; gx < GW; gx++){
+          var px = Math.min(W - 1, Math.floor((gx + 0.5) * cw)), py = Math.min(H - 1, Math.floor((gy + 0.5) * ch));
+          if (data[(py * W + px) * 4 + 3] > 128){ cellGrid[gy * GW + gx] = 1; totalCells++; }
         }
-        /* 5 · scalloped lace filigree border (double hairline + pearl beads) */
-        ctx.save();
-        ctx.translate(50 * u * 0.09, 62 * u * 0.09); ctx.scale(0.91, 0.91);
-        ctx.strokeStyle = 'rgba(255,252,244,.60)'; ctx.lineWidth = 2.6; ctx.stroke(medPath);
-        ctx.restore();
-        ctx.save();
-        ctx.translate(50 * u * 0.17, 62 * u * 0.17); ctx.scale(0.83, 0.83);
-        ctx.setLineDash([2.5 * u, 3.6 * u]); ctx.strokeStyle = 'rgba(154,124,79,.55)'; ctx.lineWidth = 1.6; ctx.stroke(medPath);
-        ctx.setLineDash([]); ctx.restore();
-        /* 6 · the pearl leaf vine (the motif to trace) */
-        ctx.strokeStyle = 'rgba(255,252,244,.86)'; ctx.lineWidth = 3.4; ctx.lineCap = 'round';
-        ctx.beginPath(); ctx.moveTo(50 * u, 101 * u);
-        ctx.bezierCurveTo(44 * u, 84 * u, 55 * u, 66 * u, 49.5 * u, 40 * u); ctx.stroke();
-        ctx.beginPath(); ctx.moveTo(49.5 * u, 40 * u); ctx.bezierCurveTo(47 * u, 34 * u, 49 * u, 30 * u, 50 * u, 27 * u); ctx.stroke();
-        leafPath(48.5 * u, 80 * u, 3.55, 20 * u, 7.6 * u);
-        leafPath(51.5 * u, 72 * u, -0.52, 21 * u, 7.8 * u);
-        leafPath(49.5 * u, 61 * u, 3.7, 19 * u, 7.2 * u);
-        leafPath(51.0 * u, 53 * u, -0.45, 18 * u, 6.8 * u);
-        leafPath(49.8 * u, 44 * u, 3.35, 13 * u, 5.4 * u);
-        /* 7 · pearls on the leaf tips + crown pearl */
-        pearl(28.5 * u, 79.5 * u, 4.6 * u); pearl(73.5 * u, 70.5 * u, 4.8 * u);
-        pearl(30.0 * u, 60.0 * u, 4.3 * u); pearl(69.0 * u, 50.0 * u, 4.4 * u);
-        pearl(40.5 * u, 38.5 * u, 3.7 * u); pearl(50.0 * u, 25.5 * u, 5.2 * u);
-        /* 8 · hairline glint along the top-left rim */
-        ctx.save(); ctx.translate(-1.2 * u, -1.2 * u); ctx.strokeStyle = 'rgba(255,255,250,.55)'; ctx.lineWidth = 3; ctx.stroke(medPath); ctx.restore();
-        ctx.restore();
       }
-      drawFoil();
+      function buildGridFallback(){
+        /* if pixel readback is blocked (e.g. file://), fall back to the medallion's oval silhouette */
+        for (var gy = 0; gy < GH; gy++) for (var gx = 0; gx < GW; gx++){
+          var dx = ((gx + 0.5) / GW - 0.5) / 0.49, dy = ((gy + 0.5) / GH - 0.5) / 0.47;
+          if (dx * dx + dy * dy <= 1){ cellGrid[gy * GW + gx] = 1; totalCells++; }
+        }
+      }
+      function paintFallback(){
+        var g = ctx.createLinearGradient(0, 0, W, H);
+        g.addColorStop(0, '#F4E9D4'); g.addColorStop(.5, '#CDB080'); g.addColorStop(1, '#B89662');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.ellipse(W / 2, H / 2, W * 0.48, H * 0.46, 0, 0, Math.PI * 2); ctx.fill();
+      }
+      var foilImg = new Image();
+      foilImg.onload = function(){
+        ctx.clearRect(0, 0, W, H);
+        ctx.drawImage(foilImg, 0, 0, W, H);
+        try {
+          var data = ctx.getImageData(0, 0, W, H).data;
+          buildGridFromAlpha(data);
+        } catch (err){ buildGridFallback(); }
+        foilReady = true;
+      };
+      foilImg.onerror = function(){ ctx.clearRect(0, 0, W, H); paintFallback(); buildGridFallback(); foilReady = true; };
+      foilImg.src = FOIL_SRC;
 
       function dab(x, y, r){
         ctx.globalCompositeOperation = 'destination-out';
@@ -1747,7 +1730,7 @@ var CONFIG = {
         var reach = r + cw * 0.35;
         for (var yy = y0; yy <= y1; yy++) for (var xx = x0; xx <= x1; xx++){
           var i = yy * GW + xx;
-          if (!heartGrid[i] || clearedGrid[i]) continue;
+          if (!cellGrid[i] || clearedGrid[i]) continue;
           var dx = (xx + 0.5) * cw - x, dy = (yy + 0.5) * ch - y;
           if (dx * dx + dy * dy <= reach * reach){ clearedGrid[i] = 1; clearedCells++; }
         }
@@ -1797,9 +1780,8 @@ var CONFIG = {
         if (pct() >= 0.5) revealScratch();
       }
       cvs.addEventListener('pointerdown', function(e){
-        if (scratchRevealed) return;
+        if (scratchRevealed || !foilReady) return;
         var p = pt(e);
-        if (!ctx.isPointInPath(medPath, p.x, p.y)) return;
         scratching = true; lastX = null; lastY = null;
         try { cvs.setPointerCapture(e.pointerId); } catch(err){}
         moveTo(p.x, p.y);

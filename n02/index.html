@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hannah &amp; Julian · September 18, 2027 — Digital Wedding Invitation · The Fine Rustic</title>
-<meta name="description" content="Hannah &amp; Julian invite you to a morning under glass at The Rosehill Conservatory — Saturday, September 18, 2027. The Fine Rustic · Weddings, N° 02 Blush Pearl.">
+<title>Hannah &amp; Julian · September 18, 2027</title>
+<meta name="description" content="Hannah and Julian invite you to celebrate their wedding on Saturday, 18 September 2027 at The Rosehill Conservatory, Hudson Valley, New York.">
 <meta name="theme-color" content="#FBF4F2">
-<meta property="og:title" content="Hannah &amp; Julian · 18 · 09 · 2027 — The Fine Rustic · Weddings">
-<meta property="og:description" content="N° 02 Blush Pearl — an unrolling heirloom scroll, swan cameo crest and rose conservatory morning. Digital wedding invitation.">
+<meta property="og:title" content="Hannah &amp; Julian · September 18, 2027">
+<meta property="og:description" content="Together with our families, we invite you to celebrate our wedding on Saturday, 18 September 2027 at The Rosehill Conservatory, Hudson Valley.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Fine Rustic · Weddings">
 <meta property="og:url" content="https://thefinerustic-weddings.github.io/n02/">
@@ -16,7 +16,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Hannah &amp; Julian · 18 · 09 · 2027 — The Fine Rustic · Weddings">
+<meta name="twitter:title" content="Hannah &amp; Julian · 18 · 09 · 2027">
 <meta name="twitter:image" content="https://thefinerustic-weddings.github.io/n02/images/og-1200x630.jpg">
 <link rel="canonical" href="https://thefinerustic-weddings.github.io/n02/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C99A96'/%3E%3Ccircle cx='32' cy='32' r='21' fill='none' stroke='%23FBF4F2' stroke-width='2'/%3E%3Cpath d='M32 42c-7 0-11-5-11-11 5 0 9 3 11 7 2-4 6-7 11-7 0 6-4 11-11 11z' fill='%23FBF4F2'/%3E%3C/svg%3E">
@@ -24,6 +24,9 @@
 <link rel="preload" href="assets/fonts/PinyonScript-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/n02-blush-velvet-bg-hd.jpg" as="image">
+<link rel="preload" href="images/n02-scroll-rod-clean.png" as="image">
+<link rel="preload" href="images/n02-gold-tassel-clean.png" as="image">
 <style>
 /* ═══════════════════════════════════════════════════════════════════════════
    THE FINE RUSTIC · WEDDINGS — Invitation N° 02 · Blush Pearl
@@ -76,11 +79,23 @@ html[data-lang="zh"] p,html[data-lang="zh"] li,html[data-lang="zh"] h1,html[data
 .skip-link{position:absolute;left:12px;top:-60px;z-index:120;padding:10px 16px;border-radius:999px;background:var(--ink);color:#fff;font-family:var(--f-ui);font-size:11px;letter-spacing:.12em;text-decoration:none;transition:top .2s}
 .skip-link:focus{top:12px}
 
-/* ── fixed language dock ─────────────────────────────────────────────── */
-.lang-dock{position:fixed;top:max(12px,env(safe-area-inset-top));right:12px;z-index:95;display:flex;gap:1px;padding:4px;border-radius:999px;background:rgba(255,249,247,.84);border:1px solid var(--line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 10px 24px -16px rgba(61,43,43,.45);}
-.lang-dock button{appearance:none;border:0;background:transparent;font-family:var(--f-ui);font-size:10px;font-weight:500;letter-spacing:.06em;color:var(--ink-2);padding:6px 5px;border-radius:999px;cursor:pointer;line-height:1;min-width:24px}
-.lang-dock button.on{background:var(--rose);color:#FFF7F4}
-.lang-dock button:focus-visible{outline:2px solid var(--champagne);outline-offset:1px}
+/* ── floating language trigger (top-right, whisper-quiet; hidden while the scroll is closed) ── */
+.lang-fab{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:12px;z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-family:var(--f-ui);opacity:1;transition:opacity .35s ease,visibility 0s linear 0s;}
+html.is-locked .lang-fab{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease,visibility 0s linear .35s;}
+html.is-locked .opening.is-open ~ .lang-fab{opacity:1;visibility:visible;pointer-events:auto;z-index:101;transition:opacity .45s ease .25s,visibility 0s linear 0s;}
+html.is-locked .opening.is-opening:not(.is-open) ~ .lang-fab{opacity:0;visibility:hidden;pointer-events:none;}
+.lang-trigger{display:inline-flex;align-items:center;justify-content:center;gap:5px;height:32px;min-width:48px;padding:0 10px 0 12px;border-radius:999px;border:1px solid rgba(201,174,130,.62);background:rgba(255,250,248,.74);-webkit-backdrop-filter:blur(10px) saturate(1.05);backdrop-filter:blur(10px) saturate(1.05);color:var(--ink);font-family:var(--f-ui);font-size:11.5px;font-weight:700;letter-spacing:.12em;line-height:1;cursor:pointer;box-shadow:0 8px 18px -12px rgba(61,43,43,.4),inset 0 1px 0 rgba(255,255,255,.65);-webkit-tap-highlight-color:transparent;transition:background .22s ease,border-color .22s ease;}
+.lang-trigger:hover{background:rgba(255,250,248,.92);border-color:rgba(201,174,130,.85);}
+.lang-trigger:focus-visible{outline:2px solid var(--champagne);outline-offset:3px;}
+.lang-trigger.is-open{background:rgba(255,250,248,.96);}
+.lang-chev{display:inline-block;width:0;height:0;border-left:3.2px solid transparent;border-right:3.2px solid transparent;border-top:4.2px solid var(--ink);opacity:.82;transform:translateY(1px);transition:transform .22s ease;}
+.lang-trigger[aria-expanded="true"] .lang-chev{transform:rotate(180deg) translateY(-1px);}
+.lang-menu{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(255,250,248,.92);-webkit-backdrop-filter:blur(12px) saturate(1.1);backdrop-filter:blur(12px) saturate(1.1);border:1px solid rgba(201,174,130,.58);box-shadow:0 14px 26px -14px rgba(61,43,43,.45),inset 0 1px 0 rgba(255,255,255,.7);transform-origin:top right;animation:langIn .2s cubic-bezier(.22,1,.36,1);}
+@keyframes langIn{from{opacity:0;transform:translateY(-4px) scale(.96);}to{opacity:1;transform:none;}}
+.lang-btn{appearance:none;border:0;background:none;min-width:30px;height:28px;padding:0 5px;border-radius:999px;font-family:var(--f-ui);font-size:11.5px;font-weight:600;letter-spacing:.02em;color:var(--ink-2);cursor:pointer;transition:background .2s ease,color .2s ease;-webkit-tap-highlight-color:transparent;}
+.lang-btn:hover{color:var(--ink);}
+.lang-btn.is-active{background:var(--rose);color:#FFF7F4;font-weight:700;box-shadow:0 4px 8px -4px rgba(0,0,0,.35);}
+.lang-btn:focus-visible{outline:2px solid var(--champagne);outline-offset:1px;}
 
 /* ── typography helpers ──────────────────────────────────────────────── */
 .eyebrow{margin:0 0 12px;font-family:var(--f-ui);font-weight:500;font-size:11px;letter-spacing:.30em;text-transform:uppercase;color:var(--rose);line-height:1.6;}
@@ -99,45 +114,93 @@ section{position:relative;padding:clamp(64px,12.5vw,116px) var(--gutter);}
 .story-card[data-reveal]{opacity:0;transform:translateY(22px) rotate(var(--rot,-1deg));}
 .story-card[data-reveal].in{opacity:1;transform:rotate(var(--rot,-1deg));}
 
-/* ── Chapter 00 · Opening scroll ─────────────────────────────────────── */
-.opening{position:fixed;inset:0;z-index:80;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(6px,1.6vh,18px);padding:56px 20px 44px;text-align:center;overflow:hidden;
-  background:linear-gradient(180deg,rgba(251,244,242,.30),rgba(251,244,242,.86) 72%),var(--cotton) url('images/paper-cotton-bg.jpg') center/cover no-repeat;
-  transition:opacity .85s ease,transform .85s ease,visibility 0s linear 0s;}
-.opening.is-gone{opacity:0;transform:translateY(-20px) scale(1.015);pointer-events:none;visibility:hidden;transition:opacity .85s ease,transform .85s ease,visibility 0s linear .85s;}
-.op-top{position:absolute;top:max(16px,env(safe-area-inset-top));left:18px;max-width:196px;text-align:left;display:flex;flex-direction:column;gap:3px;}
-.op-brand{margin:0;font-family:var(--f-display);font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);line-height:1.45;}
-.op-collection{margin:0;font-family:var(--f-ui);font-size:8.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--rose);line-height:1.65;}
-.op-stage{position:relative;width:min(72vw,300px);height:min(43vh,380px);flex:none;}
-.op-sheet{position:absolute;left:50%;top:50%;width:86%;height:102%;transform:translate(-50%,-50%);overflow:hidden;border-radius:5px;border:1px solid rgba(154,107,105,.25);box-shadow:0 30px 46px -24px rgba(61,43,43,.55);
-  clip-path:inset(47% 0 47% 0 round 6px);opacity:0;}
-.op-sheet-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;}
-.op-sheet-plate{position:absolute;left:50%;bottom:5%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:1px;max-width:88%;padding:10px 16px 11px;background:rgba(255,250,248,.90);border:1px solid var(--line-gold);border-radius:3px;box-shadow:0 8px 18px -12px rgba(61,43,43,.4);white-space:nowrap;}
-.op-sheet-eyebrow{font-family:var(--f-ui);font-size:7.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);}
-.op-sheet-names{font-family:var(--f-script);font-size:clamp(22px,6.4vw,30px);line-height:1.1;color:var(--ink);}
-.op-sheet-names i{font-family:var(--f-display);font-style:normal;color:var(--rose);font-size:.72em;padding:0 .13em;}
-.op-sheet-date{font-family:var(--f-ui);font-size:8px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-2);}
-.op-roll{position:absolute;inset:0;display:grid;place-items:center;transition:opacity .7s ease,transform .9s ease;}
-.op-scroll{height:100%;width:auto;max-width:100%;display:block;filter:drop-shadow(6px 20px 18px rgba(61,43,43,.20)) drop-shadow(1px 4px 5px rgba(61,43,43,.10));}
-.op-bow{position:absolute;left:50%;top:50%;height:100%;width:auto;max-width:100%;transform:translate(-50%,-50%);filter:drop-shadow(0 6px 7px rgba(61,43,43,.16));transition:transform .75s cubic-bezier(.5,0,.3,1),opacity .6s ease;pointer-events:none;}
-.op-seal{position:absolute;left:50%;top:57.8%;width:24%;aspect-ratio:1;transform:translate(-50%,-50%);background:none;border:0;padding:0;cursor:pointer;border-radius:50%;transition:transform .55s cubic-bezier(.5,0,.3,1),opacity .5s ease;}
-.op-seal img{width:100%;height:auto;display:block;filter:drop-shadow(1px 7px 9px rgba(61,43,43,.32));animation:sealBreath 3.2s ease-in-out infinite;}
-.op-seal:focus-visible{outline:2px solid var(--champagne);outline-offset:6px;}
-@keyframes sealBreath{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
-.op-copy{transition:opacity .45s ease,transform .45s ease;}
-.op-eyebrow{margin:0 0 4px;}
-.op-names{margin:0;font-family:var(--f-script);font-weight:400;font-size:clamp(42px,12.4vw,60px);line-height:1.02;color:var(--ink);display:flex;align-items:baseline;justify-content:center;gap:.14em;flex-wrap:wrap;}
-.op-names em{font-family:var(--f-display);font-style:normal;color:var(--rose);font-size:.52em;transform:translateY(-.06em);}
-.op-date{margin:6px 0 0;font-family:var(--f-ui);font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-2);}
-.op-hint{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;font-family:var(--f-ui);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-deep);}
-.hint-dot{width:7px;height:7px;border-radius:50%;background:var(--blush);box-shadow:0 0 0 0 rgba(201,154,150,.6);animation:dotPulse 2s ease-out infinite;}
-@keyframes dotPulse{0%{box-shadow:0 0 0 0 rgba(201,154,150,.65)}100%{box-shadow:0 0 0 9px rgba(201,154,150,0)}}
-.op-skip{position:absolute;bottom:max(14px,env(safe-area-inset-bottom));right:16px;background:none;border:0;font-family:var(--f-ui);font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:8px;}
-.opening.is-unrolling .op-seal{transform:translate(-50%,-32%) scale(1.22) rotate(-9deg);opacity:0;}
-.opening.is-unrolling .op-bow{transform:translate(-50%,-58%) scale(1.1) rotate(2.5deg);opacity:0;}
-.opening.is-unrolling .op-roll{opacity:0;transform:translateY(-7%) scale(1.05);transition-delay:.32s;}
-.opening.is-unrolling .op-copy{opacity:0;transform:translateY(10px);}
-.opening.is-unrolling .op-sheet{animation:sheetUnroll 1.15s cubic-bezier(.65,.05,.2,1) .34s forwards;}
-@keyframes sheetUnroll{0%{clip-path:inset(47% 0 47% 0 round 6px);opacity:0}12%{opacity:1}100%{clip-path:inset(0 0 0 0 round 5px);opacity:1}}
+/* ───────────────────────── Chapter 00 · Opening — Blush Velvet Twin-Rod Scroll + Gold Tassel (v2) ─────────────────────────
+   FULL-BLEED 100vw × 100dvh on phones (centred 9:16 frame on desktop ≥760px), ZERO text while closed.
+   · closed : two blush-velvet rollers with antique-gold finials (n02-scroll-rod-clean.png, right mirrored)
+              meet seam-to-seam at the centre over the HD blush velvet ground (n02-blush-velvet-bg-hd.jpg);
+              the braided gold cord + tassel (n02-gold-tassel-clean.png) ties both rollers.
+   · pull   : dragging the tassel down / sideways draws the cord down and parts the rollers a touch (2–8 %).
+   · open   : ① cord slips down & fades (0 → .52 s)  ② rollers unroll from the seam to the screen edges
+              (.28 → 1.65 s, cubic-bezier(.22,1,.36,1)) casting rolling shadows while the letter clip-path opens
+              from the centre → white cotton letter with a double gold hairline frame · Hannah & Julian · 18 · 09 · 2027 */
+.opening{position:fixed;inset:0;z-index:100;overflow:hidden;
+  background:radial-gradient(95% 70% at 50% 42%, #6B3A44 0%, #4A2530 58%, #2C141C 100%);
+  opacity:1;transition:opacity .7s ease,transform .9s cubic-bezier(.22,1,.36,1),visibility 0s linear 0s;will-change:opacity,transform;}
+.opening.is-gone{opacity:0;transform:scale(1.03);visibility:hidden;pointer-events:none;transition:opacity .7s ease,transform .9s cubic-bezier(.22,1,.36,1),visibility 0s linear .7s;}
+.opening.is-quiet,.opening.is-quiet *{transition:none !important;animation:none !important;}
+.opening.is-dragging,.opening.is-dragging *{transition:none !important;}
+.vr-frame{--fh:100dvh;--fw:100vw;--rh:67dvh;--rw:calc(var(--rh) * 0.14864);--vsliver:calc(var(--rw) * 0.393);
+  position:absolute;inset:0;overflow:hidden;background:#7A4650 url('images/n02-blush-velvet-bg-hd.jpg') center/cover no-repeat;}
+/* the white cotton letter (unrolls from the centre) */
+.vr-letter{position:absolute;left:0;width:100%;top:calc(var(--fh) * 0.46 - var(--rh) * 0.5);height:var(--rh);z-index:1;background-color:#FCFAF7;
+  background-image:radial-gradient(120% 86% at 50% 40%, rgba(255,255,255,.86) 0%, rgba(255,253,250,.80) 58%, rgba(236,223,211,.58) 100%), url('images/paper-cotton-bg.jpg');
+  background-size:cover,cover;background-position:center,center;
+  clip-path:inset(0 calc(50% - var(--pull,0) * 14px) 0 calc(50% - var(--pull,0) * 14px));
+  transition:clip-path .42s cubic-bezier(.22,1,.36,1);will-change:clip-path;}
+.vr-letter-frame{position:absolute;left:calc(var(--vsliver) + 11px);right:calc(var(--vsliver) + 11px);top:13px;bottom:13px;
+  border:1px solid rgba(190,155,100,.86);border-radius:2px;pointer-events:none;opacity:0;transition:opacity .9s ease .85s;}
+.vr-letter-frame::before{content:'';position:absolute;inset:4px;border:1px solid rgba(201,174,130,.55);border-radius:1px;}
+.opening.is-opening .vr-letter-frame,.opening.is-open .vr-letter-frame{opacity:1;}
+.vr-letter-body{position:absolute;left:calc(var(--vsliver) + 20px);right:calc(var(--vsliver) + 20px);top:13px;bottom:13px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px 10px 84px;}
+.vr-letter-body > *{opacity:0;transform:translateY(10px);transition:opacity .8s ease 1.05s,transform .95s cubic-bezier(.22,1,.36,1) 1.05s;}
+.opening.is-opening .vr-letter-body > *,.opening.is-open .vr-letter-body > *{opacity:1;transform:none;}
+.vr-kicker{margin:0;font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#8A5C5A;line-height:1.4;}
+html[data-lang="ko"] .vr-kicker,html[data-lang="ja"] .vr-kicker,html[data-lang="zh"] .vr-kicker{letter-spacing:.1em;}
+.vr-names{margin:12px 0 0;font-family:var(--f-script);font-weight:400;font-size:clamp(46px,13.4vw,78px);line-height:.94;color:var(--ink);}
+.vr-names span,.vr-names em{display:block;}
+.vr-names em{font-style:normal;font-family:var(--f-display);font-size:.34em;line-height:1;color:#A98757;margin:.12em 0 .04em;}
+.vr-rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px 0 12px;}
+.vr-rule::before,.vr-rule::after{content:"";width:46px;height:1px;background:#B49763;opacity:.75;}
+.vr-rule i{width:6px;height:6px;background:#B49763;transform:rotate(45deg);display:block;}
+.vr-date{margin:0;font-family:var(--f-display);font-size:clamp(17px,4.8vw,22px);font-weight:400;letter-spacing:.1em;color:var(--ink);}
+.vr-day{margin:6px 0 0;font-family:var(--f-ui);font-size:11.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+html[data-lang="ko"] .vr-day,html[data-lang="ja"] .vr-day,html[data-lang="zh"] .vr-day{letter-spacing:.1em;}
+.vr-place{margin:10px 0 0;font-family:var(--f-ui);font-size:13.5px;font-weight:500;line-height:1.45;letter-spacing:.01em;color:var(--ink-2);}
+.vr-place span{display:block;text-wrap:balance;}
+.vr-place .vr-pdot{display:none;}
+.vr-enter{position:absolute;left:0;right:0;bottom:20px;margin:0 auto;width:max-content;max-width:calc(100% - 2 * var(--vsliver) - 44px);
+  min-height:48px;padding:0 28px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid rgba(233,214,174,.92);
+  background:linear-gradient(135deg,#EBDAB4,#C9AE82 55%,#B2925F);color:#2A1D12;font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;line-height:1.3;cursor:pointer;
+  box-shadow:0 16px 26px -16px rgba(60,30,26,.7),inset 0 1px 0 rgba(255,255,255,.5);
+  opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .55s ease .12s,transform .55s cubic-bezier(.22,1,.36,1) .12s,filter .25s ease;}
+.vr-enter:hover{filter:brightness(1.05);}
+.vr-enter:focus-visible{outline:2px solid #EBDAB4;outline-offset:3px;}
+.opening.is-open .vr-enter{opacity:1;transform:none;pointer-events:auto;}
+html[data-lang="ko"] .vr-enter,html[data-lang="ja"] .vr-enter,html[data-lang="zh"] .vr-enter{letter-spacing:.06em;}
+/* the two velvet rollers — seam-to-seam at the centre when closed */
+.vr-rod{position:absolute;top:calc(var(--fh) * 0.46 - var(--rh) * 0.5);width:var(--rw);height:var(--rh);z-index:5;pointer-events:none;will-change:transform;transition:transform .42s cubic-bezier(.22,1,.36,1);}
+.vr-rod img{display:block;width:100%;height:100%;object-fit:fill;user-select:none;-webkit-user-drag:none;pointer-events:none;filter:drop-shadow(0 20px 22px rgba(38,16,22,.42)) drop-shadow(2px 5px 7px rgba(38,16,22,.30));}
+.vr-rod--l{left:calc(50% - var(--rw) * 0.934);transform:translateX(calc(var(--pull,0) * -16px));}
+.vr-rod--r{left:calc(50% - var(--rw) * 0.059);transform:translateX(calc(var(--pull,0) * 16px));}
+.vr-rod--r img{transform:scaleX(-1);}
+/* rolling shadow each roller casts on the letter inside it (soft vertical ends) */
+.vr-rod::after{content:'';position:absolute;top:11%;bottom:11%;width:calc(var(--rw) * .56);pointer-events:none;
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 14%,#000 84%,rgba(0,0,0,0) 100%);
+  mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 14%,#000 84%,rgba(0,0,0,0) 100%);}
+.vr-rod--l::after{left:calc(100% - var(--rw) * 0.057);background:linear-gradient(90deg,rgba(58,28,32,.36) 0%,rgba(58,28,32,.17) 34%,rgba(58,28,32,0) 100%);}
+.vr-rod--r::after{right:calc(100% - var(--rw) * 0.051);background:linear-gradient(270deg,rgba(58,28,32,.36) 0%,rgba(58,28,32,.17) 34%,rgba(58,28,32,0) 100%);}
+/* the gold braided cord + tassel (tap or drag it) */
+.vr-tassel{position:absolute;left:0;top:calc(var(--fh) * 0.44 - var(--fw) * 0.0922);width:100%;display:block;margin:0;padding:0;border:0;background:none;cursor:grab;touch-action:none;-webkit-tap-highlight-color:transparent;z-index:8;transform-origin:50% 12%;
+  transform:translateY(calc(var(--pull,0) * 44px)) rotate(calc(var(--pull,0) * 1.4deg));transition:transform .42s cubic-bezier(.22,1,.36,1);}
+.vr-tassel:active{cursor:grabbing;}
+.vr-tassel img{display:block;width:100%;height:auto;pointer-events:none;user-select:none;-webkit-user-drag:none;filter:drop-shadow(0 10px 12px rgba(38,16,22,.30)) drop-shadow(0 2px 3px rgba(38,16,22,.22));}
+.vr-tassel:focus-visible{outline:2px solid #EBDAB4;outline-offset:-8px;border-radius:14px;}
+.opening.is-opening .vr-tassel{animation:vrTasselOff .52s cubic-bezier(.33,0,.4,1) both;pointer-events:none;}
+@keyframes vrTasselOff{0%{transform:translateY(0) rotate(0) scale(1);opacity:1;}30%{transform:translateY(5%) rotate(1.1deg) scale(.995);opacity:.97;}65%{transform:translateY(12%) rotate(2deg) scale(.98);opacity:.72;}100%{transform:translateY(26%) rotate(3.2deg) scale(.96);opacity:0;}}
+.opening.is-opening .vr-rod--l{animation:vrRodL 1.37s cubic-bezier(.22,1,.36,1) .28s both;}
+.opening.is-opening .vr-rod--r{animation:vrRodR 1.37s cubic-bezier(.22,1,.36,1) .28s both;}
+.opening.is-opening .vr-letter{animation:vrClip 1.37s cubic-bezier(.22,1,.36,1) .28s both;}
+@keyframes vrRodL{from{transform:translateX(0);}to{transform:translateX(calc(var(--fw) * -0.5 + var(--rw) * 0.384));}}
+@keyframes vrRodR{from{transform:translateX(0);}to{transform:translateX(calc(var(--fw) * 0.5 - var(--rw) * 0.384));}}
+@keyframes vrClip{from{clip-path:inset(0 50% 0 50%);}to{clip-path:inset(0 0 0 0);}}
+/* desktop ≥760px — a centred 9:16 showroom card */
+@media (min-width:760px){
+  .vr-frame{inset:auto;left:50%;top:0;right:auto;bottom:auto;transform:translateX(-50%);width:calc(100dvh * 9 / 16);height:100dvh;max-width:100vw;
+    --fw:min(100vw,calc(100dvh * 9 / 16));box-shadow:0 30px 80px -30px rgba(20,6,10,.78);}
+  .vr-names{font-size:clamp(42px,5.6vw,72px);}
+  .vr-date{font-size:16px;}
+}
 
 /* ── Chapter 01 · Hero ───────────────────────────────────────────────── */
 .hero{padding-top:max(76px,calc(env(safe-area-inset-top) + 64px));text-align:center;}
@@ -387,7 +450,6 @@ textarea.f-in{resize:vertical;min-height:88px;}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);z-index:98;max-width:calc(100vw - 32px);padding:11px 18px;border-radius:999px;background:rgba(61,43,43,.93);color:#FFF6F2;font-family:var(--f-ui);font-size:10.5px;letter-spacing:.08em;text-align:center;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 14px 28px -12px rgba(0,0,0,.5);line-height:1.5;}
 .toast.show{opacity:1;transform:translate(-50%,0);}
 .petal-layer{position:fixed;inset:0;width:100%;height:100%;z-index:70;pointer-events:none;}
-.demo-wm{position:fixed;left:50%;bottom:7px;transform:translateX(-50%);z-index:60;font-family:var(--f-ui);font-size:8px;letter-spacing:.32em;text-transform:uppercase;color:rgba(61,43,43,.30);pointer-events:none;white-space:nowrap;}
 
 /* ── desktop refinements ─────────────────────────────────────────────── */
 @media (min-width:820px){
@@ -405,8 +467,6 @@ textarea.f-in{resize:vertical;min-height:88px;}
   .note-sheet{margin-top:20px;}
   .arch{width:384px;}
   .editorial{width:404px;}
-  .op-stage{width:344px;height:min(50vh,440px);}
-  .op-top{left:28px;max-width:240px;}
   .hero-crest{width:146px;}
 }
 @media (min-width:820px) and (max-width:980px){
@@ -434,20 +494,12 @@ textarea.f-in{resize:vertical;min-height:88px;}
 
 /* micro-labels: never wispy 8–10px */
 .skip-link{font-size:12px;letter-spacing:.06em}
-.lang-dock button{font-size:11.5px;min-width:29px;padding:7px 6px;letter-spacing:.02em}
 .eyebrow{font-size:12px;letter-spacing:.18em;color:var(--label);line-height:1.3}
 
 /* section lead copy → crisp upright sans */
 .lead{font-family:var(--f-ui);font-style:normal;font-weight:400;font-size:clamp(15.5px,4.15vw,17px);line-height:var(--lh-body);letter-spacing:.005em;color:var(--ink-2);max-width:32em;text-wrap:balance}
 
-/* Chapter 00 · Opening scroll */
-.op-brand{font-size:12px;letter-spacing:.16em}
-.op-collection{font-size:11.5px;letter-spacing:.04em;text-transform:none;color:var(--label)}
-.op-sheet-eyebrow{font-size:11.5px;letter-spacing:.14em;color:var(--label)}
-.op-sheet-date{font-size:11.5px;letter-spacing:.04em;color:var(--ink-2)}
-.op-date{font-size:12px;letter-spacing:.06em;text-transform:none;font-weight:500;color:var(--ink-2)}
-.op-hint{font-size:12.5px;letter-spacing:.01em;text-transform:none;font-weight:500;color:var(--ink-2)}
-.op-skip{font-size:12px;letter-spacing:.02em;text-transform:none;font-weight:500;color:var(--label)}
+
 
 /* Chapter 01 · Hero */
 .hero-date{font-size:clamp(16px,4.5vw,20px);letter-spacing:.035em;text-transform:none;line-height:1.3;color:var(--ink)}
@@ -594,6 +646,75 @@ html[data-lang="zh"] p,html[data-lang="zh"] li{ line-height:var(--lh-body); }
 .ft-mail:focus-visible{outline:2px solid var(--champagne);outline-offset:3px;}
 html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"] .ft-mail{letter-spacing:.08em;}
 
+/* ═══════════════════════════════════════════════════════════════════════════
+   BORDERLESS MOBILE READING — ≤759 px (the phone itself is the card)
+   100 % width · border-radius 0 · no side borders · no box-shadow, edge-to-edge
+   on one continuous sheet of cotton paper (body::before paper-cotton-bg.jpg).
+   ═══════════════════════════════════════════════════════════════════════════ */
+@media (max-width:759px){
+  html{scroll-padding-top:12px;}
+  section{padding-left:20px;padding-right:20px;}
+  .wrap{max-width:none;}
+  /* Hero — full-bleed conservatory arch feathered into the sheet */
+  .hero{padding:64px 0 14px;background:transparent;overflow:hidden;}
+  .arch{width:100vw;max-width:none;margin:26px calc(50% - 50vw) 0;border-radius:0;}
+  .arch::before{display:none;}
+  .arch-frame{border-radius:0;border:0;border-left:0;border-right:0;box-shadow:none;}
+  .arch-frame::after{display:none;}
+  .arch-frame img{-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 7%,#000 80%,rgba(0,0,0,0) 100%);mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,#000 7%,#000 80%,rgba(0,0,0,0) 100%);}
+  .arch-sprig{right:22px;bottom:24px;}
+  .scroll-cue{margin-top:18px;}
+  /* Editorial couple photo — full-bleed */
+  .editorial{width:100%;margin:38px 0 0;}
+  .ed-card{border-radius:0;border:0;border-left:0;border-right:0;box-shadow:none;background:transparent;padding:0;transform:none;}
+  .fv-frame{padding:0;border:0;border-left:0;border-right:0;box-shadow:none;background:transparent;}
+  .ed-wild{left:16px;top:10px;}
+  /* Countdown panel */
+  .countdown{padding-left:0;padding-right:0;}
+  .countdown .cd-panel{max-width:none;width:100%;border-radius:0;border-left:0;border-right:0;box-shadow:none;}
+  .countdown .cd-panel::before{display:none;}
+  /* Story cards — flat, edge-to-edge */
+  .story{overflow:hidden;}
+  .story-deck{gap:44px;}
+  .story-card{width:calc(100% + 40px);margin-left:-20px;margin-right:-20px;max-width:none;border-radius:0;border:0;border-left:0;border-right:0;box-shadow:none;background:transparent;padding:0 20px 6px;transform:none;}
+  .story-card[data-reveal]{transform:translateY(22px);}
+  .story-card[data-reveal].in{transform:none;}
+  .story-card::before{display:none;}
+  .story-card:nth-child(1),.story-card:nth-child(2),.story-card:nth-child(3){--rot:0deg;}
+  .sc-photo{margin:0 -20px;padding:0;border:0;border-left:0;border-right:0;background:transparent;}
+  .sc-body{padding:16px 0 0;}
+  .sc-no{top:12px;left:12px;}
+  .sc-sprig{right:20px;top:-10px;}
+  .story-card:nth-child(2) .sc-sprig{left:20px;}
+  /* Family note sheet */
+  .note{padding-left:0;padding-right:0;}
+  .note-sheet{max-width:none;width:100%;border-radius:0;border:0;border-left:0;border-right:0;box-shadow:none;padding:44px 24px 34px;}
+  .note-sheet::before{display:none;}
+  /* Calendar drawer */
+  .cal-wrap{max-width:none;}
+  .cal-drawer{border-radius:0;border-left:0;border-right:0;box-shadow:none;width:calc(100% + 40px);margin-left:-20px;margin-right:-20px;}
+  /* Venue plate + card */
+  .venue-plate{max-width:none;width:calc(100% + 40px);margin-left:-20px;margin-right:-20px;}
+  .venue-plate img{border-radius:0;border:0;border-left:0;border-right:0;box-shadow:none;}
+  .venue-plate figcaption{padding:0 20px;}
+  .venue-card{max-width:none;width:calc(100% + 40px);margin-left:-20px;margin-right:-20px;border-radius:0;border-left:0;border-right:0;box-shadow:none;padding-left:24px;padding-right:24px;}
+  /* Travel & stay cards */
+  .travel-grid{max-width:none;}
+  .stay{border-radius:0;border-left:0;border-right:0;box-shadow:none;width:calc(100% + 40px);margin-left:-20px;margin-right:-20px;padding-left:24px;padding-right:24px;}
+  /* Registry */
+  .registry{max-width:none;width:calc(100% + 40px);margin-left:-20px;margin-right:-20px;border-radius:0;border-left:0;border-right:0;padding-left:24px;padding-right:24px;}
+  /* RSVP */
+  .rs-form{max-width:none;width:calc(100% + 40px);margin-left:-20px;margin-right:-20px;border-radius:0;border-left:0;border-right:0;box-shadow:none;padding-left:24px;padding-right:24px;}
+  .rs-done{max-width:none;width:100%;}
+  .rs-done-card{border-radius:0;border-left:0;border-right:0;box-shadow:none;width:calc(100% + 40px);margin-left:-20px;margin-right:-20px;padding-left:24px;padding-right:24px;}
+  /* Footer */
+  .closing{padding-left:24px;padding-right:24px;}
+  .swatches{max-width:none;}
+  .faq-list{max-width:none;}
+  .travel-foot{max-width:none;}
+  .timeline{max-width:none;padding-left:30px;}
+}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001s !important;animation-iteration-count:1 !important;transition-duration:.001s !important;}
   [data-reveal]{opacity:1;transform:none;}
@@ -605,50 +726,42 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
 <body>
 <a class="skip-link" href="#hero" data-i18n="skip_to_invite">Skip to the invitation</a>
 
-<!-- fixed 6-language dock -->
-<nav class="lang-dock" id="lang-dock" data-i18n-aria="lang_aria" aria-label="Choose language">
-  <button type="button" data-setlang="en" class="on" aria-pressed="true">EN</button>
-  <button type="button" data-setlang="ko" aria-pressed="false">KR</button>
-  <button type="button" data-setlang="es" aria-pressed="false">ES</button>
-  <button type="button" data-setlang="fr" aria-pressed="false">FR</button>
-  <button type="button" data-setlang="ja" aria-pressed="false">JP</button>
-  <button type="button" data-setlang="zh" aria-pressed="false">ZH</button>
-</nav>
-
-<!-- ════════ Chapter 00 · Opening scroll (heirloom cotton scroll) ════════ -->
-<div class="opening" id="opening" role="dialog" aria-modal="true" aria-labelledby="op-names" data-i18n-aria="op_dialog_aria">
-  <div class="op-top">
-    <p class="op-brand" data-i18n="op_brand">The Fine Rustic</p>
-    <p class="op-collection" data-i18n="op_collection">Weddings · N° 02 Blush Pearl</p>
-  </div>
-
-  <div class="op-stage" id="op-stage">
-    <div class="op-sheet" aria-hidden="true">
-      <img class="op-sheet-img" src="images/pergola-watercolor.jpg" alt="">
-      <div class="op-sheet-plate">
-        <span class="op-sheet-eyebrow" data-i18n="op_invited">You are invited</span>
-        <span class="op-sheet-names"><span data-i18n="name_a">Hannah</span><i>&amp;</i><span data-i18n="name_b">Julian</span></span>
-        <span class="op-sheet-date" data-i18n="op_date">18 · 09 · 2027 · Hudson Valley</span>
+<!-- ════════ Chapter 00 · Opening — blush velvet twin-rod scroll + gold tassel ════════ -->
+<div class="opening" id="opening" role="dialog" aria-modal="true" aria-label="Wedding invitation" data-i18n-aria="op_dialog_aria">
+  <div class="vr-frame" id="vr-frame">
+    <div class="vr-letter" id="vr-letter">
+      <span class="vr-letter-frame" aria-hidden="true"></span>
+      <div class="vr-letter-body">
+        <p class="vr-kicker" data-i18n="hero_eyebrow">Together with our families</p>
+        <p class="vr-names"><span data-i18n="name_a">Hannah</span><em aria-hidden="true">&amp;</em><span data-i18n="name_b">Julian</span></p>
+        <span class="vr-rule" aria-hidden="true"><i></i></span>
+        <p class="vr-date">18 · 09 · 2027</p>
+        <p class="vr-day" data-i18n="op_card_day">Saturday</p>
+        <p class="vr-place"><span data-i18n="op_card_place">The Rosehill Conservatory</span><span class="vr-pdot" aria-hidden="true">·</span><span data-i18n="op_card_place2">Hudson Valley</span></p>
       </div>
+      <button class="vr-enter" id="vr-enter" type="button" data-i18n="op_enter">Enter the invitation</button>
     </div>
-
-    <div class="op-roll" id="op-roll">
-      <img class="op-scroll" src="images/cotton-scroll.png" alt="" data-i18n-alt="alt_scroll">
-      <img class="op-bow" src="images/silk-bow.png" alt="">
-      <button type="button" class="op-seal" id="op-seal" data-i18n-aria="op_seal_aria" aria-label="Untie the silk ribbon and unroll the invitation">
-        <img src="images/wax-seal-blush.png" alt="">
-      </button>
-    </div>
+    <div class="vr-rod vr-rod--l" aria-hidden="true"><img src="images/n02-scroll-rod-clean.png" alt="" width="158" height="1063" draggable="false"></div>
+    <div class="vr-rod vr-rod--r" aria-hidden="true"><img src="images/n02-scroll-rod-clean.png" alt="" width="158" height="1063" draggable="false"></div>
+    <button class="vr-tassel" id="vr-tassel" type="button" aria-label="Tap or pull the gold tassel to unroll the invitation" data-i18n-aria="op_tassel_aria">
+      <img src="images/n02-gold-tassel-clean.png" alt="" width="864" height="830" draggable="false">
+    </button>
   </div>
+</div>
 
-  <div class="op-copy">
-    <p class="eyebrow op-eyebrow" data-i18n="op_invited">You are invited</p>
-    <p class="op-names" id="op-names"><span data-i18n="name_a">Hannah</span><em>&amp;</em><span data-i18n="name_b">Julian</span></p>
-    <p class="op-date" data-i18n="op_date">18 · 09 · 2027 · Hudson Valley</p>
-    <p class="op-hint"><span class="hint-dot" aria-hidden="true"></span><span data-i18n="op_hint">Tap the blush seal to unroll</span></p>
+<!-- floating language trigger (top-right, whisper-quiet) -->
+<div class="lang-fab" id="lang-fab">
+  <button type="button" class="lang-trigger" id="lang-trigger" aria-expanded="false" aria-controls="lang-menu" aria-haspopup="true" data-i18n-aria="lang_aria" aria-label="Choose language">
+    <span id="lang-code">EN</span><span class="lang-chev" aria-hidden="true"></span>
+  </button>
+  <div class="lang-menu" id="lang-menu" role="group" data-i18n-aria="lang_aria" aria-label="Choose language" hidden>
+    <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">KR</button>
+    <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+    <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+    <button type="button" class="lang-btn" data-lang="ja" aria-pressed="false">JP</button>
+    <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">ZH</button>
   </div>
-
-  <button type="button" class="op-skip" id="op-skip" data-i18n="op_skip">Skip intro</button>
 </div>
 
 <main id="invitation">
@@ -681,12 +794,6 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
           <figure class="fv-frame tone-natural" id="fv-frame">
             <img id="couple-photo" src="images/couple-editorial.jpg" alt="" data-i18n-alt="alt_couple">
           </figure>
-          <p class="ed-cap" data-i18n="hero_photo_cap">Sample couple photo — swap for your own in the kit</p>
-          <div class="tone-bar" role="group" data-i18n-aria="tone_label" aria-label="Photo tone">
-            <button type="button" data-tone="natural" class="on" aria-pressed="true" data-i18n="tone_natural">Natural</button>
-            <button type="button" data-tone="warm" aria-pressed="false" data-i18n="tone_warm">Warm</button>
-            <button type="button" data-tone="bw" aria-pressed="false" data-i18n="tone_bw">Classic B&amp;W</button>
-          </div>
         </div>
         <img class="ed-wild dec" src="images/wildflowers.png" alt="" data-i18n-alt="alt_wild" aria-hidden="true">
       </div>
@@ -858,7 +965,6 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
       </figure>
 
       <div class="venue-card">
-        <span class="badge" data-i18n="vn_badge">Sample venue · Demo</span>
         <h3 class="venue-name" data-i18n="vn_title">The Rosehill Conservatory</h3>
         <p class="venue-addr" id="venue-addr" data-i18n="vn_addr">118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572 — sample address</p>
         <ul class="venue-notes">
@@ -909,7 +1015,6 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
 
         <article class="stay" data-reveal>
           <span class="stay-no" aria-hidden="true">02</span>
-          <span class="badge" data-i18n="stay_badge">Sample listing · Demo</span>
           <h3 class="stay-name" data-i18n="tr_h1_name">The Rosewood Inn · Rhinebeck</h3>
           <p class="stay-meta" data-i18n="tr_h1_meta">6-minute drive · from $295 / night · sample</p>
           <p class="stay-note" data-i18n="tr_h1_note">A twenty-room garden inn with a rose courtyard and breakfast on the porch.</p>
@@ -918,7 +1023,6 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
 
         <article class="stay" data-reveal>
           <span class="stay-no" aria-hidden="true">03</span>
-          <span class="badge" data-i18n="stay_badge">Sample listing · Demo</span>
           <h3 class="stay-name" data-i18n="tr_h2_name">Pergola House · Hudson</h3>
           <p class="stay-meta" data-i18n="tr_h2_meta">15-minute drive · from $340 / night · sample</p>
           <p class="stay-note" data-i18n="tr_h2_note">A restored 1830s townhouse of nine suites, a library lounge and a fireside tea room.</p>
@@ -986,7 +1090,6 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
       </div>
 
       <form class="rs-form" id="rs-form" hidden novalidate>
-        <p class="rs-demo" data-i18n="rs_demo">Demo mode — nothing leaves this page.</p>
         <label class="f"><span class="f-lbl" data-i18n="lbl_name">Full name</span>
           <input class="f-in" id="rs-name" name="name" type="text" autocomplete="name" placeholder="Your name" data-i18n-ph="ph_name"></label>
         <fieldset class="f">
@@ -1046,15 +1149,9 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
     <p class="closing-date" data-i18n="cl_date">18 · 09 · 2027 · Rhinebeck, New York</p>
     <p class="closing-thanks" data-i18n="cl_thanks">Thank you for being part of our story.</p>
     <div class="flourish" aria-hidden="true"><i></i><b></b><i></i></div>
-    <button type="button" class="btn btn-replay" id="replay-btn" data-i18n="ft_replay">Unroll the scroll again</button>
-    <p class="ft-brand" data-i18n="ft_brand">The Fine Rustic · Weddings</p>
-    <p class="ft-meta"><span data-i18n="ft_collection">N° 02 · Blush Pearl</span><span class="dot" aria-hidden="true">·</span><span data-i18n="ft_demo">Demo invitation · sample couple &amp; venue</span></p>
     <a class="ft-mail" href="mailto:thefinerustic@gmail.com" data-i18n="ft_inquiries">Inquiries</a>
-    <p class="ft-copy" data-i18n="ft_copy">© 2027 The Fine Rustic · Weddings</p>
   </div>
 </footer>
-
-<div class="demo-wm" aria-hidden="true">N° 02 · BLUSH PEARL · DEMO</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <canvas class="petal-layer" id="petal-layer" aria-hidden="true"></canvas>
 
@@ -1082,12 +1179,14 @@ window.WEDDING_CONFIG = {
    ════════════════════════════════════════════════════════════════════════════ */
 var I18N = {
   en: {
-    doc_title: 'Hannah & Julian · September 18, 2027 — Digital Wedding Invitation · The Fine Rustic',
+    doc_title: 'Hannah & Julian · September 18, 2027',
     skip_to_invite: 'Skip to the invitation', lang_aria: 'Choose language',
     op_brand: 'The Fine Rustic', op_collection: 'Weddings · N° 02 Blush Pearl',
     op_invited: 'You are invited', op_date: '18 · 09 · 2027 · Hudson Valley',
     op_hint: 'Tap the blush seal to unroll', op_seal_aria: 'Untie the silk ribbon and unroll the invitation',
     op_skip: 'Skip intro', op_dialog_aria: 'Opening scroll of the invitation',
+    op_card_day: 'Saturday', op_card_place: 'The Rosehill Conservatory', op_card_place2: 'Hudson Valley',
+    op_enter: 'Enter the invitation', op_tassel_aria: 'Tap or pull the gold tassel to unroll the invitation',
     name_a: 'Hannah', name_b: 'Julian',
     alt_scroll: 'An heirloom cotton scroll tied with a champagne silk ribbon, closed by a dusty blush wax seal with a rose',
     hero_eyebrow: 'Together with our families', hero_date: 'Saturday · September 18, 2027',
@@ -1141,11 +1240,11 @@ var I18N = {
     cal_btn: 'Keep This Day', cal_hint: 'Save the morning to your calendar',
     cal_google: 'Google Calendar', cal_apple: 'Apple Calendar (.ics)', cal_yahoo: 'Yahoo Calendar', cal_outlook: 'Outlook Calendar (.ics)',
     cal_toast: 'Calendar file saved (.ics)', cal_title: 'Hannah & Julian — Wedding',
-    cal_desc: 'Ceremony 11:00 AM · Champagne & canapés · Luncheon under glass · Cake & toasts · Golden-hour send-off. Garden formal in blush and champagne. The Fine Rustic demo invitation.',
+    cal_desc: 'Ceremony 11:00 AM · Champagne & canapés · Luncheon under glass · Cake & toasts · Golden-hour send-off. Garden formal in blush and champagne.',
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: 'Chapter 07 · The venue', vn_title: 'The Rosehill Conservatory',
     vn_sub: 'A heritage glasshouse in the Hudson Valley — iron arches, climbing blush roses and morning light pouring through the dome.',
-    vn_badge: 'Sample venue · Demo', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572 — sample address',
+    vn_badge: 'Sample venue · Demo', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
     vn_parking: 'Complimentary valet opens at 10:15 AM at the pergola gate.',
     vn_shuttle: 'A vintage shuttle leaves both partner hotels at 10:15 AM.',
     vn_arrive: 'Please arrive by 10:45 AM; the ceremony begins promptly at eleven.',
@@ -1157,15 +1256,15 @@ var I18N = {
     sw1: 'Dusty Blush', sw2: 'Antique Rose', sw3: 'Warm Champagne', sw4: 'Soft Blush Cotton', sw5: 'Deep Plum-Espresso',
     tr_eyebrow: 'Chapter 09 · Travel & stay', tr_title: 'Getting There & Staying Over',
     tr_air_title: 'Getting here',
-    tr_air_body: 'Stewart International (SWF) is 40 minutes by car; Amtrak from New York Penn stops at Rhinecliff, 15 minutes from the conservatory. Sample travel notes for this demo.',
+    tr_air_body: 'Stewart International (SWF) is 40 minutes by car; Amtrak from New York Penn stops at Rhinecliff, 15 minutes from the conservatory.',
     tr_shuttle: 'Shuttle',
     tr_shuttle_body: 'A vintage shuttle loops between both hotels and the conservatory from 10:15 AM and returns after the send-off.',
     stay_badge: 'Sample listing · Demo',
-    tr_h1_name: 'The Rosewood Inn · Rhinebeck', tr_h1_meta: '6-minute drive · from $295 / night · sample',
+    tr_h1_name: 'The Rosewood Inn · Rhinebeck', tr_h1_meta: '6-minute drive · from $295 / night',
     tr_h1_note: 'A twenty-room garden inn with a rose courtyard and breakfast on the porch.', tr_h1_btn: 'View on map',
-    tr_h2_name: 'Pergola House · Hudson', tr_h2_meta: '15-minute drive · from $340 / night · sample',
+    tr_h2_name: 'Pergola House · Hudson', tr_h2_meta: '15-minute drive · from $340 / night',
     tr_h2_note: 'A restored 1830s townhouse of nine suites, a library lounge and a fireside tea room.', tr_h2_btn: 'View on map',
-    tr_block: 'A small room block is held at each hotel — mention Hannah & Julian when booking (code HJ2027). Sample listings.',
+    tr_block: 'A small room block is held at each hotel — mention Hannah & Julian when booking (code HJ2027).',
     fq_eyebrow: 'Chapter 10 · Good to know', fq_title: 'Questions & Gifts',
     q1: 'Can I bring a plus-one?', a1: 'Your invitation reserves seats for the names on your envelope. If you would like to bring a guest, write to us and we will do our best.',
     q2: 'What should I wear?', a2: 'Garden formal in blush, champagne and deep plum; kindly leave pure white to the bride. Heels or elegant flats both suit the paved paths.',
@@ -1173,8 +1272,8 @@ var I18N = {
     q4: 'Where do I park?', a4: 'Complimentary valet opens at 10:15 AM at the pergola gate, and the path to the conservatory is level and short.',
     q5: 'Can I change my reply?', a5: 'Of course — reply again from this same link before August 18, 2027 and we will update your seat.',
     reg_eyebrow: 'Registry', reg_title: 'Registry & Honeymoon Tea Fund',
-    reg_body: 'Your presence is our present. For those who wish, a small home registry and a honeymoon tea fund are available — the link is shared with the invitation. (Sample registry card for this demo.)',
-    reg_btn: 'Registry details', reg_toast: 'Demo registry — connect your own link in the kit.',
+    reg_body: 'Your presence is our present. For those who wish, a small home registry and a honeymoon tea fund are available — the link is shared with the invitation.',
+    reg_btn: 'Registry details', reg_toast: 'Our registry link is shared with your invitation.',
     rs_eyebrow: 'Chapter 11 · The second scroll', rs_title: 'Will You Join Us?', rs_sub: 'Kindly reply by August 18, 2027.',
     rs_taptext: 'Tap the seal to reply', rs_scroll_aria: 'Untie the reply scroll and open the RSVP form',
     rs_demo: 'Demo mode — nothing leaves this page.',
@@ -1196,12 +1295,14 @@ var I18N = {
   },
 
   ko: {
-    doc_title: '한나 & 줄리안 · 2027년 9월 18일 — 디지털 웨딩 초대장 · The Fine Rustic',
+    doc_title: '한나 & 줄리안 · 2027년 9월 18일',
     skip_to_invite: '초대장으로 바로 가기', lang_aria: '언어 선택',
     op_brand: 'The Fine Rustic', op_collection: '웨딩 · N° 02 블러시 펄',
     op_invited: '초대합니다', op_date: '18 · 09 · 2027 · 허드슨 밸리',
     op_hint: '블러시 왁스 씰을 눌러 두루마리를 펼쳐 주세요', op_seal_aria: '실크 리본을 풀고 초대장 두루마리를 펼칩니다',
     op_skip: '인트로 건너뛰기', op_dialog_aria: '초대장 입장 두루마리',
+    op_card_day: '토요일', op_card_place: '로즈힐 컨서버토리', op_card_place2: '허드슨 밸리',
+    op_enter: '초대장 들어가기', op_tassel_aria: '금실 태슬을 탭하거나 아래로 당겨 초대장 두루마리를 펼칩니다',
     name_a: '한나', name_b: '줄리안',
     alt_scroll: '샴페인 실크 리본으로 묶고 장미가 찍힌 더스티 블러시 왁스 씰로 봉한 코튼 두루마리',
     hero_eyebrow: '두 가족이 함께', hero_date: '2027년 9월 18일 · 토요일',
@@ -1254,11 +1355,11 @@ var I18N = {
     cal_btn: '이 날을 간직하기', cal_hint: '이 아침을 달력에 저장하세요',
     cal_google: '구글 캘린더', cal_apple: '애플 캘린더 (.ics)', cal_yahoo: '야후 캘린더', cal_outlook: '아웃룩 캘린더 (.ics)',
     cal_toast: '캘린더 파일을 저장했습니다 (.ics)', cal_title: '한나 & 줄리안 — 결혼식',
-    cal_desc: '서약 오전 11시 · 샴페인 & 카나페 · 유리 아래 오찬 · 케이크 & 건배 · 황금빛 배웅. 블러시와 샴페인 가든 포멀. The Fine Rustic 데모 초대장.',
+    cal_desc: '서약 오전 11시 · 샴페인 & 카나페 · 유리 아래 오찬 · 케이크 & 건배 · 황금빛 배웅. 블러시와 샴페인 가든 포멀.',
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: '07장 · 장소', vn_title: '로즈힐 컨서버토리',
     vn_sub: '허드슨 밸리의 유서 깊은 유리 온실 — 철제 아치와 피어오르는 블러시 장미, 돔을 가득 채우는 아침 햇살.',
-    vn_badge: '샘플 장소 · 데모', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572 — 샘플 주소',
+    vn_badge: '샘플 장소 · 데모', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
     vn_parking: '퍼골라 정문에서 오전 10:15부터 무료 발렛을 이용할 수 있습니다.',
     vn_shuttle: '빈티지 셔틀이 두 호텔에서 오전 10:15에 출발합니다.',
     vn_arrive: '오전 10:45까지 도착해 주세요. 예식은 11시 정각에 시작합니다.',
@@ -1270,15 +1371,15 @@ var I18N = {
     sw1: '더스티 블러시', sw2: '앤틱 로즈', sw3: '웜 샴페인', sw4: '소프트 블러시 코튼', sw5: '딥 플럼 에스프레소',
     tr_eyebrow: '09장 · 여행 & 숙박', tr_title: '오시는 길 & 머무는 곳',
     tr_air_title: '오시는 길',
-    tr_air_body: '스튜어트 국제공항(SWF)에서 차로 40분, 뉴욕 펜스테이션발 암트랙은 라인클리프역에 정차하며 온실까지 15분입니다. 데모용 샘플 안내입니다.',
+    tr_air_body: '스튜어트 국제공항(SWF)에서 차로 40분, 뉴욕 펜스테이션발 암트랙은 라인클리프역에 정차하며 온실까지 15분입니다.',
     tr_shuttle: '셔틀',
     tr_shuttle_body: '빈티지 셔틀이 오전 10:15부터 두 호텔과 온실을 오가며, 배웅 후에도 운행합니다.',
     stay_badge: '샘플 숙소 · 데모',
-    tr_h1_name: '더 로즈우드 인 · 라인벡', tr_h1_meta: '차로 6분 · 1박 $295부터 · 샘플',
+    tr_h1_name: '더 로즈우드 인 · 라인벡', tr_h1_meta: '차로 6분 · 1박 $295부터',
     tr_h1_note: '장미 정원과 베란다 조식이 있는 20실 규모의 가든 인.', tr_h1_btn: '지도에서 보기',
-    tr_h2_name: '퍼골라 하우스 · 허드슨', tr_h2_meta: '차로 15분 · 1박 $340부터 · 샘플',
+    tr_h2_name: '퍼골라 하우스 · 허드슨', tr_h2_meta: '차로 15분 · 1박 $340부터',
     tr_h2_note: '1830년대 건물을 복원한 9개 스위트의 타운하우스, 서재 라운지와 벽난로 티룸.', tr_h2_btn: '지도에서 보기',
-    tr_block: '두 호텔 모두 소량의 객실 블록을 확보했습니다 — 예약 시 한나 & 줄리안을 말씀해 주세요(코드 HJ2027). 샘플 숙소입니다.',
+    tr_block: '두 호텔 모두 소량의 객실 블록을 확보했습니다 — 예약 시 한나 & 줄리안을 말씀해 주세요(코드 HJ2027).',
     fq_eyebrow: '10장 · 알아 두실 것', fq_title: '자주 묻는 질문 & 선물',
     q1: '동반자를 데려가도 될까요?', a1: '초대장 봉투에 적힌 성함만큼 좌석을 준비했습니다. 동반자가 필요하시면 연락 주시면 최선을 다해 보겠습니다.',
     q2: '무엇을 입어야 할까요?', a2: '블러시, 샴페인, 딥 플럼의 가든 포멀입니다. 순백은 신부에게 양보해 주세요. 포장된 산책로에는 힐도 플랫도 잘 어울립니다.',
@@ -1286,8 +1387,8 @@ var I18N = {
     q4: '주차는 어떻게 하나요?', a4: '퍼골라 정문에서 오전 10:15부터 무료 발렛을 운영하며, 온실까지는 평탄하고 짧은 길입니다.',
     q5: '회신을 바꿀 수 있나요?', a5: '물론입니다 — 2027년 8월 18일 전에 같은 링크로 다시 회신해 주시면 좌석을 업데이트하겠습니다.',
     reg_eyebrow: '선물 안내', reg_title: '홈 레지스트리 & 허니문 티 펀드',
-    reg_body: '함께해 주시는 것만으로 충분합니다. 원하시는 분들을 위해 작은 홈 레지스트리와 허니문 티 펀드를 준비했습니다 — 링크는 초대장과 함께 안내드립니다. (본 데모의 샘플 안내입니다.)',
-    reg_btn: '선물 안내 보기', reg_toast: '데모 레지스트리 — 키트에서 링크를 연결하세요.',
+    reg_body: '함께해 주시는 것만으로 충분합니다. 원하시는 분들을 위해 작은 홈 레지스트리와 허니문 티 펀드를 준비했습니다 — 링크는 초대장과 함께 안내드립니다.',
+    reg_btn: '선물 안내 보기', reg_toast: '레지스트리 링크는 초대장과 함께 안내드립니다.',
     rs_eyebrow: '11장 · 두 번째 두루마리', rs_title: '함께해 주시겠어요?', rs_sub: '2027년 8월 18일까지 회신해 주세요.',
     rs_taptext: '왁스 씰을 눌러 회신하기', rs_scroll_aria: '회신 두루마리를 풀어 RSVP 양식을 엽니다',
     rs_demo: '데모 모드 — 이 페이지 밖으로 아무것도 전송되지 않습니다.',
@@ -1309,12 +1410,14 @@ var I18N = {
   },
 
   es: {
-    doc_title: 'Hannah y Julian · 18 de septiembre de 2027 — Invitación digital de boda · The Fine Rustic',
+    doc_title: 'Hannah y Julian · 18 de septiembre de 2027',
     skip_to_invite: 'Saltar a la invitación', lang_aria: 'Elegir idioma',
     op_brand: 'The Fine Rustic', op_collection: 'Bodas · N° 02 Blush Pearl',
     op_invited: 'Estás invitado', op_date: '18 · 09 · 2027 · Hudson Valley',
     op_hint: 'Toca el sello blush para desenrollar', op_seal_aria: 'Desata la cinta de seda y desenrolla la invitación',
     op_skip: 'Saltar introducción', op_dialog_aria: 'Pergamino de apertura de la invitación',
+    op_card_day: 'Sábado', op_card_place: 'The Rosehill Conservatory', op_card_place2: 'Hudson Valley',
+    op_enter: 'Entrar en la invitación', op_tassel_aria: 'Toca o tira del borlón dorado para desenrollar la invitación',
     name_a: 'Hannah', name_b: 'Julian',
     alt_scroll: 'Un pergamino de algodón atado con una cinta de seda champán y cerrado con un sello de cera blush y una rosa',
     hero_eyebrow: 'Junto a nuestras familias', hero_date: 'Sábado · 18 de septiembre de 2027',
@@ -1367,11 +1470,11 @@ var I18N = {
     cal_btn: 'Guardar este día', cal_hint: 'Añade la mañana a tu calendario',
     cal_google: 'Google Calendar', cal_apple: 'Apple Calendar (.ics)', cal_yahoo: 'Yahoo Calendar', cal_outlook: 'Outlook Calendar (.ics)',
     cal_toast: 'Archivo de calendario guardado (.ics)', cal_title: 'Hannah y Julian — Boda',
-    cal_desc: 'Ceremonia 11:00 · Champán y canapés · Almuerzo bajo el cristal · Tarta y brindis · Despedida a la hora dorada. Formal de jardín en blush y champán. Invitación demo de The Fine Rustic.',
+    cal_desc: 'Ceremonia 11:00 · Champán y canapés · Almuerzo bajo el cristal · Tarta y brindis · Despedida a la hora dorada. Formal de jardín en blush y champán.',
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: 'Capítulo 07 · El lugar', vn_title: 'The Rosehill Conservatory',
     vn_sub: 'Un invernadero histórico del Hudson Valley — arcos de hierro, rosas blush trepadoras y luz de mañana a través de la cúpula.',
-    vn_badge: 'Lugar de muestra · Demo', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, Nueva York 12572 — dirección de muestra',
+    vn_badge: 'Lugar de muestra · Demo', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, Nueva York 12572',
     vn_parking: 'El valet gratuito abre a las 10:15 en la reja de la pérgola.',
     vn_shuttle: 'Un autobús vintage sale de ambos hoteles a las 10:15.',
     vn_arrive: 'Llega antes de las 10:45; la ceremonia comienza puntual a las once.',
@@ -1383,15 +1486,15 @@ var I18N = {
     sw1: 'Blush empolvado', sw2: 'Rosa antiguo', sw3: 'Champán cálido', sw4: 'Algodón blush suave', sw5: 'Ciruela espresso profundo',
     tr_eyebrow: 'Capítulo 09 · Viaje y alojamiento', tr_title: 'Cómo llegar y dónde dormir',
     tr_air_title: 'Cómo llegar',
-    tr_air_body: 'Stewart International (SWF) está a 40 minutos en coche; Amtrak desde Nueva York Penn para en Rhinecliff, a 15 minutos del invernadero. Notas de viaje de muestra para esta demo.',
+    tr_air_body: 'Stewart International (SWF) está a 40 minutos en coche; Amtrak desde Nueva York Penn para en Rhinecliff, a 15 minutos del invernadero.',
     tr_shuttle: 'Autobús',
     tr_shuttle_body: 'Un autobús vintage recorre ambos hoteles y el invernadero desde las 10:15 y regresa tras la despedida.',
     stay_badge: 'Alojamiento de muestra · Demo',
-    tr_h1_name: 'The Rosewood Inn · Rhinebeck', tr_h1_meta: '6 min en coche · desde $295 / noche · muestra',
+    tr_h1_name: 'The Rosewood Inn · Rhinebeck', tr_h1_meta: '6 min en coche · desde $295 / noche',
     tr_h1_note: 'Una posada de jardín de veinte habitaciones con patio de rosas y desayuno en el porche.', tr_h1_btn: 'Ver en el mapa',
-    tr_h2_name: 'Pergola House · Hudson', tr_h2_meta: '15 min en coche · desde $340 / noche · muestra',
+    tr_h2_name: 'Pergola House · Hudson', tr_h2_meta: '15 min en coche · desde $340 / noche',
     tr_h2_note: 'Una casa restaurada de los años 1830 con nueve suites, sala de lectura y salón de té junto a la chimenea.', tr_h2_btn: 'Ver en el mapa',
-    tr_block: 'Hay un pequeño bloque de habitaciones reservado en cada hotel: menciona a Hannah y Julian al reservar (código HJ2027). Alojamientos de muestra.',
+    tr_block: 'Hay un pequeño bloque de habitaciones reservado en cada hotel: menciona a Hannah y Julian al reservar (código HJ2027).',
     fq_eyebrow: 'Capítulo 10 · Bueno saber', fq_title: 'Preguntas y regalos',
     q1: '¿Puedo llevar acompañante?', a1: 'Tu invitación reserva asientos para los nombres de tu sobre. Si deseas traer a alguien, escríbenos y haremos lo posible.',
     q2: '¿Qué debo vestir?', a2: 'Formal de jardín en blush, champán y ciruela profundo; reserva el blanco puro para la novia. Tacones o pisos elegantes van bien en los senderos pavimentados.',
@@ -1399,8 +1502,8 @@ var I18N = {
     q4: '¿Dónde puedo aparcar?', a4: 'El valet gratuito abre a las 10:15 en la reja de la pérgola, y el sendero hasta el invernadero es llano y corto.',
     q5: '¿Puedo cambiar mi respuesta?', a5: 'Claro: responde de nuevo desde este mismo enlace antes del 18 de agosto de 2027 y actualizaremos tu asiento.',
     reg_eyebrow: 'Mesa de regalos', reg_title: 'Mesa de regalos y fondo de té para la luna de miel',
-    reg_body: 'Tu presencia es nuestro regalo. Para quien lo desee, hay una pequeña lista de hogar y un fondo de té para la luna de miel; el enlace se comparte con la invitación. (Tarjeta de muestra para esta demo.)',
-    reg_btn: 'Ver detalles de regalos', reg_toast: 'Mesa de regalos demo — conecta tu propio enlace en el kit.',
+    reg_body: 'Tu presencia es nuestro regalo. Para quien lo desee, hay una pequeña lista de hogar y un fondo de té para la luna de miel; el enlace se comparte con la invitación.',
+    reg_btn: 'Ver detalles de regalos', reg_toast: 'El enlace de la mesa de regalos se comparte con tu invitación.',
     rs_eyebrow: 'Capítulo 11 · El segundo pergamino', rs_title: '¿Nos acompañarás?', rs_sub: 'Responde antes del 18 de agosto de 2027.',
     rs_taptext: 'Toca el sello para responder', rs_scroll_aria: 'Desata el pergamino de respuesta y abre el formulario',
     rs_demo: 'Modo demo — nada sale de esta página.',
@@ -1422,12 +1525,14 @@ var I18N = {
   },
 
   fr: {
-    doc_title: 'Hannah & Julian · 18 septembre 2027 — Faire-part digital · The Fine Rustic',
+    doc_title: 'Hannah & Julian · 18 septembre 2027',
     skip_to_invite: 'Aller au faire-part', lang_aria: 'Choisir la langue',
     op_brand: 'The Fine Rustic', op_collection: 'Mariages · N° 02 Blush Pearl',
     op_invited: 'Vous êtes invité·e', op_date: '18 · 09 · 2027 · Hudson Valley',
     op_hint: 'Touchez le sceau blush pour dérouler', op_seal_aria: 'Dénouer le ruban de soie et dérouler l’invitation',
     op_skip: 'Passer l’introduction', op_dialog_aria: 'Parchemin d’ouverture de l’invitation',
+    op_card_day: 'Samedi', op_card_place: 'The Rosehill Conservatory', op_card_place2: 'Hudson Valley',
+    op_enter: 'Entrer dans l’invitation', op_tassel_aria: 'Touchez ou tirez le pompon doré pour dérouler l’invitation',
     name_a: 'Hannah', name_b: 'Julian',
     alt_scroll: 'Un parchemin en coton noué d’un ruban de soie champagne, fermé d’un sceau de cire blush à la rose',
     hero_eyebrow: 'Aux côtés de nos familles', hero_date: 'Samedi · 18 septembre 2027',
@@ -1480,11 +1585,11 @@ var I18N = {
     cal_btn: 'Garder ce jour', cal_hint: 'Ajouter ce matin à votre calendrier',
     cal_google: 'Google Agenda', cal_apple: 'Apple Calendrier (.ics)', cal_yahoo: 'Yahoo Calendrier', cal_outlook: 'Outlook Calendrier (.ics)',
     cal_toast: 'Fichier calendrier enregistré (.ics)', cal_title: 'Hannah & Julian — Mariage',
-    cal_desc: 'Cérémonie 11h00 · Champagne et canapés · Déjeuner sous le verre · Gâteau et discours · Au revoir à l’heure dorée. Tenue formelle de jardin, blush et champagne. Invitation démo The Fine Rustic.',
+    cal_desc: 'Cérémonie 11h00 · Champagne et canapés · Déjeuner sous le verre · Gâteau et discours · Au revoir à l’heure dorée. Tenue formelle de jardin, blush et champagne.',
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: 'Chapitre 07 · Le lieu', vn_title: 'The Rosehill Conservatory',
     vn_sub: 'Une serre historique de l’Hudson Valley — arches de fer, roses blush grimpantes et lumière du matin à travers la coupole.',
-    vn_badge: 'Lieu d’exemple · Démo', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572 — adresse d’exemple',
+    vn_badge: 'Lieu d’exemple · Démo', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
     vn_parking: 'Le voiturier gratuit ouvre à 10h15 à la grille de la pergola.',
     vn_shuttle: 'Une navette vintage part des deux hôtels à 10h15.',
     vn_arrive: 'Merci d’arriver avant 10h45 ; la cérémonie commence à onze heures précises.',
@@ -1496,15 +1601,15 @@ var I18N = {
     sw1: 'Blush poudré', sw2: 'Rose ancien', sw3: 'Champagne chaud', sw4: 'Coton blush doux', sw5: 'Prune espresso profond',
     tr_eyebrow: 'Chapitre 09 · Voyage et séjour', tr_title: 'Venir et se loger',
     tr_air_title: 'Venir',
-    tr_air_body: 'Stewart International (SWF) est à 40 minutes en voiture ; Amtrak depuis New York Penn s’arrête à Rhinecliff, à 15 minutes de la serre. Notes de voyage d’exemple pour cette démo.',
+    tr_air_body: 'Stewart International (SWF) est à 40 minutes en voiture ; Amtrak depuis New York Penn s’arrête à Rhinecliff, à 15 minutes de la serre.',
     tr_shuttle: 'Navette',
     tr_shuttle_body: 'Une navette vintage relie les deux hôtels et la serre dès 10h15, et revient après le départ.',
     stay_badge: 'Hébergement d’exemple · Démo',
-    tr_h1_name: 'The Rosewood Inn · Rhinebeck', tr_h1_meta: '6 min en voiture · à partir de 295 $ / nuit · exemple',
+    tr_h1_name: 'The Rosewood Inn · Rhinebeck', tr_h1_meta: '6 min en voiture · à partir de 295 $ / nuit',
     tr_h1_note: 'Une auberge-jardin de vingt chambres avec sa cour aux roses et son petit-déjeuner sur la véranda.', tr_h1_btn: 'Voir sur la carte',
-    tr_h2_name: 'Pergola House · Hudson', tr_h2_meta: '15 min en voiture · à partir de 340 $ / nuit · exemple',
+    tr_h2_name: 'Pergola House · Hudson', tr_h2_meta: '15 min en voiture · à partir de 340 $ / nuit',
     tr_h2_note: 'Une maison de ville restaurée des années 1830 : neuf suites, un salon-bibliothèque et un salon de thé au coin du feu.', tr_h2_btn: 'Voir sur la carte',
-    tr_block: 'Un petit bloc de chambres est réservé dans chaque hôtel — mentionnez Hannah & Julian à la réservation (code HJ2027). Hébergements d’exemple.',
+    tr_block: 'Un petit bloc de chambres est réservé dans chaque hôtel — mentionnez Hannah & Julian à la réservation (code HJ2027).',
     fq_eyebrow: 'Chapitre 10 · Bon à savoir', fq_title: 'Questions et cadeaux',
     q1: 'Puis-je venir avec un accompagnant ?', a1: 'Votre invitation réserve des places pour les noms inscrits sur votre enveloppe. Si vous souhaitez venir accompagné·e, écrivez-nous et nous ferons au mieux.',
     q2: 'Que dois-je porter ?', a2: 'Tenue formelle de jardin, blush, champagne et prune profond ; merci de laisser le blanc pur à la mariée. Talons ou souliers élégants conviennent sur les allées pavées.',
@@ -1512,8 +1617,8 @@ var I18N = {
     q4: 'Où se garer ?', a4: 'Le voiturier gratuit ouvre à 10h15 à la grille de la pergola et le chemin jusqu’à la serre est plat et court.',
     q5: 'Puis-je modifier ma réponse ?', a5: 'Bien sûr — répondez à nouveau via ce même lien avant le 18 août 2027 et nous mettrons votre place à jour.',
     reg_eyebrow: 'Liste de mariage', reg_title: 'Liste de mariage et cagnotte thé de lune de miel',
-    reg_body: 'Votre présence est notre cadeau. Pour ceux qui le souhaitent, une petite liste pour la maison et une cagnotte thé pour la lune de miel sont disponibles — le lien est partagé avec l’invitation. (Carte d’exemple pour cette démo.)',
-    reg_btn: 'Voir la liste', reg_toast: 'Liste démo — connectez votre propre lien dans le kit.',
+    reg_body: 'Votre présence est notre cadeau. Pour ceux qui le souhaitent, une petite liste pour la maison et une cagnotte thé pour la lune de miel sont disponibles — le lien est partagé avec l’invitation.',
+    reg_btn: 'Voir la liste', reg_toast: 'Le lien de la liste est partagé avec votre invitation.',
     rs_eyebrow: 'Chapitre 11 · Le second parchemin', rs_title: 'Serez-vous des nôtres ?', rs_sub: 'Merci de répondre avant le 18 août 2027.',
     rs_taptext: 'Touchez le sceau pour répondre', rs_scroll_aria: 'Dénouer le parchemin de réponse et ouvrir le formulaire',
     rs_demo: 'Mode démo — rien ne quitte cette page.',
@@ -1535,12 +1640,14 @@ var I18N = {
   },
 
   ja: {
-    doc_title: 'ハンナ & ジュリアン · 2027年9月18日 — デジタル結婚式招待状 · The Fine Rustic',
+    doc_title: 'ハンナ & ジュリアン · 2027年9月18日',
     skip_to_invite: '招待状へ移動', lang_aria: '言語を選択',
     op_brand: 'The Fine Rustic', op_collection: 'ウェディング · N° 02 ブラッシュパール',
     op_invited: 'ご招待', op_date: '18 · 09 · 2027 · ハドソンバレー',
     op_hint: 'ブラッシュの封蝋をタップして巻物を広げる', op_seal_aria: 'シルクリボンを解き、招待状の巻物を広げます',
     op_skip: 'イントロをスキップ', op_dialog_aria: '招待状の開きの巻物',
+    op_card_day: '土曜日', op_card_place: 'ローズヒル・コンサバトリー', op_card_place2: 'ハドソンバレー',
+    op_enter: '招待状を開く', op_tassel_aria: '金色のタッセルをタップまたは引いて招待状の巻物を広げます',
     name_a: 'ハンナ', name_b: 'ジュリアン',
     alt_scroll: 'シャンパンのシルクリボンで結び、バラの刻まれたダスティブラッシュの封蝋で留めたコットンの巻物',
     hero_eyebrow: '両家の想いを込めて', hero_date: '2027年9月18日 土曜日',
@@ -1593,11 +1700,11 @@ var I18N = {
     cal_btn: 'この日を残す', cal_hint: '朝のひとときをカレンダーに保存',
     cal_google: 'Google カレンダー', cal_apple: 'Apple カレンダー (.ics)', cal_yahoo: 'Yahoo カレンダー', cal_outlook: 'Outlook カレンダー (.ics)',
     cal_toast: 'カレンダーファイルを保存しました (.ics)', cal_title: 'ハンナ & ジュリアン — 結婚式',
-    cal_desc: 'セレモニー 11:00 · シャンパンとカナッペ · ガラスの下のランチ · ケーキと乾杯 · 金色のお見送り。ブラッシュとシャンパンのガーデンフォーマル。The Fine Rustic デモ招待状。',
+    cal_desc: 'セレモニー 11:00 · シャンパンとカナッペ · ガラスの下のランチ · ケーキと乾杯 · 金色のお見送り。ブラッシュとシャンパンのガーデンフォーマル。',
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: '第07章 · 会場', vn_title: 'ローズヒル・コンサバトリー',
     vn_sub: 'ハドソンバレーの歴史あるガラスの温室 — 鉄のアーチ、伸びゆくブラッシュのバラ、ドームに差し込む朝の光。',
-    vn_badge: 'サンプル会場 · デモ', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572 — サンプル住所',
+    vn_badge: 'サンプル会場 · デモ', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
     vn_parking: 'パーゴラの門で午前10:15から無料バレーをご利用いただけます。',
     vn_shuttle: 'ヴィンテージのシャトルが両ホテルを午前10:15に出発します。',
     vn_arrive: '午前10:45までにお越しください。式は11時ちょうどに始まります。',
@@ -1609,15 +1716,15 @@ var I18N = {
     sw1: 'ダスティブラッシュ', sw2: 'アンティークローズ', sw3: 'ウォームシャンパン', sw4: 'ソフトブラッシュコットン', sw5: 'ディーププラムエスプレッソ',
     tr_eyebrow: '第09章 · 旅と宿', tr_title: 'アクセスとご宿泊',
     tr_air_title: 'アクセス',
-    tr_air_body: 'スチュワート国際空港（SWF）から車で40分、ニューヨーク・ペン駅からのアムトラックはラインクリフ駅に停まり、温室まで15分です。このデモのサンプル案内です。',
+    tr_air_body: 'スチュワート国際空港（SWF）から車で40分、ニューヨーク・ペン駅からのアムトラックはラインクリフ駅に停まり、温室まで15分です。',
     tr_shuttle: 'シャトル',
     tr_shuttle_body: 'ヴィンテージのシャトルが午前10:15から両ホテルと温室を結び、お見送りのあとも運行します。',
     stay_badge: 'サンプル宿 · デモ',
-    tr_h1_name: 'ザ・ローズウッド・イン · ラインクリフ', tr_h1_meta: '車で6分 · 1泊 $295〜 · サンプル',
+    tr_h1_name: 'ザ・ローズウッド・イン · ラインクリフ', tr_h1_meta: '車で6分 · 1泊 $295〜',
     tr_h1_note: 'バラの中庭とポーチでの朝食が楽しめる、全20室のガーデン・イン。', tr_h1_btn: '地図で見る',
-    tr_h2_name: 'パーゴラ・ハウス · ハドソン', tr_h2_meta: '車で15分 · 1泊 $340〜 · サンプル',
+    tr_h2_name: 'パーゴラ・ハウス · ハドソン', tr_h2_meta: '車で15分 · 1泊 $340〜',
     tr_h2_note: '1830年代のタウンハウスを修復した9スイート。ライブラリーラウンジと暖炉のあるティールーム。', tr_h2_btn: '地図で見る',
-    tr_block: '両ホテルに少人数の部屋枠を確保しています — ご予約の際にハンナ & ジュリアンとお伝えください（コード HJ2027）。サンプル宿です。',
+    tr_block: '両ホテルに少人数の部屋枠を確保しています — ご予約の際にハンナ & ジュリアンとお伝えください（コード HJ2027）。',
     fq_eyebrow: '第10章 · 知っておくこと', fq_title: 'ご質問とギフト',
     q1: '同伴者は連れて行けますか？', a1: 'ご招待状の封筒に記されたお名前分の席をご用意しています。ご同伴をご希望の場合はご連絡ください。できる限り対応いたします。',
     q2: '服装は？', a2: 'ブラッシュ、シャンパン、深いプラムのガーデンフォーマル。純白は花嫁のために残してください。舗装された小道にはヒールでも上品なフラットでもお似合いです。',
@@ -1625,8 +1732,8 @@ var I18N = {
     q4: '駐車場は？', a4: 'パーゴラの門で午前10:15から無料バレーを承ります。温室までの道は平らで短いです。',
     q5: '返信を変更できますか？', a5: 'もちろんです — 2027年8月18日までに同じリンクから再度ご返信いただければ席を更新いたします。',
     reg_eyebrow: 'ギフト', reg_title: 'ホームレジストリと新婚ティーファンド',
-    reg_body: 'ご出席そのものが私たちへの贈り物です。ご希望の方には、ささやかなホームレジストリと新婚旅行のティーファンドをご用意しています — リンクは招待状とあわせてご案内します。（このデモのサンプル案内です。）',
-    reg_btn: 'ギフト詳細へ', reg_toast: 'デモのレジストリ — キットでご自身のリンクを設定してください。',
+    reg_body: 'ご出席そのものが私たちへの贈り物です。ご希望の方には、ささやかなホームレジストリと新婚旅行のティーファンドをご用意しています — リンクは招待状とあわせてご案内します。',
+    reg_btn: 'ギフト詳細へ', reg_toast: 'レジストリのリンクは招待状とあわせてご案内します。',
     rs_eyebrow: '第11章 · 二つ目の巻物', rs_title: 'ご一緒いただけますか？', rs_sub: '2027年8月18日までにご返信ください。',
     rs_taptext: '封蝋をタップして返信', rs_scroll_aria: '返信の巻物を解き、RSVPフォームを開きます',
     rs_demo: 'デモモード — このページから何も送信されません。',
@@ -1648,12 +1755,14 @@ var I18N = {
   },
 
   zh: {
-    doc_title: '汉娜 & 朱利安 · 2027年9月18日 — 数字婚礼请柬 · The Fine Rustic',
+    doc_title: '汉娜 & 朱利安 · 2027年9月18日',
     skip_to_invite: '跳至请柬', lang_aria: '选择语言',
     op_brand: 'The Fine Rustic', op_collection: '婚礼 · N° 02 腮红珍珠',
     op_invited: '诚邀您', op_date: '18 · 09 · 2027 · 哈德逊河谷',
     op_hint: '轻点腮红火漆印，展开卷轴', op_seal_aria: '解开丝带并展开请柬卷轴',
     op_skip: '跳过片头', op_dialog_aria: '请柬开篇卷轴',
+    op_card_day: '星期六', op_card_place: '玫瑰山温室', op_card_place2: '哈德逊河谷',
+    op_enter: '进入请柬', op_tassel_aria: '轻点或拉动金色丝带结，展开请柬卷轴',
     name_a: '汉娜', name_b: '朱利安',
     alt_scroll: '用香槟色丝带系住、以玫瑰腮红火漆印封口的传家棉纸卷轴',
     hero_eyebrow: '携双方家人', hero_date: '2027年9月18日 · 星期六',
@@ -1706,11 +1815,11 @@ var I18N = {
     cal_btn: '珍藏这一天', cal_hint: '把这个清晨存入您的日历',
     cal_google: '谷歌日历', cal_apple: 'Apple 日历 (.ics)', cal_yahoo: '雅虎日历', cal_outlook: 'Outlook 日历 (.ics)',
     cal_toast: '日历文件已保存 (.ics)', cal_title: '汉娜 & 朱利安 — 婚礼',
-    cal_desc: '仪式 11:00 · 香槟与小点 · 玻璃下的午宴 · 蛋糕与祝酒 · 金色送别。腮红与香槟色花园正装。The Fine Rustic 演示请柬。',
+    cal_desc: '仪式 11:00 · 香槟与小点 · 玻璃下的午宴 · 蛋糕与祝酒 · 金色送别。腮红与香槟色花园正装。',
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: '第07章 · 场地', vn_title: '玫瑰山温室',
     vn_sub: '哈德逊河谷的历史玻璃花房 — 铁艺拱架、攀援的腮红玫瑰，以及自穹顶倾泻而下的晨光。',
-    vn_badge: '示例场地 · 演示', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572 — 示例地址',
+    vn_badge: '示例场地 · 演示', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
     vn_parking: '藤架门口上午10:15起提供免费代客泊车。',
     vn_shuttle: '复古接驳车于上午10:15从两家合作酒店发车。',
     vn_arrive: '请于上午10:45前抵达；仪式将于十一时准时开始。',
@@ -1722,15 +1831,15 @@ var I18N = {
     sw1: '灰粉腮红', sw2: '古董玫瑰', sw3: '暖香槟', sw4: '柔腮红棉', sw5: '深梅子浓缩色',
     tr_eyebrow: '第09章 · 交通与住宿', tr_title: '抵达与下榻',
     tr_air_title: '如何抵达',
-    tr_air_body: '斯图尔特国际机场（SWF）车程40分钟；从纽约宾州车站乘美铁在莱恩克利夫站下车，距温室15分钟。本演示为示例交通信息。',
+    tr_air_body: '斯图尔特国际机场（SWF）车程40分钟；从纽约宾州车站乘美铁在莱恩克利夫站下车，距温室15分钟。',
     tr_shuttle: '接驳车',
     tr_shuttle_body: '复古接驳车自上午10:15起往返于两家酒店与温室之间，送别后仍会返回。',
     stay_badge: '示例住宿 · 演示',
-    tr_h1_name: '玫瑰木客栈 · 莱恩贝克', tr_h1_meta: '车程6分钟 · 每晚 $295 起 · 示例',
+    tr_h1_name: '玫瑰木客栈 · 莱恩贝克', tr_h1_meta: '车程6分钟 · 每晚 $295 起',
     tr_h1_note: '拥有玫瑰庭院与门廊早餐的二十间客房花园客栈。', tr_h1_btn: '在地图中查看',
-    tr_h2_name: '藤架之家 · 哈德逊', tr_h2_meta: '车程15分钟 · 每晚 $340 起 · 示例',
+    tr_h2_name: '藤架之家 · 哈德逊', tr_h2_meta: '车程15分钟 · 每晚 $340 起',
     tr_h2_note: '由1830年代联排老宅修复而成的九间套房，设图书休息室与壁炉茶室。', tr_h2_btn: '在地图中查看',
-    tr_block: '两家酒店均预留了少量房间 — 预订时请提及汉娜 & 朱利安（代码 HJ2027）。示例住宿。',
+    tr_block: '两家酒店均预留了少量房间 — 预订时请提及汉娜 & 朱利安（代码 HJ2027）。',
     fq_eyebrow: '第10章 · 贴心提示', fq_title: '常见问题与礼物',
     q1: '可以带一位同伴吗？', a1: '请柬为信封上所列姓名预留了座位。若您希望携伴，请写信告诉我们，我们会尽力安排。',
     q2: '应该穿什么？', a2: '腮红、香槟与深梅子色的花园正装；纯白请留给新娘。铺装小径上高跟鞋或优雅平底鞋皆宜。',
@@ -1738,8 +1847,8 @@ var I18N = {
     q4: '在哪里停车？', a4: '藤架门口上午10:15起提供免费代客泊车，通往温室的路径平坦且很短。',
     q5: '可以修改回执吗？', a5: '当然 — 请在2027年8月18日前通过同一链接再次回复，我们会更新您的座位。',
     reg_eyebrow: '礼物', reg_title: '家居礼单与蜜月茶基金',
-    reg_body: '您的到来就是最好的礼物。若您愿意，我们备有一份小小的家居礼单与蜜月茶基金 — 链接随请柬一同分享。（本演示为示例礼单卡片。）',
-    reg_btn: '查看礼单详情', reg_toast: '演示礼单 — 请在模板中接入您的链接。',
+    reg_body: '您的到来就是最好的礼物。若您愿意，我们备有一份小小的家居礼单与蜜月茶基金 — 链接随请柬一同分享。',
+    reg_btn: '查看礼单详情', reg_toast: '礼单链接将随请柬一同分享。',
     rs_eyebrow: '第11章 · 第二卷轴', rs_title: '您会与我们同来吗？', rs_sub: '请于2027年8月18日前回复。',
     rs_taptext: '轻点火漆印回复', rs_scroll_aria: '解开回复卷轴并打开回执表单',
     rs_demo: '演示模式 — 任何内容都不会离开此页面。',
@@ -1780,7 +1889,8 @@ var I18N = {
   function enc(s) { return encodeURIComponent(s); }
 
   /* ── element refs ─────────────────────────────────────────────────────── */
-  var opening = $('#opening'), seal = $('#op-seal'), skipBtn = $('#op-skip'), replayBtn = $('#replay-btn');
+  var opening = $('#opening'), tassel = $('#vr-tassel'), enterBtn = $('#vr-enter');
+  var langTrigger = $('#lang-trigger'), langMenu = $('#lang-menu'), langCode = $('#lang-code');
   var fvFrame = $('#fv-frame');
   var cd = { d: $('#cd-d'), h: $('#cd-h'), m: $('#cd-m'), s: $('#cd-s'), today: $('#cd-today'), grid: $('#cd-grid') };
   var calBtn = $('#cal-btn'), calDrawer = $('#cal-drawer'), calWrap = $('#cal-wrap');
@@ -1833,11 +1943,13 @@ var I18N = {
     $$('[data-i18n-alt]').forEach(function (el) { el.setAttribute('alt', t(el.getAttribute('data-i18n-alt'))); });
     $$('[data-i18n-ph]').forEach(function (el) { el.setAttribute('placeholder', t(el.getAttribute('data-i18n-ph'))); });
     document.title = t('doc_title');
-    $$('#lang-dock button').forEach(function (b) {
-      var on = b.getAttribute('data-setlang') === lang;
-      b.classList.toggle('on', on);
+    $$('.lang-btn').forEach(function (b) {
+      var on = b.getAttribute('data-lang') === lang;
+      b.classList.toggle('is-active', on);
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
+    if (langCode) langCode.textContent = String(lang).toUpperCase();
+    setLangMenu(false);
     buildCalLinks();
     updateCountdown();
     renderRsvpDone();
@@ -1948,28 +2060,157 @@ var I18N = {
     if (calWrap) calWrap.classList.toggle('is-open', !!open);
   }
 
-  /* ── opening scroll ───────────────────────────────────────────────────── */
-  function finishOpen() {
+  /* ── opening · blush velvet twin-rod scroll + gold tassel (v2) ──────────
+     Tap the tassel (or drag it down / sideways) → ① the gold cord slips down & fades (0 → .52 s)
+     → ② the two velvet rollers unroll from the centre seam to the screen edges (.28 → 1.65 s)
+     while the letter clip-path opens from the centre → white cotton letter + double gold frame. */
+  var openingOpen = false, openingTimer = null;
+  var dragOn = false, suppressClick = false, pullVal = 0, startX = 0, startY = 0, moved = 0;
+
+  function lockScroll(lock) {
+    docEl.classList.toggle('is-locked', !!lock);
+    document.body.classList.toggle('is-locked', !!lock);
+  }
+  function setPull(v) {
+    pullVal = Math.max(0, Math.min(1, v || 0));
+    if (opening) opening.style.setProperty('--pull', pullVal.toFixed(3));
+  }
+  function finishEnter() {
+    if (!opening) return;
     opening.classList.add('is-gone');
     opening.setAttribute('aria-hidden', 'true');
-    docEl.classList.remove('is-locked');
+    lockScroll(false);
     state.opening = 'open';
+    document.body.classList.add('is-ready');
+    var mainEl = document.getElementById('invitation');
+    if (mainEl) { try { mainEl.focus({ preventScroll: true }); } catch (e) {} }
+    initReveal();
   }
-  function openInvitation(skip) {
-    if (opening.classList.contains('is-gone')) return;
-    if (skip) { finishOpen(); return; }
-    if (opening.classList.contains('is-unrolling')) return;
-    opening.classList.add('is-unrolling');
+  function openOpening() {
+    if (!opening || openingOpen || opening.classList.contains('is-gone')) return;
+    openingOpen = true;
+    opening.classList.remove('is-dragging');
+    setPull(0);
+    opening.classList.add('is-opening');
     state.opening = 'unrolling';
-    setTimeout(function () { finishOpen(); }, 1850);
+    clearTimeout(openingTimer);
+    openingTimer = setTimeout(function () {
+      if (opening && !opening.classList.contains('is-gone')) opening.classList.add('is-open');
+    }, 1500);
+  }
+  function enterSite() {
+    if (!opening || opening.classList.contains('is-gone')) return;
+    clearTimeout(openingTimer);
+    opening.classList.add('is-gone');
+    finishEnter();
+  }
+  function skipOpening() {
+    if (!opening || opening.classList.contains('is-gone')) return;
+    clearTimeout(openingTimer);
+    openingOpen = true;
+    opening.classList.add('is-quiet', 'is-opening', 'is-open');
+    void opening.offsetWidth;
+    enterSite();
+    setTimeout(function () { if (opening) opening.classList.remove('is-quiet'); }, 420);
   }
   function replay() {
-    opening.classList.remove('is-gone', 'is-unrolling');
+    if (!opening) return;
+    openingOpen = false;
+    clearTimeout(openingTimer);
+    opening.classList.add('is-quiet');
+    opening.classList.remove('is-gone', 'is-open', 'is-opening', 'is-dragging');
     opening.removeAttribute('aria-hidden');
-    docEl.classList.add('is-locked');
+    setPull(0);
+    void opening.offsetWidth;
+    requestAnimationFrame(function () { if (opening) opening.classList.remove('is-quiet'); });
+    lockScroll(true);
     state.opening = 'closed';
     try { window.scrollTo(0, 0); } catch (e) {}
-    try { seal.focus({ preventScroll: true }); } catch (e) {}
+    try { if (tassel) tassel.focus({ preventScroll: true }); } catch (e) {}
+  }
+  /* the reveal-on-scroll observer is created once the invitation is actually on screen */
+  var revealObs = null;
+  function initReveal() {
+    if (revealObs) return;
+    var els = $$('[data-reveal]');
+    if ('IntersectionObserver' in window) {
+      revealObs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); revealObs.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+      els.forEach(function (el) { if (!el.classList.contains('in')) revealObs.observe(el); });
+    } else {
+      els.forEach(function (el) { el.classList.add('in'); });
+    }
+  }
+
+  function pullFromPointer(e) {
+    var dy = e.clientY - startY, dx = e.clientX - startX;
+    moved = Math.max(moved, Math.sqrt(dx * dx + dy * dy));
+    var th = Math.max(56, window.innerHeight * 0.085);
+    var v = (dy * 0.95 + Math.max(0, Math.abs(dx) - 6) * 0.3) / th;
+    setPull(v < 0 ? 0 : v);
+  }
+  if (tassel) {
+    tassel.addEventListener('pointerdown', function (e) {
+      if (openingOpen || !opening) return;
+      dragOn = true; suppressClick = false; moved = 0;
+      startX = e.clientX; startY = e.clientY;
+      opening.classList.add('is-dragging');
+      try { tassel.setPointerCapture(e.pointerId); } catch (err) {}
+      if (e.cancelable) e.preventDefault();
+    });
+    tassel.addEventListener('pointermove', function (e) {
+      if (!dragOn || openingOpen) return;
+      pullFromPointer(e);
+      if (e.cancelable) e.preventDefault();
+    });
+    tassel.addEventListener('pointerup', function () {
+      if (!dragOn) return;
+      dragOn = false;
+      if (opening) opening.classList.remove('is-dragging');
+      if (openingOpen) return;
+      if (moved < 10) { setPull(0); openOpening(); return; }   /* a tap */
+      suppressClick = true;
+      setTimeout(function () { suppressClick = false; }, 80);
+      if (moved >= 42 || pullVal >= 0.55) openOpening();
+      else setPull(0);
+    });
+    tassel.addEventListener('pointercancel', function () {
+      if (!dragOn) return;
+      dragOn = false;
+      if (opening) opening.classList.remove('is-dragging');
+      if (!openingOpen) setPull(0);
+    });
+    tassel.addEventListener('click', function (e) {
+      if (suppressClick) { e.preventDefault(); return; }
+      if (e.detail === 0) openOpening();   /* keyboard activation (Enter / Space) */
+    });
+  }
+  if (enterBtn) enterBtn.addEventListener('click', function () { enterSite(); });
+  if (opening) {
+    /* once the letter lies open, a wheel-down or an upward swipe carries on into the invitation */
+    opening.addEventListener('wheel', function (e) {
+      if (!opening.classList.contains('is-open')) return;
+      if (e.deltaY > 10) enterSite();
+    }, { passive: true });
+    var swipeY = null;
+    opening.addEventListener('touchstart', function (e) {
+      if (e.touches && e.touches.length === 1) swipeY = e.touches[0].clientY;
+    }, { passive: true });
+    opening.addEventListener('touchend', function (e) {
+      if (swipeY === null || !opening.classList.contains('is-open')) { swipeY = null; return; }
+      var endY = (e.changedTouches && e.changedTouches[0]) ? e.changedTouches[0].clientY : swipeY;
+      if (swipeY - endY > 36) enterSite();
+      swipeY = null;
+    }, { passive: true });
+  }
+
+  /* ── floating language trigger (EN ▾) ─────────────────────────────────── */
+  function setLangMenu(open) {
+    if (!langTrigger || !langMenu) return;
+    langMenu.hidden = !open;
+    langTrigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    langTrigger.classList.toggle('is-open', !!open);
   }
 
   /* ── rose-gold medallion (canvas foil) ────────────────────────────────── */
@@ -2289,34 +2530,31 @@ var I18N = {
   var regBtn = $('#reg-btn');
   if (regBtn) regBtn.addEventListener('click', function () { toast(t('reg_toast')); });
 
-  /* ── reveal on scroll ─────────────────────────────────────────────────── */
-  var revealEls = $$('[data-reveal]');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
-    revealEls.forEach(function (el) { io.observe(el); });
-  } else {
-    revealEls.forEach(function (el) { el.classList.add('in'); });
-  }
-
   /* ── boot ─────────────────────────────────────────────────────────────── */
   function boot() {
-    docEl.classList.add('is-locked');
+    lockScroll(true);
     docEl.style.setProperty('--fv-focal-x', CFG.photos.focalX);
     docEl.style.setProperty('--fv-focal-y', CFG.photos.focalY);
     var sl = read(LANG_KEY); if (sl && I18N[sl]) state.lang = sl;
     var st = read(TONE_KEY); if (st && CFG.photos.tones.indexOf(st) >= 0) state.tone = st;
 
-    $$('#lang-dock button').forEach(function (b) {
-      b.addEventListener('click', function () { applyLang(b.getAttribute('data-setlang')); });
+    $$('.lang-btn').forEach(function (b) {
+      b.addEventListener('click', function () { applyLang(b.getAttribute('data-lang')); });
     });
+    if (langTrigger && langMenu) {
+      langTrigger.addEventListener('click', function (e) { e.stopPropagation(); setLangMenu(langMenu.hidden); });
+      document.addEventListener('click', function (e) {
+        if (langMenu.hidden) return;
+        if (e.target.closest && (e.target.closest('#lang-menu') || e.target.closest('#lang-trigger'))) return;
+        setLangMenu(false);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && !langMenu.hidden) { setLangMenu(false); try { langTrigger.focus(); } catch (er) {} }
+      });
+    }
     $$('.tone-bar button').forEach(function (b) {
       b.addEventListener('click', function () { setTone(b.getAttribute('data-tone')); });
     });
-    if (seal) seal.addEventListener('click', function () { openInvitation(false); });
-    if (skipBtn) skipBtn.addEventListener('click', function () { openInvitation(true); });
-    if (replayBtn) replayBtn.addEventListener('click', replay);
 
     var mail = $('.ft-mail');
     if (mail) { mail.href = 'mailto:' + CFG.brand.email; }
@@ -2332,9 +2570,11 @@ var I18N = {
     window.__invitation = {
       config: CFG, state: state,
       setLang: applyLang, setTone: setTone,
-      open: function () { openInvitation(true); },
-      unroll: function () { openInvitation(false); },
+      open: openOpening,
+      skip: skipOpening,
+      enter: enterSite,
       replay: replay,
+      pull: setPull,
       scratchProgress: measureProgress,
       revealMorning: revealMorning,
       isRevealed: function () { return foilDone; },

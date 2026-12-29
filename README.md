@@ -12,6 +12,7 @@ Deployed `$0` on GitHub Pages: <https://thefinerustic-weddings.github.io/>
 | `/n01/` | **N° 01 Ivory Chantilly** — gatefold + pearl-cameo scratch demo |
 | `/n02/` | **N° 02 Blush Pearl** — satin-ribbon scroll + rose-gold leaf scratch demo |
 | `/n04/` | **N° 04 Dusty Blue Lace** — lace pocket + silver-stamp scratch demo |
+| `/n05/` | **N° 05 Velvet Burgundy** — velvet gatefold + gold rose seal + gold-foil scratch demo |
 | `/save-the-date/` | **N° 03 Save the Date** — scratch-to-reveal card (single HTML) |
 | `/data/collections.json` | Showroom data index — **edit this to add a design** |
 | `/data/catalog-60.json` | Read-only copy of the 60-card catalogue plan |

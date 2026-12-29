@@ -173,14 +173,14 @@
         "footNo": "N° 03 · SAGE GARDEN",
         "swatchBg": "linear-gradient(160deg,#EDF1EE,#D6E0D9 60%,#C4D2C9)",
         "deck": {
-          "dx": 88,
-          "dy": -12,
-          "fy": 10,
-          "r": 3.5,
+          "dx": 0,
+          "dy": 2,
+          "fy": 6,
+          "r": 0.5,
           "md": 1.1,
-          "mr": -2.5,
-          "fr": 2,
-          "z": 2
+          "mr": 0,
+          "fr": 0.5,
+          "z": 3
         },
         "couture": {
           "theme": "n03",
@@ -297,14 +297,14 @@
         "footNo": "N° 01 · IVORY CHANTILLY",
         "swatchBg": "linear-gradient(160deg,#FFFDF8,#F4E9D4 60%,#E8D8BA)",
         "deck": {
-          "dx": -272,
-          "dy": 8,
-          "fy": -14,
-          "r": -9.0,
-          "md": 1.3,
+          "dx": -340,
+          "dy": 0,
+          "fy": -16,
+          "r": -8.5,
+          "md": 1.4,
           "mr": 4,
-          "fr": -3,
-          "z": 4
+          "fr": -3.0,
+          "z": 5
         },
         "couture": {
           "theme": "n01",
@@ -421,14 +421,14 @@
         "footNo": "N° 02 · BLUSH PEARL",
         "swatchBg": "linear-gradient(160deg,#FBF0EE,#F2D6D2 60%,#E7C6C2)",
         "deck": {
-          "dx": -92,
-          "dy": -18,
-          "fy": 4,
-          "r": -3.0,
-          "md": 0.9,
+          "dx": -170,
+          "dy": -4,
+          "fy": -2,
+          "r": -4.0,
+          "md": 1.0,
           "mr": 2.5,
           "fr": -1.5,
-          "z": 3
+          "z": 4
         },
         "couture": {
           "theme": "n02",
@@ -545,14 +545,14 @@
         "footNo": "N° 04 · DUSTY BLUE LACE",
         "swatchBg": "linear-gradient(160deg,#F1F5F8,#D8E2EA 60%,#BFD0DD)",
         "deck": {
-          "dx": 262,
-          "dy": 10,
-          "fy": 20,
-          "r": 10.0,
-          "md": 1.5,
-          "mr": -4,
-          "fr": 4,
-          "z": 1
+          "dx": 170,
+          "dy": 0,
+          "fy": 14,
+          "r": 4.5,
+          "md": 1.3,
+          "mr": -2.5,
+          "fr": 2.5,
+          "z": 2
         },
         "couture": {
           "theme": "n04",
@@ -596,6 +596,130 @@
       "saveTheDateUrl": null,
       "saveTheDateLabel": null,
       "payhipTemplateUrl": "https://payhip.com/b/J65SK",
+      "payhipFullSuiteUrl": "",
+      "orderMeta": "Live — kits & studio",
+      "statusNote": null,
+      "orderHint": null
+    },
+    {
+      "id": "burgundy",
+      "num": "N° 05",
+      "number": 5,
+      "slug": "velvet-burgundy",
+      "name": "Velvet Burgundy",
+      "status": "live",
+      "statusLabel": "Live",
+      "tagline": "A candlelit Bordeaux evening, sealed in velvet.",
+      "description": "A deep burgundy embossed velvet wrap, an antique gold rose oval seal and a deckle-edge cream linen card inside a wine-dark frame. Press the seal — the velvet gatefold opens onto a candlelit Bordeaux evening with a gold-foil scratch medallion and a gold-hairline timeline.",
+      "palette": [
+        {
+          "name": "Deep Burgundy",
+          "hex": "#42111D"
+        },
+        {
+          "name": "Velvet",
+          "hex": "#3B0F1A"
+        },
+        {
+          "name": "Champagne Gold",
+          "hex": "#C49F64"
+        },
+        {
+          "name": "Deckle Linen",
+          "hex": "#F6F0E6"
+        }
+      ],
+      "textures": [
+        "Embossed velvet",
+        "antique gold rose seal",
+        "deckle-edge linen",
+        "gold-foil scratch medallion"
+      ],
+      "languages": [
+        "EN",
+        "KR",
+        "ES",
+        "FR",
+        "JP",
+        "ZH"
+      ],
+      "prices": {
+        "template": 29,
+        "fullSuite": 49,
+        "standard": 79,
+        "concierge": 129
+      },
+      "fromPrice": "$29",
+      "priceAlt": "Template $29 · Full Suite $49 · Custom from $79",
+      "coverCard": {
+        "theme": "burgundy",
+        "wash": "assets/img/linen-cream.jpg",
+        "washOpacity": 0.85,
+        "lace": null,
+        "lacePos": null,
+        "motif": "plate",
+        "motifImage": "assets/img/n05-hero-estate.jpg",
+        "motifAlt": "Candlelit archway opening onto a château courtyard",
+        "bottomImage": null,
+        "namesHtml": "Camille <em>&amp;</em> Sebastian",
+        "names": "Camille & Sebastian",
+        "mono": "C & S",
+        "date": "13 · 11 · 2027",
+        "foot": "THE FINE RUSTIC",
+        "footNo": "N° 05 · VELVET BURGUNDY",
+        "swatchBg": "linear-gradient(160deg,#4A1421,#3B0F1A 60%,#2B0A13)",
+        "deck": {
+          "dx": 362,
+          "dy": 4,
+          "fy": 22,
+          "r": 9.0,
+          "md": 1.6,
+          "mr": -4,
+          "fr": 4,
+          "z": 1
+        },
+        "couture": {
+          "theme": "n05",
+          "img": "assets/img/couture/n05-velvet-burgundy.png",
+          "eyebrow": "N° 05 · Velvet Burgundy",
+          "names": [
+            "Camille",
+            "& Sebastian"
+          ],
+          "date": "13 · 11 · 2027",
+          "collabel": "",
+          "foot": ""
+        }
+      },
+      "waxSeal": "assets/img/wax-seal-gold-rose.png",
+      "phone": {
+        "bg": "#F6F0E6",
+        "ink": "#42111D",
+        "accent": "#9A7434",
+        "muted": "#5A2A33",
+        "washOpacity": 0.85,
+        "dates": {
+          "en": "Saturday · 13 November 2027",
+          "kr": "2027년 11월 13일 · 토요일",
+          "es": "Sábado · 13 de noviembre de 2027",
+          "fr": "Samedi · 13 novembre 2027",
+          "jp": "2027年11月13日 · 土曜日",
+          "zh": "2027年11月13日 · 星期六"
+        },
+        "places": {
+          "en": "Château de Vaux · Saint-Émilion, Bordeaux",
+          "kr": "샤토 드 보 · 생테밀리옹, 보르도",
+          "es": "Château de Vaux · Saint-Émilion, Burdeos",
+          "fr": "Château de Vaux · Saint-Émilion, Bordeaux",
+          "jp": "ヴォー城 · サン＝テミリオン、ボルドー",
+          "zh": "沃城堡 · 圣埃美隆，波尔多"
+        }
+      },
+      "demoUrl": "https://thefinerustic-weddings.github.io/n05/",
+      "demoLabel": "N° 05 Velvet Burgundy — Live invitation demo",
+      "saveTheDateUrl": null,
+      "saveTheDateLabel": null,
+      "payhipTemplateUrl": "https://payhip.com/b/0EMXq",
       "payhipFullSuiteUrl": "",
       "orderMeta": "Live — kits & studio",
       "statusNote": null,

@@ -1,13 +1,13 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="is-locked">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Claire &amp; Etienne · September 18, 2027</title>
-<meta name="description" content="Claire and Etienne invite you to celebrate their wedding on 18 September 2027 in Paris.">
+<meta name="description" content="Claire and Etienne invite you to celebrate their wedding on 18 September 2027 in Provence, France.">
 <meta name="theme-color" content="#C7C0B3">
 <meta property="og:title" content="Claire &amp; Etienne · September 18, 2027">
-<meta property="og:description" content="Claire and Etienne invite you to celebrate their wedding on 18 September 2027 in Paris.">
+<meta property="og:description" content="Claire and Etienne invite you to celebrate their wedding on 18 September 2027 in Provence, France.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Claire &amp; Etienne">
 <meta property="og:url" content="https://invites.thefinerustic.com/n07/">
@@ -17,27 +17,31 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23A9A396'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23F5EFE3' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='25' fill='%23FBF6EC'%3EC%26amp;E%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/PinyonScript-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/n07-keydoor-opt-b-damask.jpg" as="image">
 <link rel="preload" href="images/n07-keydoor-clean.jpg" as="image">
 <link rel="preload" href="images/n07-frame-clean.png" as="image">
-<link rel="preload" href="images/n07-keydoor-ornament.png" as="image">
 <style>
 /* ───────────────────────── Fonts (self-hosted, OFL) ───────────────────────── */
 @font-face{font-family:'Pinyon Script';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/PinyonScript-subset.woff2') format('woff2');}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;src:url('assets/fonts/cormorant-garamond-latin-normal.woff2') format('woff2');}
+@font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:300 700;font-display:swap;src:url('assets/fonts/cormorant-garamond-latin-italic.woff2') format('woff2');}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:400 900;font-display:swap;src:url('assets/fonts/cinzel-var.woff2') format('woff2');}
 @font-face{font-family:'Jost';font-style:normal;font-weight:100 900;font-display:swap;src:url('assets/fonts/jost-latin-var.woff2') format('woff2');}
 @font-face{font-family:'Gowun Batang';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/gowun-batang-regular.woff2') format('woff2');}
 @font-face{font-family:'Gowun Batang';font-style:normal;font-weight:700;font-display:swap;src:url('assets/fonts/gowun-batang-bold.woff2') format('woff2');}
 @font-face{font-family:'Noto Serif JP';font-style:normal;font-weight:400 700;font-display:swap;src:url('assets/fonts/noto-serif-jp-n07.woff2') format('woff2');}
 @font-face{font-family:'Noto Serif SC';font-style:normal;font-weight:400 700;font-display:swap;src:url('assets/fonts/noto-serif-sc-n07.woff2') format('woff2');}
 
-/* ───────────────────────── Tokens · N° 07 Champagne Porcelain Booth ─────────────────────────
-   Brushed platinum silver → warm ivory silk → engraved porcelain & silver frame.
-   Palette: platinum #BEB8AB · porcelain ivory #F3EDE1 · moiré silk #E8DFCF
-            graphite ink #3A332B · smoke #5E5549 · cool silver #9E998E */
+/* ───────────────────────── Tokens · N° 07 Champagne Porcelain ─────────────────────────
+   White-glazed porcelain, antique silver, champagne silk.
+   Stage 1–3: platinum #BEB8AB · porcelain ivory #F5EFE3 · moiré silk #EAE1D1 · graphite ink #3A332B
+   Invitation page: champagne ivory #FAF7F2 · porcelain cream #EFEAE0 · antique silver #8C8A85
+                    charcoal ink #2C2B29 */
 :root{
   --ink:#3A332B; --ink-2:#5E5549; --muted:#776D60;
   --porcelain:#F5EFE3; --silk:#EAE1D1; --platinum:#BEB8AB; --smoke:#6B655B;
   --silver-hi:#F2EEE6; --silver-mid:#B8B2A6; --silver-lo:#6A645A;
+  --iv:#FAF7F2; --iv-2:#EFEAE0; --sil:#8C8A85; --sil-d:#6E6B66; --ink-c:#2C2B29; --ink-c2:#4A4640;
   --ease:cubic-bezier(.22,1,.36,1);
   --cjk:'Gowun Batang','Noto Serif JP','Noto Serif SC','Hiragino Mincho ProN','Yu Mincho','Songti SC','PingFang SC',serif;
 }
@@ -46,8 +50,9 @@ html[lang="zh-Hans"]{--cjk:'Noto Serif SC','Gowun Batang','Noto Serif JP','Songt
 
 /* ───────────────────────── Base ───────────────────────── */
 *,*::before,*::after{box-sizing:border-box;}
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;height:100%;overflow:hidden;}
-body{margin:0;height:100%;overflow:hidden;background:#958E81;color:var(--ink);font-family:'Jost',var(--cjk);font-weight:400;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;height:auto;overflow-x:hidden;scroll-behavior:smooth;}
+html.is-locked,html.is-locked body{height:100%;overflow:hidden;}
+body{margin:0;background:#958E81;color:var(--ink);font-family:'Jost',var(--cjk);font-weight:400;font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;overflow-x:hidden;}
 img{display:block;max-width:100%;}
 a{color:inherit;}
 button{font:inherit;color:inherit;}
@@ -58,8 +63,14 @@ html[lang="ko"] [data-i18n],html[lang="ko"] .pp-kicker,html[lang="ko"] .pp-revea
 html[lang="ja"] .pp-kicker,html[lang="ja"] .pp-reveal,html[lang="ja"] .cal-btn,html[lang="ja"] .cap{letter-spacing:.08em;}
 html[lang="zh-Hans"] .pp-kicker,html[lang="zh-Hans"] .pp-reveal,html[lang="zh-Hans"] .cal-btn,html[lang="zh-Hans"] .cap{letter-spacing:.1em;}
 
-/* Mobile = full bleed 100vw × 100dvh; desktop = a centred 9:16 frame. */
-.experience{position:fixed;left:0;top:0;width:100vw;height:100vh;height:100dvh;overflow:hidden;isolation:isolate;background:#E9E2D5;}
+/* fixed ground behind the whole page: ivory on phones, warm gallery wall on desktop */
+.ground{position:fixed;inset:0;z-index:-2;background:#F4F0E7;}
+.ground::after{content:'';position:absolute;inset:0;background:radial-gradient(90% 46% at 50% 0%,rgba(255,255,255,.55),rgba(255,255,255,0) 70%);}
+
+/* ───────────────────────── 9:16 experience — the 3-stage photo-booth opening ─────────────────────────
+   Mobile = edge-to-edge 100vw × 100dvh; desktop = a centred 9:16 frame. It sits at the top of the
+   scrolling page; the invitation sheet follows below. */
+.experience{position:relative;z-index:30;width:100%;height:100vh;height:100dvh;overflow:hidden;isolation:isolate;background:#E9E2D5;}
 
 /* ───────────────────────── Stage 2 / 3 · Ivory silk & engraved plaque ───────────────────────── */
 .scene{position:absolute;inset:0;z-index:10;overflow:hidden;background:#E9E2D5;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility 0s linear .25s;}
@@ -146,25 +157,19 @@ html[lang="ko"] .cal-btn,html[lang="ja"] .cal-btn,html[lang="zh-Hans"] .cal-btn{
 html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inquiries{letter-spacing:.07em;}
 
 /* ───────────────────────── Stage 1 · Arched ivory damask double doors + antique silver keyhole ─────────────────────────
-   Confirmed asset: n07-keydoor-opt-b-damask.jpg (756×1344). Full-bleed on a phone (cover), centred 9:16
-   frame on desktop. The doors are split on the measured seam (x = 377–378 px → 50.0 %):
-     · .kd-door--l / .kd-door--r  — the left / right leaf, painted from n07-keydoor-clean.jpg (the same
-       doors with the silver ornament plate + key tassel re-filled with damask so no half-key is torn).
-     · .kd-orn — the ornament cut-out (n07-keydoor-ornament.png, original pixels), sitting over the seam.
-   ZERO visible text while closed.
-   Tap → ① the ornament glints and sways like a turning key (.46 s, unlock; fades out by .46 s) ② both
-   leaves swing open on their outer hinges rotateY(∓102°) over 1.15 s after a .38 s delay
-   (perspective 1400 px, cubic-bezier(.22,1,.36,1))
-   and the ivory-silk plaque scene shows through. */
+   v3: the CLOSED state is the pristine source plate n07-keydoor-opt-b-damask.jpg (100 % original pixels,
+   no cut-out overlay, no halo). On tap: pearl glint + light bloom release the lock, the plate cross-fades
+   (.20→.40 s) onto the rebuilt clean leaves (n07-keydoor-clean.jpg — ornament + cast shadows refilled from
+   the damask's own repeat), then both leaves swing open on their outer hinges rotateY(∓102°) over 1.15 s. */
 .stage1{position:absolute;inset:0;z-index:60;overflow:hidden;background:#E7E1D4;opacity:1;visibility:visible;pointer-events:auto;}
 .experience.is-opening .stage1{background:transparent;}
 .experience.is-plaque .stage1{display:none;}
 .kd{position:absolute;top:0;left:50%;height:100%;aspect-ratio:756/1344;min-width:100%;transform:translateX(-50%);perspective:1400px;perspective-origin:50% 48%;}
 .kd-door{position:absolute;top:0;height:100%;width:50%;background-image:url('images/n07-keydoor-clean.jpg');background-repeat:no-repeat;background-size:200% 100%;-webkit-backface-visibility:hidden;backface-visibility:hidden;will-change:transform;
-  transition:transform 1.15s cubic-bezier(.22,1,.36,1) .38s,filter .5s ease .38s;}
+  transition:transform 1.15s cubic-bezier(.22,1,.36,1) .40s,filter .5s ease .40s;}
 .kd-door--l{left:0;background-position:0% 50%;transform-origin:0% 50%;}
 .kd-door--r{right:0;background-position:100% 50%;transform-origin:100% 50%;}
-.kd-door::after{content:'';position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .85s cubic-bezier(.42,.05,.18,1) .38s;}
+.kd-door::after{content:'';position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .85s cubic-bezier(.42,.05,.18,1) .40s;}
 .kd-door--l::after{background:linear-gradient(90deg,rgba(46,38,28,0) 40%,rgba(46,38,28,.14) 76%,rgba(38,31,22,.44) 100%);}
 .kd-door--r::after{background:linear-gradient(270deg,rgba(46,38,28,0) 40%,rgba(46,38,28,.14) 76%,rgba(38,31,22,.44) 100%);}
 .experience.is-opening .kd-door::after{opacity:1;}
@@ -172,46 +177,50 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
 .experience.is-opening .kd-door--r{transform:rotateY(102deg);}
 .experience.is-opening .kd-door{filter:drop-shadow(10px 16px 20px rgba(43,37,30,.30));}
 
-/* the antique silver oval keyhole plate + key tassel — cut-out over the seam (34.66 % left, 39.21 % top, 35.19 % wide) */
-.kd-orn{position:absolute;left:34.6561%;top:39.2113%;width:35.1852%;height:auto;z-index:5;pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;transform-origin:35% 19%;
-  filter:drop-shadow(0 5px 7px rgba(43,36,27,.26));will-change:transform,opacity,filter;}
-.experience.is-opening .kd-orn{animation:kdUnlock .46s cubic-bezier(.4,0,.2,1) both;}
-@keyframes kdUnlock{
-  0%{transform:rotate(0deg) scale(1);opacity:1;}
-  12%{transform:rotate(-.9deg) scale(1.004);opacity:1;}
-  26%{transform:rotate(.7deg) scale(1);opacity:1;}
-  40%{transform:rotate(-.6deg) scale(1.004);opacity:1;}
-  54%{transform:rotate(.4deg) scale(1);opacity:1;}
-  65%{transform:rotate(0deg) scale(1.004);opacity:1;}
-  100%{transform:rotate(0deg) scale(1.05);opacity:0;}
-}
-/* pearl glint sweeping across the silver ornament only (masked by the ornament cut-out) */
-.kd-glint{position:absolute;left:34.6561%;top:39.2113%;width:35.1852%;height:54.6131%;z-index:6;pointer-events:none;opacity:0;
+/* pristine closed plate — the untouched source image, seen only while the doors are shut */
+.kd-plate{position:absolute;inset:0;z-index:5;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;
+  opacity:1;transition:opacity .20s ease .20s;will-change:opacity;}
+.experience.is-opening .kd-plate{opacity:0;}
+
+/* soft light bloom behind the keyhole as the lock releases (centred on the keyhole: 50.5 % / 50 %) */
+.kd-flash{position:absolute;left:50.5%;top:50%;width:66%;aspect-ratio:1;z-index:6;pointer-events:none;border-radius:50%;opacity:0;transform:translate(-50%,-50%) scale(.5);
+  background:radial-gradient(closest-side,rgba(255,252,244,.70),rgba(255,250,240,0) 72%);mix-blend-mode:screen;}
+.experience.is-opening .kd-flash{animation:kdFlash .50s ease-out both;}
+@keyframes kdFlash{0%{opacity:0;transform:translate(-50%,-50%) scale(.5);}24%{opacity:.85;transform:translate(-50%,-50%) scale(1);}100%{opacity:0;transform:translate(-50%,-50%) scale(1.35);}}
+/* pearl glint sweeping across the silver ornament only (masked by the ornament alpha cut-out) */
+.kd-glint{position:absolute;left:35.1852%;top:39.5089%;width:34.127%;height:54.0179%;z-index:7;pointer-events:none;opacity:0;
   -webkit-mask:url('images/n07-keydoor-ornament.png') center/100% 100% no-repeat;mask:url('images/n07-keydoor-ornament.png') center/100% 100% no-repeat;
   background:linear-gradient(112deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.92) 50%,rgba(255,255,255,0) 60%) 140% 0/300% 100% no-repeat;mix-blend-mode:screen;}
 .experience.is-opening .kd-glint{animation:kdGlint .44s ease-out both;}
 @keyframes kdGlint{0%{background-position:140% 0;opacity:0;}14%{opacity:.95;}100%{background-position:-40% 0;opacity:0;}}
-/* soft light bloom behind the keyhole as the lock releases */
-.kd-flash{position:absolute;left:47%;top:49.5%;width:56%;aspect-ratio:1;z-index:4;pointer-events:none;border-radius:50%;opacity:0;transform:translate(-50%,-50%) scale(.5);
-  background:radial-gradient(closest-side,rgba(255,252,244,.62),rgba(255,250,240,0) 72%);mix-blend-mode:screen;}
-.experience.is-opening .kd-flash{animation:kdFlash .82s ease-out both;}
-@keyframes kdFlash{0%{opacity:0;transform:translate(-50%,-50%) scale(.5);}22%{opacity:.8;transform:translate(-50%,-50%) scale(1);}100%{opacity:0;transform:translate(-50%,-50%) scale(1.4);}}
 
 .kd-hit{position:absolute;inset:0;z-index:20;padding:0;border:0;background:transparent;cursor:pointer;}
 .kd-hit:focus-visible{outline:2px solid rgba(90,80,66,.85);outline-offset:-11px;border-radius:2px;}
 .experience.is-opening .kd-hit{pointer-events:none;}
 
-/* ───────────────────────── Floating language trigger (top-right, only from Stage 2 on) ───────────────────────── */
-.lang-fab{position:absolute;top:calc(13px + env(safe-area-inset-top,0px));right:12px;z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-family:'Jost',var(--cjk);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility 0s linear .3s;}
-.experience.is-plaque .lang-fab{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .4s ease .3s,visibility 0s linear 0s;}
-.lang-trigger{display:inline-flex;align-items:center;justify-content:center;gap:5px;height:32px;min-width:48px;padding:0 10px 0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.72);background:rgba(249,245,237,.62);-webkit-backdrop-filter:blur(11px) saturate(1.05);backdrop-filter:blur(11px) saturate(1.05);color:#3A332B;font-family:'Jost',var(--cjk);font-size:10.5px;font-weight:700;letter-spacing:.13em;line-height:1;cursor:pointer;
+/* scroll-down chevron cue — appears only after the strip has printed (Stage 3 out) */
+.scroll-cue{position:absolute;left:50%;bottom:calc(9px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:32;
+  display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 18px 3px;border:0;background:none;cursor:pointer;color:#403A32;
+  font-family:'Jost',var(--cjk);font-weight:600;font-size:8.8px;letter-spacing:.34em;text-transform:uppercase;line-height:1;
+  opacity:0;visibility:hidden;pointer-events:none;transition:opacity .4s ease,visibility 0s linear .4s;}
+.experience.is-out .scroll-cue{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .5s ease .35s,visibility 0s linear .35s;}
+.scroll-cue svg{width:19px;height:19px;display:block;animation:cueBob 2.2s ease-in-out infinite;}
+.scroll-cue:hover svg{filter:brightness(.7);}
+.scroll-cue:focus-visible{outline:2px solid rgba(52,44,35,.9);outline-offset:2px;border-radius:8px;}
+@keyframes cueBob{0%,100%{transform:translateY(-1px);opacity:.55;}50%{transform:translateY(4px);opacity:1;}}
+html[lang="ko"] .scroll-cue,html[lang="ja"] .scroll-cue,html[lang="zh-Hans"] .scroll-cue{letter-spacing:.22em;}
+
+/* ───────────────────────── Floating language trigger (top-right, fixed over the page from Stage 2 on) ───────────────────────── */
+.lang-fab{position:fixed;top:calc(13px + env(safe-area-inset-top,0px));right:12px;z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-family:'Jost',var(--cjk);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility 0s linear .3s;}
+.experience.is-plaque ~ .lang-fab,.experience.is-plaque .lang-fab{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .4s ease .3s,visibility 0s linear 0s;}
+.lang-trigger{display:inline-flex;align-items:center;justify-content:center;gap:5px;height:32px;min-width:48px;padding:0 10px 0 12px;border-radius:999px;border:1px solid rgba(255,255,255,.72);background:rgba(249,245,237,.74);-webkit-backdrop-filter:blur(11px) saturate(1.05);backdrop-filter:blur(11px) saturate(1.05);color:#3A332B;font-family:'Jost',var(--cjk);font-size:10.5px;font-weight:700;letter-spacing:.13em;line-height:1;cursor:pointer;
   box-shadow:0 8px 18px -12px rgba(50,41,32,.55),inset 0 1px 0 rgba(255,255,255,.78);transition:background .22s ease,border-color .22s ease;}
-.lang-trigger:hover{background:rgba(252,248,241,.88);border-color:rgba(255,255,255,.92);}
+.lang-trigger:hover{background:rgba(252,248,241,.92);border-color:rgba(255,255,255,.92);}
 .lang-trigger:focus-visible{outline:2px solid rgba(58,49,40,.85);outline-offset:3px;}
-.lang-trigger.is-open{background:rgba(252,248,241,.94);}
+.lang-trigger.is-open{background:rgba(252,248,241,.96);}
 .lang-chev{display:inline-block;width:0;height:0;border-left:3.1px solid transparent;border-right:3.1px solid transparent;border-top:4.1px solid #3A332B;opacity:.8;transform:translateY(1px);transition:transform .22s ease;}
 .lang-trigger[aria-expanded="true"] .lang-chev{transform:rotate(180deg) translateY(-1px);}
-.lang-menu{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(250,247,240,.93);-webkit-backdrop-filter:blur(12px) saturate(1.08);backdrop-filter:blur(12px) saturate(1.08);border:1px solid rgba(255,255,255,.8);box-shadow:0 14px 26px -14px rgba(47,39,30,.52),inset 0 1px 0 rgba(255,255,255,.8);transform-origin:top right;animation:langIn .2s var(--ease);}
+.lang-menu{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(250,247,240,.95);-webkit-backdrop-filter:blur(12px) saturate(1.08);backdrop-filter:blur(12px) saturate(1.08);border:1px solid rgba(255,255,255,.8);box-shadow:0 14px 26px -14px rgba(47,39,30,.52),inset 0 1px 0 rgba(255,255,255,.8);transform-origin:top right;animation:langIn .2s var(--ease);}
 @keyframes langIn{from{opacity:0;transform:translateY(-4px) scale(.96);}to{opacity:1;transform:none;}}
 .lang-btn{appearance:none;-webkit-appearance:none;border:0;background:none;min-width:29px;height:28px;padding:0 5px;border-radius:999px;font-family:'Jost',var(--cjk);font-size:10.5px;font-weight:600;letter-spacing:.03em;color:#5A5146;cursor:pointer;transition:background .2s ease,color .2s ease;}
 .lang-btn:hover{color:#2F2922;}
@@ -227,32 +236,212 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
 .zoom-close:hover{background:rgba(60,52,43,.70);}
 .zoom-close:focus-visible{outline:2px solid #F9F4EA;outline-offset:3px;}
 
-/* ───────────────────────── Toast ───────────────────────── */
-.toast{position:absolute;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;max-width:88%;padding:11px 20px;border-radius:999px;background:rgba(35,30,25,.91);color:#F8F2E7;font-family:'Jost',var(--cjk);font-size:11.5px;font-weight:500;letter-spacing:.04em;line-height:1.35;text-align:center;box-shadow:0 14px 28px -14px rgba(0,0,0,.6);pointer-events:none;opacity:0;transform:translate(-50%,8px);transition:opacity .3s ease,transform .42s var(--ease);}
+/* ───────────────────────── Toast (fixed → visible over the invitation page too) ───────────────────────── */
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));z-index:70;max-width:88%;padding:11px 20px;border-radius:999px;background:rgba(35,30,25,.91);color:#F8F2E7;font-family:'Jost',var(--cjk);font-size:11.5px;font-weight:500;letter-spacing:.04em;line-height:1.35;text-align:center;box-shadow:0 14px 28px -14px rgba(0,0,0,.6);pointer-events:none;opacity:0;transform:translate(-50%,8px);transition:opacity .3s ease,transform .42s var(--ease);}
 .toast.is-show{opacity:1;transform:translate(-50%,0);}
 
-/* ───────────────────────── Desktop: centred 9:16 frame on a warm gallery ground ───────────────────────── */
+/* ═════════════════════════ THE INVITATION — Champagne Ivory · Porcelain Cream · Antique Silver · Charcoal Ink ═════════════════════════ */
+.invite{position:relative;z-index:10;color:var(--ink-c);font-family:'Cormorant Garamond',var(--cjk);}
+.sheet{position:relative;max-width:640px;margin:0 auto;background:#F6F2E9 url('images/n07-paper-linen.jpg') center top/100% auto repeat-y;
+  box-shadow:0 30px 80px -46px rgba(40,33,24,.62),0 0 0 1px rgba(140,138,133,.22);}
+.sec{position:relative;padding:66px 28px 70px;text-align:center;}
+.sec + .sec{border-top:1px solid rgba(140,138,133,.26);}
+.eyebrow{margin:0 0 18px;font-family:'Jost',var(--cjk);font-weight:600;font-size:10px;letter-spacing:.32em;text-transform:uppercase;line-height:1.5;color:var(--sil-d);}
+.h2{margin:0;font-family:'Cinzel','Cormorant Garamond',var(--cjk);font-weight:500;font-size:clamp(25px,7.4vw,32px);line-height:1.24;letter-spacing:.045em;color:var(--ink-c);text-wrap:balance;}
+.lead{margin:16px auto 0;max-width:340px;font-family:'Cormorant Garamond',var(--cjk);font-style:italic;font-weight:400;font-size:19px;line-height:1.5;color:var(--ink-c2);text-wrap:balance;}
+html[lang="ko"] .h2,html[lang="ja"] .h2,html[lang="zh-Hans"] .h2{font-family:'Gowun Batang',var(--cjk);font-weight:400;letter-spacing:.05em;line-height:1.42;}
+html[lang="ko"] .lead,html[lang="ja"] .lead,html[lang="zh-Hans"] .lead{font-style:normal;font-size:16.5px;line-height:1.72;letter-spacing:.01em;}
+html[lang="zh-Hans"] .h2{font-family:'Noto Serif SC',var(--cjk);}
+html[lang="ja"] .h2{font-family:'Noto Serif JP',var(--cjk);}
+html[lang="ko"] .eyebrow,html[lang="ja"] .eyebrow,html[lang="zh-Hans"] .eyebrow{letter-spacing:.22em;}
+html[lang="ko"] .sec [data-i18n]{word-break:keep-all;}
+html[lang="ja"] .sec p,html[lang="zh-Hans"] .sec p{line-break:strict;}
+
+/* silver hairline ornament with a diamond: ▸——◆——◂ */
+.hair{display:flex;align-items:center;justify-content:center;gap:11px;margin:22px auto;}
+.hair::before,.hair::after{content:'';height:1px;width:56px;background:linear-gradient(90deg,rgba(140,138,133,0),rgba(140,138,133,.85));}
+.hair::after{background:linear-gradient(270deg,rgba(140,138,133,0),rgba(140,138,133,.85));}
+.hair i{width:5px;height:5px;background:var(--sil);transform:rotate(45deg);}
+.hair--sm{margin:18px auto;}
+.hair--sm::before,.hair--sm::after{width:34px;}
+
+/* ── 1 · Invitation letter ── */
+.sec-letter{padding-top:70px;padding-bottom:64px;}
+.mono{width:98px;height:98px;margin:0 auto 26px;position:relative;display:flex;align-items:center;justify-content:center;border-radius:50%;
+  border:1px solid rgba(140,138,133,.72);color:var(--ink-c);font-family:'Cinzel',serif;font-weight:500;font-size:23px;letter-spacing:.05em;
+  background:radial-gradient(circle at 36% 28%,#ffffff 0%,#f6f2ea 46%,#e6e1d6 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),0 16px 26px -18px rgba(46,39,30,.5);}
+.mono::before{content:'';position:absolute;inset:5px;border-radius:50%;border:1px solid rgba(140,138,133,.42);}
+.mono i{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:21px;color:var(--sil-d);margin:0 3px 0 2px;}
+.letter-families{margin:0;font-family:'Jost',var(--cjk);font-weight:600;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;line-height:1.6;color:#5C5852;}
+.letter-names{margin:13px 0 4px;font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(40px,11.4vw,56px);line-height:1.06;color:var(--ink-c);white-space:nowrap;}
+.letter-line{margin:0;font-family:'Cormorant Garamond',var(--cjk);font-style:italic;font-size:21px;line-height:1.45;color:var(--ink-c2);text-wrap:balance;}
+html[lang="ko"] .letter-families,html[lang="ja"] .letter-families,html[lang="zh-Hans"] .letter-families{letter-spacing:.2em;}
+html[lang="ko"] .letter-line,html[lang="ja"] .letter-line,html[lang="zh-Hans"] .letter-line{font-style:normal;font-size:17.5px;line-height:1.65;}
+.letter-date{margin:0;font-family:'Jost',var(--cjk);font-weight:600;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;line-height:1.6;color:var(--ink-c);}
+.letter-time{margin:9px 0 0;font-family:'Cormorant Garamond',var(--cjk);font-style:italic;font-size:18px;line-height:1.4;color:var(--ink-c2);}
+html[lang="ko"] .letter-time,html[lang="ja"] .letter-time,html[lang="zh-Hans"] .letter-time{font-style:normal;font-size:16px;}
+.letter-place{margin:3px 0 0;font-family:'Cormorant Garamond',var(--cjk);font-weight:600;font-size:19px;letter-spacing:.06em;line-height:1.4;color:var(--ink-c);}
+.letter-note{margin:24px auto 0;max-width:310px;font-family:'Cormorant Garamond',var(--cjk);font-size:17.5px;line-height:1.62;color:#514D46;text-wrap:balance;}
+html[lang="ko"] .letter-note,html[lang="ja"] .letter-note,html[lang="zh-Hans"] .letter-note{font-size:15.5px;line-height:1.8;}
+
+/* ── 2 · Live countdown ── */
+.cd-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:28px auto 0;max-width:424px;}
+.cd-card{position:relative;padding:16px 2px 12px;border-radius:4px;border:1px solid rgba(140,138,133,.58);
+  background:linear-gradient(180deg,#FEFCF9 0%,#F5F1E8 100%);
+  box-shadow:inset 0 1px 0 #fff,0 12px 20px -16px rgba(56,48,38,.48);}
+.cd-card::before{content:'';position:absolute;inset:3px;border-radius:2px;border:1px solid rgba(140,138,133,.28);pointer-events:none;}
+.cd-num{display:block;font-family:'Cinzel',serif;font-weight:600;font-size:clamp(22px,7vw,30px);line-height:1;letter-spacing:.01em;color:var(--ink-c);font-variant-numeric:tabular-nums lining-nums;}
+.cd-lab{display:block;margin-top:9px;font-family:'Jost',var(--cjk);font-weight:600;font-size:8.6px;letter-spacing:.2em;text-transform:uppercase;line-height:1.3;color:var(--sil-d);}
+html[lang="ko"] .cd-lab,html[lang="ja"] .cd-lab,html[lang="zh-Hans"] .cd-lab{letter-spacing:.08em;font-size:10px;}
+.cd-line{margin:20px 0 0;font-family:'Jost',var(--cjk);font-weight:500;font-size:10px;letter-spacing:.2em;text-transform:uppercase;line-height:1.7;color:#5C5852;}
+
+/* ── 3 · Portrait cameo & our story ── */
+.cameo{margin:30px auto 0;width:min(60vw,224px);}
+.cameo-ring{position:relative;width:100%;aspect-ratio:4/5;padding:8px;border-radius:50%;
+  background:conic-gradient(from 210deg,#cfcbc2,#f8f6f0 18%,#9d9a93 38%,#eae7df 56%,#8f8c86 76%,#d5d1c8 100%);
+  box-shadow:0 24px 34px -22px rgba(40,33,24,.62),inset 0 0 0 1px rgba(255,255,255,.55);}
+.cameo-ring::before{content:'';position:absolute;inset:8px;border-radius:50%;z-index:2;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),inset 0 0 22px rgba(40,33,24,.28);}
+.cameo-ring img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 34%;border-radius:50%;filter:contrast(1.03) saturate(.86) sepia(.06);}
+.cameo figcaption{margin-top:16px;font-family:'Jost',var(--cjk);font-weight:600;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;line-height:1.5;color:var(--sil-d);}
+.moments{list-style:none;margin:34px auto 0;padding:0;max-width:336px;text-align:left;position:relative;}
+.moments::before{content:'';position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:linear-gradient(180deg,rgba(140,138,133,0),rgba(140,138,133,.72) 8%,rgba(140,138,133,.72) 92%,rgba(140,138,133,0));}
+.moment{position:relative;padding:0 0 26px 30px;}
+.moment:last-child{padding-bottom:0;}
+.moment::before{content:'';position:absolute;left:1px;top:5px;width:9px;height:9px;border-radius:50%;background:#FBF8F2;border:1.5px solid var(--sil);box-shadow:0 0 0 3px rgba(246,242,233,.92);}
+.moment-y{display:block;font-family:'Cinzel',serif;font-weight:600;font-size:12.5px;letter-spacing:.22em;line-height:1;color:var(--sil-d);}
+.moment-t{margin:6px 0 4px;font-family:'Cormorant Garamond',var(--cjk);font-weight:600;font-size:21px;line-height:1.25;letter-spacing:.01em;color:var(--ink-c);}
+.moment-d{margin:0;font-family:'Cormorant Garamond',var(--cjk);font-size:16.5px;line-height:1.56;color:#514D46;}
+html[lang="ko"] .moment-t,html[lang="ja"] .moment-t,html[lang="zh-Hans"] .moment-t{font-size:18.5px;}
+html[lang="ko"] .moment-d,html[lang="ja"] .moment-d,html[lang="zh-Hans"] .moment-d{font-size:15px;line-height:1.75;}
+
+/* ── 4 · Order of the day (centred silver-dot timeline) ── */
+.dayline{list-style:none;margin:34px auto 0;padding:0;max-width:340px;}
+.day-item{position:relative;padding:0;text-align:center;}
+.day-item + .day-item::before{content:'';display:block;width:1px;height:24px;margin:15px auto 15px;background:linear-gradient(180deg,rgba(140,138,133,.15),rgba(140,138,133,.62));}
+.day-dot{display:block;width:9px;height:9px;margin:0 auto 12px;border-radius:50%;background:#FBF8F2;border:1.5px solid var(--sil);box-shadow:0 0 0 3px rgba(246,242,233,.95);}
+.day-body{display:block;}
+.day-t{margin:5px 0 3px;font-family:'Cormorant Garamond',var(--cjk);font-weight:600;font-size:23px;line-height:1.2;letter-spacing:.01em;color:var(--ink-c);}
+.day-d{margin:0;font-family:'Cormorant Garamond',var(--cjk);font-style:italic;font-size:16.5px;line-height:1.5;color:#514D46;}
+html[lang="ko"] .day-t,html[lang="ja"] .day-t,html[lang="zh-Hans"] .day-t{font-size:20px;}
+html[lang="ko"] .day-d,html[lang="ja"] .day-d,html[lang="zh-Hans"] .day-d{font-style:normal;font-size:15px;line-height:1.7;}
+
+/* ── 5 · The venue & details ── */
+.porcelain{position:relative;margin:30px auto 0;max-width:424px;padding:28px 24px 28px;border-radius:4px;text-align:center;
+  background:linear-gradient(180deg,#FEFCF8 0%,#F4F0E6 100%);border:1px solid rgba(140,138,133,.6);
+  box-shadow:inset 0 1px 0 #fff,0 24px 38px -28px rgba(50,42,32,.55);}
+.porcelain::before{content:'';position:absolute;inset:5px;border-radius:2px;border:1px solid rgba(140,138,133,.3);pointer-events:none;}
+.venue-addr{position:relative;margin:0;font-family:'Cormorant Garamond',var(--cjk);font-weight:600;font-size:18px;line-height:1.45;letter-spacing:.03em;color:var(--ink-c);}
+.venue-info{position:relative;margin:0;padding:0;}
+.vi{padding:16px 0 15px;border-top:1px solid rgba(140,138,133,.28);}
+.vi:first-child{border-top:0;}
+.vi dt{font-family:'Jost',var(--cjk);font-weight:600;font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;line-height:1.4;color:var(--sil-d);}
+html[lang="ko"] .vi dt,html[lang="ja"] .vi dt,html[lang="zh-Hans"] .vi dt{letter-spacing:.18em;}
+.vi dd{margin:6px 0 0;}
+.vi-strong{display:block;font-family:'Cormorant Garamond',var(--cjk);font-weight:600;font-size:18.5px;line-height:1.35;letter-spacing:.02em;color:var(--ink-c);}
+.vi-text{display:block;font-family:'Cormorant Garamond',var(--cjk);font-size:17px;line-height:1.5;color:#3F3B35;}
+.vi-note{display:block;margin-top:4px;font-family:'Cormorant Garamond',var(--cjk);font-style:italic;font-size:15.5px;line-height:1.5;color:#5A564F;}
+html[lang="ko"] .vi-text,html[lang="ja"] .vi-text,html[lang="zh-Hans"] .vi-text{font-size:15.5px;line-height:1.72;}
+html[lang="ko"] .vi-note,html[lang="ja"] .vi-note,html[lang="zh-Hans"] .vi-note{font-style:normal;font-size:14px;line-height:1.65;}
+.venue-cal{margin-top:8px;}
+
+/* ── 6 · RSVP ── */
+.rsvp-card{padding:28px 22px 26px;text-align:left;}
+.rsvp-form{position:relative;}
+.field{margin:0 0 17px;border:0;padding:0;min-width:0;}
+.rsvp-form .label,.rsvp-form legend.label{display:block;margin:0 0 7px;padding:0;font-family:'Jost',var(--cjk);font-weight:600;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;line-height:1.4;color:var(--sil-d);}
+html[lang="ko"] .rsvp-form .label,html[lang="ja"] .rsvp-form .label,html[lang="zh-Hans"] .rsvp-form .label{letter-spacing:.16em;}
+.attend{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.attend-btn{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 10px 8px 11px;border-radius:4px;border:1px solid rgba(140,138,133,.58);background:rgba(255,255,255,.7);color:#3B3630;font-family:'Jost',var(--cjk);font-weight:500;font-size:12.5px;line-height:1.25;letter-spacing:.01em;text-align:left;cursor:pointer;transition:background .2s ease,border-color .2s ease,color .2s ease,box-shadow .2s ease;}
+.attend-btn:hover{border-color:rgba(90,86,80,.75);}
+.attend-btn:focus-visible{outline:2px solid rgba(52,44,35,.85);outline-offset:2px;}
+.attend-dot{flex:0 0 auto;width:13px;height:13px;border-radius:50%;border:1px solid rgba(110,107,102,.95);background:#fff;transition:background .2s ease,border-color .2s ease;}
+.attend-btn[aria-pressed="true"]{background:#2C2B29;border-color:#2C2B29;color:#FBF7EF;box-shadow:0 10px 18px -12px rgba(30,26,20,.72);}
+.attend-btn[aria-pressed="true"] .attend-dot{border-color:#E9E4D8;background:radial-gradient(circle at 50% 50%,#FBF7EF 0 34%,rgba(251,247,239,0) 37%);}
+.input{display:block;width:100%;min-height:46px;padding:10px 12px;border-radius:4px;border:1px solid rgba(140,138,133,.6);background:rgba(255,255,255,.82);color:#2C2B29;font-family:'Cormorant Garamond',var(--cjk);font-size:17px;line-height:1.35;-webkit-appearance:none;appearance:none;}
+html[lang="ko"] .input,html[lang="ja"] .input,html[lang="zh-Hans"] .input{font-family:var(--cjk);font-size:15px;}
+.input:focus{outline:none;border-color:#5C5852;box-shadow:0 0 0 3px rgba(140,138,133,.22);}
+.input--area{resize:vertical;min-height:72px;}
+.input::placeholder{color:#9B968D;font-style:italic;}
+html[lang="ko"] .input::placeholder,html[lang="ja"] .input::placeholder,html[lang="zh-Hans"] .input::placeholder{font-style:normal;}
+.field-err{margin:6px 0 0;font-family:'Jost',var(--cjk);font-size:11px;letter-spacing:.02em;line-height:1.4;color:#8B4A3B;}
+.field-err:empty{display:none;}
+.stepper{display:inline-flex;align-items:center;border:1px solid rgba(140,138,133,.6);border-radius:999px;background:rgba(255,255,255,.82);}
+.step-btn{width:44px;height:44px;border:0;background:none;font-size:20px;line-height:1;color:#2C2B29;cursor:pointer;border-radius:999px;}
+.step-btn:focus-visible{outline:2px solid rgba(52,44,35,.85);outline-offset:-3px;}
+.step-btn:disabled{opacity:.32;cursor:default;}
+.step-val{min-width:38px;text-align:center;font-family:'Cinzel',serif;font-weight:600;font-size:18px;color:#2C2B29;}
+.rsvp-submit{width:100%;margin-top:4px;min-height:48px;}
+.rsvp-done{position:relative;text-align:center;padding:8px 0 2px;}
+.rsvp-seal{width:74px;height:74px;margin:0 auto 16px;border-radius:50%;display:flex;align-items:center;justify-content:center;position:relative;
+  background:radial-gradient(circle at 34% 28%,#fdfcf9 0%,#dad6cd 46%,#aaa69c 78%,#86827b 100%);color:#3A352E;font-family:'Cinzel',serif;font-weight:600;font-size:15px;letter-spacing:.05em;
+  box-shadow:inset 0 1px 2px rgba(255,255,255,.9),inset 0 -2px 4px rgba(70,64,55,.45),0 12px 20px -12px rgba(40,34,26,.58);}
+.rsvp-seal::before{content:'';position:absolute;inset:5px;border-radius:50%;border:1px solid rgba(70,64,55,.4);}
+.rsvp-seal i{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:400;font-size:17px;margin:0 1px;}
+.rsvp-done-h{margin:0;font-family:'Cinzel','Cormorant Garamond',var(--cjk);font-weight:500;font-size:21px;letter-spacing:.03em;line-height:1.35;color:var(--ink-c);}
+html[lang="ko"] .rsvp-done-h,html[lang="ja"] .rsvp-done-h,html[lang="zh-Hans"] .rsvp-done-h{font-family:var(--cjk);font-weight:400;letter-spacing:.04em;}
+.rsvp-done-m{margin:10px auto 0;max-width:300px;font-family:'Cormorant Garamond',var(--cjk);font-style:italic;font-size:18px;line-height:1.5;color:var(--ink-c2);}
+html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .rsvp-done-m{font-style:normal;font-size:15.5px;line-height:1.7;}
+.rsvp-done-sum{margin:14px auto 0;font-family:'Jost',var(--cjk);font-weight:600;font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;line-height:1.75;color:#5C5852;}
+.link-btn{appearance:none;-webkit-appearance:none;background:none;border:0;padding:8px 12px;margin-top:8px;min-height:44px;font-family:'Jost',var(--cjk);font-weight:600;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#4B463F;text-decoration:underline;text-underline-offset:4px;cursor:pointer;}
+.link-btn:hover{color:#2C2B29;}
+.link-btn:focus-visible{outline:2px solid rgba(52,44,35,.85);outline-offset:2px;border-radius:6px;}
+
+/* ── 7 · Quiet footer ── */
+.foot{position:relative;padding:54px 24px 64px;text-align:center;border-top:1px solid rgba(140,138,133,.26);}
+.foot-mono{margin:0;font-family:'Cinzel',serif;font-weight:500;font-size:14px;letter-spacing:.24em;line-height:1.5;color:var(--ink-c);}
+.foot-inq{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 8px;font-family:'Jost',var(--cjk);font-weight:600;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#4A463F;text-decoration:none;border-bottom:1px solid transparent;transition:color .2s ease,border-color .2s ease;}
+.foot-inq span{border-bottom:1px solid rgba(74,70,63,.5);padding-bottom:5px;}
+.foot-inq:hover{color:#2C2B29;}
+.foot-inq:hover span{border-color:#2C2B29;}
+.foot-inq:focus-visible{outline:2px solid rgba(52,44,35,.85);outline-offset:3px;border-radius:6px;}
+
+/* scroll-reveal */
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .9s var(--ease);}
+.reveal.in{opacity:1;transform:none;}
+
+/* ───────────────────────── Desktop: centred 9:16 experience + centred porcelain sheet ───────────────────────── */
 @media (min-width:760px){
-  body{background:radial-gradient(120% 100% at 50% 34%,#DAD4C9 0%,#B9B2A6 43%,#847C6F 100%);}
-  .experience{left:50%;transform:translateX(-50%);width:calc(100dvh * 9 / 16);height:100vh;height:100dvh;max-width:100vw;
+  .ground{background:radial-gradient(120% 100% at 50% 30%,#DAD4C9 0%,#B9B2A6 43%,#847C6F 100%);}
+  .ground::after{display:none;}
+  .experience{width:calc(100dvh * 9 / 16);height:100vh;height:100dvh;max-width:100vw;margin:0 auto;
     box-shadow:0 42px 92px -36px rgba(24,20,15,.80),0 0 0 1px rgba(255,255,255,.10);}
   .kd{min-width:0;width:100%;}
+  .scene-inner{padding-top:10dvh;}
+  .frame-box{width:80%;}
+  .lang-fab{right:max(12px,calc(50vw - 28.125dvh + 12px));}
+  .sheet{max-width:600px;}
+  .sec{padding:78px 56px 82px;}
+  .sec-letter{padding-top:84px;}
+  .lead{max-width:400px;}
+  .cd-grid{max-width:440px;gap:10px;}
+  .venue-card,.rsvp-card{max-width:440px;}
+  .rsvp-card{padding:32px 32px 30px;}
+  .moments{max-width:360px;}
 }
-@media (min-width:760px) and (max-height:760px){
-  .scene-inner{padding-top:5dvh;}
-  .after{margin-top:10px;}
-  .cap{margin-top:8px;}
-  .inquiries{margin-top:7px;min-height:40px;}
-  .cal-btn{min-height:42px;}
+@media (max-width:359px){
+  .cd-lab{letter-spacing:.12em;font-size:8.2px;}
+  .sec{padding-left:24px;padding-right:24px;}
+}
+@media (min-width:760px) and (max-height:820px){
+  .scene-inner{padding-top:9dvh;}
+  .after{margin-top:12px;}
+  .cap{margin-top:10px;}
+  .inquiries{margin-top:8px;min-height:42px;}
+  .cal-btn{min-height:44px;}
 }
 
 /* ───────────────────────── Reduced motion ───────────────────────── */
 @media (prefers-reduced-motion: reduce){
-  .scene,.scene-bg,.scene-inner,.plaque-copy,.print-btn,.after,.lang-fab,.kd-door,.kd-orn,.kd-glint,.kd-flash,.kd-door::after,.zoom img{animation-duration:.01ms !important;animation-delay:0s !important;transition-duration:.01ms !important;transition-delay:0s !important;}
+  html{scroll-behavior:auto;}
+  .scene,.scene-bg,.scene-inner,.plaque-copy,.print-btn,.after,.lang-fab,.kd-door,.kd-plate,.kd-glint,.kd-flash,.kd-door::after,.zoom img,.scroll-cue svg{animation-duration:.01ms !important;animation-delay:0s !important;transition-duration:.01ms !important;transition-delay:0s !important;}
+  .reveal{opacity:1;transform:none;transition:none;}
 }
 </style>
 </head>
 <body>
+<div class="ground" aria-hidden="true"></div>
+
 <main class="experience" id="experience">
 
   <!-- Stage 2 & 3 · Ivory silk, engraved porcelain-silver frame, photo-booth strip, calendar -->
@@ -278,7 +467,7 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
 
         <div class="print-clip" id="print-clip" aria-hidden="true">
           <button class="print-btn" id="print-btn" type="button" tabindex="-1" disabled aria-label="Enlarge the three-frame photo strip" data-i18n-aria="print_aria">
-            <img src="images/n07-couple-strip.jpg" alt="Black-and-white photo booth strip of three frames: Claire and Etienne laughing in a Paris garden" data-i18n-alt="strip_alt" width="756" height="1344">
+            <img src="images/n07-couple-strip.jpg" alt="Black-and-white photo booth strip of three frames: Claire and Etienne laughing in a Provence garden" data-i18n-alt="strip_alt" width="756" height="1344">
           </button>
         </div>
         <div class="slot-shadow" aria-hidden="true"></div>
@@ -289,191 +478,873 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
           <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3.2" width="12" height="10.8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M2 6.5h12M5.2 1.8v2.8M10.8 1.8v2.8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
           <span data-i18n="cal_btn">ADD TO CALENDAR</span>
         </button>
-        <p class="cap" data-i18n="caption">PARIS · SEPTEMBER 2027</p>
+        <p class="cap" data-i18n="caption">PROVENCE · SEPTEMBER 2027</p>
         <a class="inquiries" id="inquiries" href="mailto:thefinerustic@gmail.com?subject=Claire%20%26%20Etienne%20Wedding%20Invitation"><span data-i18n="inquiries">INQUIRIES ↗</span></a>
       </div>
 
     </div>
   </section>
 
-  <!-- Stage 1 · arched ivory damask double doors + antique silver keyhole plate & tassel key, closed with zero visible text -->
+  <!-- Stage 1 · arched ivory damask double doors + antique silver keyhole plate & tassel key, closed with zero visible text.
+       Closed state = the pristine source plate (n07-keydoor-opt-b-damask.jpg) laid over the clean door leaves. -->
   <section class="stage1" id="stage1" role="dialog" aria-modal="true" aria-label="Arched ivory damask double doors with an antique silver keyhole and tassel key" data-i18n-aria="env_aria">
     <div class="kd" id="kd">
       <div class="kd-door kd-door--l" aria-hidden="true"></div>
       <div class="kd-door kd-door--r" aria-hidden="true"></div>
+      <img class="kd-plate" id="kd-plate" src="images/n07-keydoor-opt-b-damask.jpg" alt="" aria-hidden="true" width="756" height="1344" fetchpriority="high" draggable="false">
       <div class="kd-flash" aria-hidden="true"></div>
-      <img class="kd-orn" id="kd-orn" src="images/n07-keydoor-ornament.png" alt="" aria-hidden="true" width="266" height="734" fetchpriority="high" draggable="false">
       <div class="kd-glint" aria-hidden="true"></div>
     </div>
     <button class="kd-hit" id="env-trigger" type="button" aria-label="Open the invitation" data-i18n-aria="env_btn"></button>
   </section>
 
-  <!-- tiny translucent language dropdown · appears from Stage 2 onward -->
-  <div class="lang-fab" id="lang-fab">
-    <button type="button" class="lang-trigger" id="lang-trigger" aria-expanded="false" aria-controls="lang-menu" aria-haspopup="true" aria-label="Choose language" data-i18n-aria="lang_aria">
-      <span id="lang-code">EN</span><i class="lang-chev" aria-hidden="true"></i>
-    </button>
-    <div class="lang-menu" id="lang-menu" role="group" aria-label="Choose language" data-i18n-aria="lang_aria" hidden>
-      <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
-      <button type="button" class="lang-btn" data-lang="kr" aria-pressed="false">KR</button>
-      <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
-      <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
-      <button type="button" class="lang-btn" data-lang="jp" aria-pressed="false">JP</button>
-      <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">ZH</button>
-    </div>
-  </div>
+  <!-- refined scroll chevron — only after the strip has printed -->
+  <button class="scroll-cue" id="scroll-cue" type="button" aria-label="Scroll down to the invitation" data-i18n-aria="scroll_aria">
+    <span data-i18n="scroll_cue">SCROLL</span>
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3.5 7.2 10 13.4l6.5-6.2" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
 
   <!-- enlarged view of the 3-frame strip -->
   <div class="zoom" id="zoom" role="dialog" aria-modal="true" aria-label="Enlarged photo strip" data-i18n-aria="zoom_aria" hidden>
     <button class="zoom-close" id="zoom-close" type="button" aria-label="Close the enlarged photo" data-i18n-aria="zoom_close_aria">&times;</button>
-    <img src="images/n07-couple-strip.jpg" alt="Black-and-white photo booth strip of three frames: Claire and Etienne laughing in a Paris garden" data-i18n-alt="strip_alt" width="756" height="1344">
+    <img src="images/n07-couple-strip.jpg" alt="Black-and-white photo booth strip of three frames: Claire and Etienne laughing in a Provence garden" data-i18n-alt="strip_alt" width="756" height="1344">
   </div>
-
-  <div class="toast" id="toast" role="status" aria-live="polite" data-i18n="cal_toast">Calendar file saved (.ics)</div>
 </main>
+
+<!-- tiny translucent language dropdown · fixed top-right, appears from Stage 2 onward -->
+<div class="lang-fab" id="lang-fab">
+  <button type="button" class="lang-trigger" id="lang-trigger" aria-expanded="false" aria-controls="lang-menu" aria-haspopup="true" aria-label="Choose language" data-i18n-aria="lang_aria">
+    <span id="lang-code">EN</span><i class="lang-chev" aria-hidden="true"></i>
+  </button>
+  <div class="lang-menu" id="lang-menu" role="group" aria-label="Choose language" data-i18n-aria="lang_aria" hidden>
+    <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+    <button type="button" class="lang-btn" data-lang="kr" aria-pressed="false">KR</button>
+    <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+    <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+    <button type="button" class="lang-btn" data-lang="jp" aria-pressed="false">JP</button>
+    <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">ZH</button>
+  </div>
+</div>
+
+<!-- ═════════════════════════ THE INVITATION ═════════════════════════ -->
+<div class="invite" id="invite">
+  <div class="sheet">
+
+    <!-- 1 · Invitation suite / welcome letter -->
+    <section class="sec sec-letter reveal" id="letter" aria-labelledby="letter-title">
+      <div class="mono" aria-hidden="true"><span>C<i>&amp;</i>E</span></div>
+      <p class="eyebrow" data-i18n="letter_eyebrow">THE INVITATION</p>
+      <p class="letter-families" data-i18n="letter_families">Together with their families</p>
+      <h2 class="letter-names" id="letter-title" data-i18n="names">Claire &amp; Etienne</h2>
+      <p class="letter-line" data-i18n="letter_line">invite you to celebrate their marriage</p>
+      <div class="hair" aria-hidden="true"><i></i></div>
+      <p class="letter-date" data-i18n="letter_date">18 · 09 · 2027 · Provence, France</p>
+      <p class="letter-time" data-i18n="letter_time">Four o’clock in the afternoon</p>
+      <p class="letter-place" data-i18n="letter_place">Château de Saint-Rémy</p>
+      <p class="letter-note" data-i18n="letter_note">A golden afternoon in Provence — champagne at dusk, candlelight, and dancing beneath the stars.</p>
+    </section>
+
+    <!-- 2 · Live countdown -->
+    <section class="sec sec-cd reveal" id="countdown" aria-labelledby="cd-title">
+      <p class="eyebrow" data-i18n="cd_eyebrow">COUNTING THE DAYS</p>
+      <h2 class="h2" id="cd-title" data-i18n="cd_title">Until the golden hour</h2>
+      <p class="lead" data-i18n="cd_lead">The champagne is chilling and the candles are counted — we cannot wait to welcome you to Provence.</p>
+      <div class="cd-grid" id="cd-grid" role="group" aria-label="Countdown to 18 September 2027">
+        <div class="cd-card"><span class="cd-num" id="cd-d">000</span><span class="cd-lab" data-i18n="cd_days">DAYS</span></div>
+        <div class="cd-card"><span class="cd-num" id="cd-h">00</span><span class="cd-lab" data-i18n="cd_hours">HOURS</span></div>
+        <div class="cd-card"><span class="cd-num" id="cd-m">00</span><span class="cd-lab" data-i18n="cd_min">MINUTES</span></div>
+        <div class="cd-card"><span class="cd-num" id="cd-s">00</span><span class="cd-lab" data-i18n="cd_sec">SECONDS</span></div>
+      </div>
+      <p class="cd-line" data-i18n="cd_line">18 September 2027 · 16:00 · Provence (CEST)</p>
+    </section>
+
+    <!-- 3 · Portrait cameo & our story -->
+    <section class="sec sec-story reveal" id="story" aria-labelledby="story-title">
+      <p class="eyebrow" data-i18n="story_eyebrow">OUR STORY</p>
+      <h2 class="h2" id="story-title" data-i18n="story_title">Three moments, one vow</h2>
+      <p class="lead" data-i18n="story_lead">From a rainy Paris bookshop to the olive groves of Provence — three chapters that brought us to this day.</p>
+      <figure class="cameo">
+        <div class="cameo-ring"><img src="images/n07-cameo-couple.jpg" alt="Black-and-white portrait of Claire and Etienne, forehead to forehead, in a sunlit rose garden" data-i18n-alt="story_alt" width="864" height="1152" loading="lazy"></div>
+        <figcaption data-i18n="story_cap">Claire &amp; Etienne · Provence</figcaption>
+      </figure>
+      <ol class="moments">
+        <li class="moment">
+          <span class="moment-y">2022</span>
+          <h3 class="moment-t" data-i18n="story_t1">A first glance</h3>
+          <p class="moment-d" data-i18n="story_d1">A rainy bookshop on the Left Bank, two coffees gone cold, and a conversation that refused to end.</p>
+        </li>
+        <li class="moment">
+          <span class="moment-y">2024</span>
+          <h3 class="moment-t" data-i18n="story_t2">A home together</h3>
+          <p class="moment-d" data-i18n="story_d2">Sunday markets, a kitchen that always smells of lemon and basil, and a little blue door with two names on the bell.</p>
+        </li>
+        <li class="moment">
+          <span class="moment-y">2027</span>
+          <h3 class="moment-t" data-i18n="story_t3">The promise</h3>
+          <p class="moment-d" data-i18n="story_d3">On a terrace at dusk, a question whispered over the hills of Provence — and a yes that echoed through the olive trees.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 4 · Order of the day -->
+    <section class="sec sec-day reveal" id="schedule" aria-labelledby="day-title">
+      <p class="eyebrow" data-i18n="day_eyebrow">THE DAY</p>
+      <h2 class="h2" id="day-title" data-i18n="day_title">Saturday, the eighteenth</h2>
+      <p class="lead" data-i18n="day_lead">Order of the Day</p>
+      <ol class="dayline">
+        <li class="day-item">
+          <span class="day-dot" aria-hidden="true"></span>
+          <div class="day-body">
+<span class="day-time" data-i18n="t1_time">4:00 PM</span>
+          <h3 class="day-t" data-i18n="t1_title">Ceremony</h3>
+          <p class="day-d" data-i18n="t1_desc">Beneath the stone loggia of the château</p></div>
+        </li>
+        <li class="day-item">
+          <span class="day-dot" aria-hidden="true"></span>
+          <div class="day-body">
+<span class="day-time" data-i18n="t2_time">5:15 PM</span>
+          <h3 class="day-t" data-i18n="t2_title">Champagne &amp; Canapés</h3>
+          <p class="day-d" data-i18n="t2_desc">Coupes and roses on the south terrace</p></div>
+        </li>
+        <li class="day-item">
+          <span class="day-dot" aria-hidden="true"></span>
+          <div class="day-body">
+<span class="day-time" data-i18n="t3_time">7:00 PM</span>
+          <h3 class="day-t" data-i18n="t3_title">Candlelit Dinner</h3>
+          <p class="day-d" data-i18n="t3_desc">Long tables under the open sky</p></div>
+        </li>
+        <li class="day-item">
+          <span class="day-dot" aria-hidden="true"></span>
+          <div class="day-body">
+<span class="day-time" data-i18n="t4_time">9:30 PM</span>
+          <h3 class="day-t" data-i18n="t4_title">Dancing</h3>
+          <p class="day-d" data-i18n="t4_desc">Until the last candle burns low</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 5 · The venue & details -->
+    <section class="sec sec-venue reveal" id="venue" aria-labelledby="venue-title">
+      <p class="eyebrow" data-i18n="venue_eyebrow">THE VENUE &amp; DETAILS</p>
+      <h2 class="h2" id="venue-title" data-i18n="venue_title">Château de Saint-Rémy</h2>
+      <p class="lead" data-i18n="venue_lead">An 18th-century stone château among olive groves and lavender fields, a short drive from Saint-Rémy-de-Provence.</p>
+      <div class="porcelain venue-card">
+        <p class="venue-addr" data-i18n="venue_addr">Chemin des Oliviers, 13210 Saint-Rémy-de-Provence, France</p>
+        <div class="hair hair--sm" aria-hidden="true"><i></i></div>
+        <dl class="venue-info">
+          <div class="vi">
+            <dt data-i18n="venue_dress_t">Dress Code</dt>
+            <dd><span class="vi-strong" data-i18n="venue_dress_d">Black Tie · Champagne &amp; Ivory</span><span class="vi-note" data-i18n="venue_dress_n">Kindly leave ivory and white to the bride.</span></dd>
+          </div>
+          <div class="vi">
+            <dt data-i18n="venue_stay_t">Accommodations</dt>
+            <dd><span class="vi-text" data-i18n="venue_stay_d">A block of rooms is held at Hôtel de la Garrigue in Saint-Rémy — quote “Claire &amp; Etienne” when you book.</span><span class="vi-note" data-i18n="venue_stay_n">Kindly reserve by 1 August 2027.</span></dd>
+          </div>
+          <div class="vi">
+            <dt data-i18n="venue_travel_t">Getting There</dt>
+            <dd><span class="vi-text" data-i18n="venue_travel_d">Marseille Provence Airport (MRS) is 55 minutes by car; the TGV from Paris stops in Avignon, 20 minutes away.</span></dd>
+          </div>
+        </dl>
+        <button class="cal-btn venue-cal" id="cal-venue" type="button">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3.2" width="12" height="10.8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M2 6.5h12M5.2 1.8v2.8M10.8 1.8v2.8" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+          <span data-i18n="cal_btn">ADD TO CALENDAR</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 6 · RSVP -->
+    <section class="sec sec-rsvp reveal" id="rsvp" aria-labelledby="rsvp-title">
+      <p class="eyebrow" data-i18n="rsvp_eyebrow">RSVP</p>
+      <h2 class="h2" id="rsvp-title" data-i18n="rsvp_title">Will you join us?</h2>
+      <p class="lead" data-i18n="rsvp_lead">Kindly reply by 1 August 2027.</p>
+      <div class="porcelain rsvp-card">
+        <form class="rsvp-form" id="rsvp-form" novalidate>
+          <fieldset class="field">
+            <legend class="label" data-i18n="rsvp_attend_q">Will you be joining us?</legend>
+            <div class="attend" role="group" aria-label="Attendance">
+              <button type="button" class="attend-btn" data-attend="yes" aria-pressed="false"><span class="attend-dot" aria-hidden="true"></span><span data-i18n="rsvp_yes">Joyfully accepts</span></button>
+              <button type="button" class="attend-btn" data-attend="no" aria-pressed="false"><span class="attend-dot" aria-hidden="true"></span><span data-i18n="rsvp_no">Regretfully declines</span></button>
+            </div>
+            <p class="field-err" id="rsvp-err-attend" aria-live="polite"></p>
+          </fieldset>
+          <div class="field">
+            <label class="label" for="rsvp-name" data-i18n="rsvp_name">Full name</label>
+            <input class="input" id="rsvp-name" name="name" type="text" autocomplete="name" placeholder="Your full name" data-i18n-ph="rsvp_name_ph">
+            <p class="field-err" id="rsvp-err-name" aria-live="polite"></p>
+          </div>
+          <div class="field" id="rsvp-guests-field">
+            <span class="label" id="rsvp-guests-label" data-i18n="rsvp_guests">Guests, including you</span>
+            <div class="stepper" role="group" aria-labelledby="rsvp-guests-label">
+              <button type="button" class="step-btn" id="rsvp-minus" aria-label="Remove a guest" data-i18n-aria="rsvp_minus_aria">−</button>
+              <output class="step-val" id="rsvp-count" aria-live="polite">1</output>
+              <button type="button" class="step-btn" id="rsvp-plus" aria-label="Add a guest" data-i18n-aria="rsvp_plus_aria">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="rsvp-diet" data-i18n="rsvp_diet">Dietary notes</label>
+            <textarea class="input input--area" id="rsvp-diet" rows="2" placeholder="Allergies, vegetarian, vegan… (optional)" data-i18n-ph="rsvp_diet_ph"></textarea>
+          </div>
+          <button type="submit" class="cal-btn rsvp-submit" id="rsvp-submit"><span data-i18n="rsvp_submit">Seal my reply</span></button>
+        </form>
+        <div class="rsvp-done" id="rsvp-done" role="status" tabindex="-1" hidden>
+          <div class="rsvp-seal" role="img" aria-label="Silver monogram seal — your reply is sealed" data-i18n-aria="rsvp_seal_aria"><span>C<i>&amp;</i>E</span></div>
+          <h3 class="rsvp-done-h" id="rsvp-done-h"></h3>
+          <p class="rsvp-done-m" id="rsvp-done-m"></p>
+          <p class="rsvp-done-sum" id="rsvp-done-sum"></p>
+          <button type="button" class="link-btn" id="rsvp-edit" data-i18n="rsvp_edit">Edit reply</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 · Quiet footer -->
+    <footer class="foot" id="closing">
+      <p class="foot-mono">C &amp; E · 18 · 09 · 2027</p>
+      <div class="hair hair--sm" aria-hidden="true"><i></i></div>
+      <a class="foot-inq" id="foot-inquiries" href="mailto:thefinerustic@gmail.com?subject=Claire%20%26%20Etienne%20Wedding%20Invitation"><span data-i18n="inquiries">INQUIRIES ↗</span></a>
+    </footer>
+
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Calendar file saved (.ics)</div>
+
 <script>
 (function(){
   'use strict';
 
-  /* ─────────────── Six-language dictionary ─────────────── */
+  /* ─────────────── Six-language dictionary (build/i18n_n07.json, inlined by build_n07.py) ─────────────── */
   var I18N = {
-    "en": {
-      "doc_title": "Claire & Etienne · September 18, 2027",
-      "meta_desc": "Claire and Etienne invite you to celebrate their wedding on 18 September 2027 in Paris.",
-      "env_aria": "Arched ivory damask double doors with an antique silver keyhole and tassel key",
-      "env_btn": "Open the invitation",
-      "strip_alt": "Black-and-white photo booth strip of three frames: Claire and Etienne laughing in a Paris garden",
-      "kicker_1": "WE ARE",
-      "kicker_2": "GETTING MARRIED",
-      "names": "Claire & Etienne",
-      "date": "18 · 09 · 2027",
-      "reveal_btn": "TAP TO REVEAL",
-      "reveal_aria": "Tap to reveal the photo strip",
-      "slot_aria": "Tap the frame slot to reveal the photo strip",
-      "cal_btn": "ADD TO CALENDAR",
-      "cal_toast": "Calendar file saved (.ics)",
-      "caption": "PARIS · SEPTEMBER 2027",
-      "inquiries": "INQUIRIES ↗",
-      "print_aria": "Enlarge the three-frame photo strip",
-      "zoom_aria": "Enlarged photo strip",
-      "zoom_close_aria": "Close the enlarged photo",
-      "lang_aria": "Choose language"
-    },
-    "kr": {
-      "doc_title": "클레어 & 에티엔 · 2027년 9월 18일",
-      "meta_desc": "클레어와 에티엔이 2027년 9월 18일 파리에서 열리는 결혼식에 여러분을 초대합니다.",
-      "env_aria": "앤틱 실버 열쇠구멍과 태슬 열쇠가 달린 아이보리 다마스크 아치 양문",
-      "env_btn": "청첩장 열기",
-      "strip_alt": "파리의 정원에서 웃고 있는 클레어와 에티엔이 담긴 흑백 포토부스 세 컷",
-      "kicker_1": "우리의",
-      "kicker_2": "결혼을 알립니다",
-      "names": "Claire & Etienne",
-      "date": "18 · 09 · 2027",
-      "reveal_btn": "눌러서 확인하기",
-      "reveal_aria": "눌러서 포토 스트립을 확인하기",
-      "slot_aria": "액자 슬롯을 눌러 포토 스트립을 꺼내기",
-      "cal_btn": "캘린더에 추가",
-      "cal_toast": "캘린더 파일을 저장했습니다 (.ics)",
-      "caption": "파리 · 2027년 9월",
-      "inquiries": "문의 ↗",
-      "print_aria": "세 컷 포토 스트립 크게 보기",
-      "zoom_aria": "확대한 포토 스트립",
-      "zoom_close_aria": "확대한 사진 닫기",
-      "lang_aria": "언어 선택"
-    },
-    "es": {
-      "doc_title": "Claire y Etienne · 18 de septiembre de 2027",
-      "meta_desc": "Claire y Etienne te invitan a celebrar su boda el 18 de septiembre de 2027 en París.",
-      "env_aria": "Puertas dobles arqueadas de damasco marfil con ojo de cerradura plateado antiguo y llave con borla",
-      "env_btn": "Abrir la invitación",
-      "strip_alt": "Tira de fotomatón en blanco y negro con tres imágenes: Claire y Etienne riendo en un jardín de París",
-      "kicker_1": "NOS",
-      "kicker_2": "CASAMOS",
-      "names": "Claire & Etienne",
-      "date": "18 · 09 · 2027",
-      "reveal_btn": "TOCA PARA DESCUBRIR",
-      "reveal_aria": "Toca para descubrir la tira de fotos",
-      "slot_aria": "Toca la ranura del marco para descubrir la tira de fotos",
-      "cal_btn": "AÑADIR AL CALENDARIO",
-      "cal_toast": "Archivo de calendario guardado (.ics)",
-      "caption": "PARÍS · SEPTIEMBRE 2027",
-      "inquiries": "CONSULTAS ↗",
-      "print_aria": "Ampliar la tira de tres fotos",
-      "zoom_aria": "Tira de fotos ampliada",
-      "zoom_close_aria": "Cerrar la foto ampliada",
-      "lang_aria": "Elegir idioma"
-    },
-    "fr": {
-      "doc_title": "Claire & Etienne · 18 septembre 2027",
-      "meta_desc": "Claire et Etienne vous invitent à célébrer leur mariage le 18 septembre 2027 à Paris.",
-      "env_aria": "Portes doubles arquées en damas ivoire, avec serrure ovale en argent ancien et clé à pompon",
-      "env_btn": "Ouvrir l’invitation",
-      "strip_alt": "Bande de photomaton en noir et blanc de trois clichés : Claire et Etienne riant dans un jardin parisien",
-      "kicker_1": "NOUS",
-      "kicker_2": "NOUS MARIONS",
-      "names": "Claire & Etienne",
-      "date": "18 · 09 · 2027",
-      "reveal_btn": "TOUCHEZ POUR DÉCOUVRIR",
-      "reveal_aria": "Touchez pour découvrir la bande de photos",
-      "slot_aria": "Touchez la fente du cadre pour découvrir la bande de photos",
-      "cal_btn": "AJOUTER AU CALENDRIER",
-      "cal_toast": "Fichier calendrier enregistré (.ics)",
-      "caption": "PARIS · SEPTEMBRE 2027",
-      "inquiries": "RENSEIGNEMENTS ↗",
-      "print_aria": "Agrandir la bande de trois photos",
-      "zoom_aria": "Bande de photos agrandie",
-      "zoom_close_aria": "Fermer la photo agrandie",
-      "lang_aria": "Choisir la langue"
-    },
-    "jp": {
-      "doc_title": "クレール & エティエンヌ · 2027年9月18日",
-      "meta_desc": "クレールとエティエンヌは、2027年9月18日にパリで開催される結婚式に皆さまをご招待します。",
-      "env_aria": "アイボリーのダマスク柄のアーチ型両開き扉 — アンティークシルバーの鍵穴とタッセル付きの鍵",
-      "env_btn": "招待状を開く",
-      "strip_alt": "パリの庭で笑うクレールとエティエンヌを収めた三コマのモノクロ写真ストリップ",
-      "kicker_1": "私たちは",
-      "kicker_2": "結婚します",
-      "names": "Claire & Etienne",
-      "date": "18 · 09 · 2027",
-      "reveal_btn": "タップして開く",
-      "reveal_aria": "タップして写真ストリップを開く",
-      "slot_aria": "フレームのスロットをタップして写真ストリップを出す",
-      "cal_btn": "カレンダーに追加",
-      "cal_toast": "カレンダーファイルを保存しました（.ics）",
-      "caption": "パリ · 2027年9月",
-      "inquiries": "お問い合わせ ↗",
-      "print_aria": "三コマの写真ストリップを拡大する",
-      "zoom_aria": "拡大した写真ストリップ",
-      "zoom_close_aria": "拡大した写真を閉じる",
-      "lang_aria": "言語を選択"
-    },
-    "zh": {
-      "doc_title": "克莱尔 & 艾蒂安 · 2027年9月18日",
-      "meta_desc": "克莱尔与艾蒂安诚邀您参加他们于2027年9月18日在巴黎举行的婚礼。",
-      "env_aria": "象牙色大马士革纹拱形双开门，配有复古银色椭圆形锁孔与流苏钥匙",
-      "env_btn": "打开请柬",
-      "strip_alt": "克莱尔与艾蒂安在巴黎花园中欢笑的三格黑白照相亭相纸",
-      "kicker_1": "我们",
-      "kicker_2": "要结婚了",
-      "names": "Claire & Etienne",
-      "date": "18 · 09 · 2027",
-      "reveal_btn": "轻触揭晓",
-      "reveal_aria": "轻触揭晓三格相纸",
-      "slot_aria": "轻触相框插槽，抽出三格相纸",
-      "cal_btn": "添加到日历",
-      "cal_toast": "日历文件已保存（.ics）",
-      "caption": "巴黎 · 2027年9月",
-      "inquiries": "咨询 ↗",
-      "print_aria": "放大三格相纸",
-      "zoom_aria": "放大的三格相纸",
-      "zoom_close_aria": "关闭放大的照片",
-      "lang_aria": "选择语言"
-    }
-  };
+  "en": {
+    "doc_title": "Claire & Etienne · September 18, 2027",
+    "meta_desc": "Claire and Etienne invite you to celebrate their wedding on 18 September 2027 in Provence, France.",
+    "env_aria": "Arched ivory damask double doors with an antique silver keyhole and tassel key",
+    "env_btn": "Open the invitation",
+    "strip_alt": "Black-and-white photo booth strip of three frames: Claire and Etienne laughing in a Provence garden",
+    "kicker_1": "WE ARE",
+    "kicker_2": "GETTING MARRIED",
+    "names": "Claire & Etienne",
+    "date": "18 · 09 · 2027",
+    "reveal_btn": "TAP TO REVEAL",
+    "reveal_aria": "Tap to reveal the photo strip",
+    "slot_aria": "Tap the frame slot to reveal the photo strip",
+    "cal_btn": "ADD TO CALENDAR",
+    "cal_toast": "Calendar file saved (.ics)",
+    "caption": "PROVENCE · SEPTEMBER 2027",
+    "inquiries": "INQUIRIES ↗",
+    "print_aria": "Enlarge the three-frame photo strip",
+    "zoom_aria": "Enlarged photo strip",
+    "zoom_close_aria": "Close the enlarged photo",
+    "lang_aria": "Choose language",
+    "scroll_cue": "SCROLL",
+    "scroll_aria": "Scroll down to the invitation",
+    "letter_eyebrow": "THE INVITATION",
+    "letter_families": "Together with their families",
+    "letter_line": "invite you to celebrate their marriage",
+    "letter_date": "18 · 09 · 2027 · Provence, France",
+    "letter_time": "Four o’clock in the afternoon",
+    "letter_place": "Château de Saint-Rémy",
+    "letter_note": "A golden afternoon in Provence — champagne at dusk, candlelight, and dancing beneath the stars.",
+    "cd_eyebrow": "COUNTING THE DAYS",
+    "cd_title": "Until the golden hour",
+    "cd_lead": "The champagne is chilling and the candles are counted — we cannot wait to welcome you to Provence.",
+    "cd_days": "DAYS",
+    "cd_hours": "HOURS",
+    "cd_min": "MINUTES",
+    "cd_sec": "SECONDS",
+    "cd_line": "18 September 2027 · 16:00 · Provence (CEST)",
+    "story_eyebrow": "OUR STORY",
+    "story_title": "Three moments, one vow",
+    "story_lead": "From a rainy Paris bookshop to the olive groves of Provence — three chapters that brought us to this day.",
+    "story_alt": "Black-and-white portrait of Claire and Etienne, forehead to forehead, in a sunlit rose garden",
+    "story_cap": "Claire & Etienne · Provence",
+    "story_t1": "A first glance",
+    "story_d1": "A rainy bookshop on the Left Bank, two coffees gone cold, and a conversation that refused to end.",
+    "story_t2": "A home together",
+    "story_d2": "Sunday markets, a kitchen that always smells of lemon and basil, and a little blue door with two names on the bell.",
+    "story_t3": "The promise",
+    "story_d3": "On a terrace at dusk, a question whispered over the hills of Provence — and a yes that echoed through the olive trees.",
+    "day_eyebrow": "THE DAY",
+    "day_title": "Saturday, the eighteenth",
+    "day_lead": "Order of the Day",
+    "t1_time": "4:00 PM",
+    "t1_title": "Ceremony",
+    "t1_desc": "Beneath the stone loggia of the château",
+    "t2_time": "5:15 PM",
+    "t2_title": "Champagne & Canapés",
+    "t2_desc": "Coupes and roses on the south terrace",
+    "t3_time": "7:00 PM",
+    "t3_title": "Candlelit Dinner",
+    "t3_desc": "Long tables under the open sky",
+    "t4_time": "9:30 PM",
+    "t4_title": "Dancing",
+    "t4_desc": "Until the last candle burns low",
+    "venue_eyebrow": "THE VENUE & DETAILS",
+    "venue_title": "Château de Saint-Rémy",
+    "venue_lead": "An 18th-century stone château among olive groves and lavender fields, a short drive from Saint-Rémy-de-Provence.",
+    "venue_addr": "Chemin des Oliviers, 13210 Saint-Rémy-de-Provence, France",
+    "venue_dress_t": "Dress Code",
+    "venue_dress_d": "Black Tie · Champagne & Ivory",
+    "venue_dress_n": "Kindly leave ivory and white to the bride.",
+    "venue_stay_t": "Accommodations",
+    "venue_stay_d": "A block of rooms is held at Hôtel de la Garrigue in Saint-Rémy — quote “Claire & Etienne” when you book.",
+    "venue_stay_n": "Kindly reserve by 1 August 2027.",
+    "venue_travel_t": "Getting There",
+    "venue_travel_d": "Marseille Provence Airport (MRS) is 55 minutes by car; the TGV from Paris stops in Avignon, 20 minutes away.",
+    "rsvp_eyebrow": "RSVP",
+    "rsvp_title": "Will you join us?",
+    "rsvp_lead": "Kindly reply by 1 August 2027.",
+    "rsvp_attend_q": "Will you be joining us?",
+    "rsvp_yes": "Joyfully accepts",
+    "rsvp_no": "Regretfully declines",
+    "rsvp_name": "Full name",
+    "rsvp_name_ph": "Your full name",
+    "rsvp_guests": "Guests, including you",
+    "rsvp_minus_aria": "Remove a guest",
+    "rsvp_plus_aria": "Add a guest",
+    "rsvp_diet": "Dietary notes",
+    "rsvp_diet_ph": "Allergies, vegetarian, vegan… (optional)",
+    "rsvp_submit": "Seal my reply",
+    "rsvp_err_name": "Kindly share your name.",
+    "rsvp_err_attend": "Kindly let us know if you can join.",
+    "rsvp_thanks_yes": "Thank you, {name}.",
+    "rsvp_thanks_no": "Thank you, {name}.",
+    "rsvp_msg_yes": "We are delighted — your place at the table is saved.",
+    "rsvp_msg_no": "You will be dearly missed — thank you for letting us know.",
+    "rsvp_sum_one": "1 guest · Joyfully accepts",
+    "rsvp_sum_many": "{n} guests · Joyfully accepts",
+    "rsvp_sum_no": "Regretfully declines",
+    "rsvp_sum_diet": "Dietary notes: {d}",
+    "rsvp_edit": "Edit reply",
+    "rsvp_seal_aria": "Silver monogram seal — your reply is sealed",
+    "rsvp_toast": "Your reply has been sealed."
+  },
+  "kr": {
+    "doc_title": "클레어 & 에티엔 · 2027년 9월 18일",
+    "meta_desc": "클레어와 에티엔이 2027년 9월 18일 프로방스에서 열리는 결혼식에 여러분을 초대합니다.",
+    "env_aria": "앤틱 실버 열쇠구멍과 태슬 열쇠가 달린 아이보리 다마스크 아치 양문",
+    "env_btn": "청첩장 열기",
+    "strip_alt": "프로방스의 정원에서 웃고 있는 클레어와 에티엔이 담긴 흑백 포토부스 세 컷",
+    "kicker_1": "우리의",
+    "kicker_2": "결혼을 알립니다",
+    "names": "Claire & Etienne",
+    "date": "18 · 09 · 2027",
+    "reveal_btn": "눌러서 확인하기",
+    "reveal_aria": "눌러서 포토 스트립을 확인하기",
+    "slot_aria": "액자 슬롯을 눌러 포토 스트립을 꺼내기",
+    "cal_btn": "캘린더에 추가",
+    "cal_toast": "캘린더 파일을 저장했습니다 (.ics)",
+    "caption": "프로방스 · 2027년 9월",
+    "inquiries": "문의 ↗",
+    "print_aria": "세 컷 포토 스트립 크게 보기",
+    "zoom_aria": "확대한 포토 스트립",
+    "zoom_close_aria": "확대한 사진 닫기",
+    "lang_aria": "언어 선택",
+    "scroll_cue": "아래로",
+    "scroll_aria": "청첩장으로 스크롤",
+    "letter_eyebrow": "청첩장",
+    "letter_families": "두 사람의 가족이 함께",
+    "letter_line": "클레어와 에티엔의 결혼을 축하해 주시기 바랍니다",
+    "letter_date": "18 · 09 · 2027 · 프로방스, 프랑스",
+    "letter_time": "오후 네 시",
+    "letter_place": "샤토 드 생레미",
+    "letter_note": "프로방스의 황금빛 오후 — 해 질 녘의 샴페인, 촛불, 그리고 별 아래에서의 춤.",
+    "cd_eyebrow": "결혼까지 남은 시간",
+    "cd_title": "황금빛 그날까지",
+    "cd_lead": "샴페인은 차갑게 준비되고 촛불은 하나씩 세어집니다 — 프로방스에서 여러분을 맞을 날을 손꼽아 기다립니다.",
+    "cd_days": "일",
+    "cd_hours": "시간",
+    "cd_min": "분",
+    "cd_sec": "초",
+    "cd_line": "2027년 9월 18일 · 16:00 · 프로방스 (CEST)",
+    "story_eyebrow": "우리의 이야기",
+    "story_title": "세 순간, 하나의 약속",
+    "story_lead": "비 오던 파리의 서점에서 프로방스의 올리브 숲까지 — 오늘에 이르기까지의 세 장면.",
+    "story_alt": "햇살 가득한 장미 정원에서 이마를 맞댄 클레어와 에티엔의 흑백 사진",
+    "story_cap": "클레어 & 에티엔 · 프로방스",
+    "story_t1": "첫 눈맞춤",
+    "story_d1": "파리 왼편 강가의 비 오는 서점, 식어 버린 커피 두 잔, 끝나지 않던 대화.",
+    "story_t2": "함께 꾸린 집",
+    "story_d2": "일요일의 시장, 레몬과 바질 냄새 가득한 부엌, 두 이름이 적힌 작은 파란 현관문.",
+    "story_t3": "약속",
+    "story_d3": "해 질 녘 테라스에서 프로방스의 언덕을 바라보며 속삭인 한마디 — 올리브 숲에 울려 퍼진 ‘네’.",
+    "day_eyebrow": "그날",
+    "day_title": "9월 18일, 토요일",
+    "day_lead": "예식 순서",
+    "t1_time": "오후 4:00",
+    "t1_title": "예배",
+    "t1_desc": "샤토의 돌 로지아 아래에서",
+    "t2_time": "오후 5:15",
+    "t2_title": "샴페인 & 카나페",
+    "t2_desc": "남쪽 테라스에 놓인 샴페인 잔과 장미",
+    "t3_time": "오후 7:00",
+    "t3_title": "촛불 만찬",
+    "t3_desc": "열린 하늘 아래 긴 식탁에서",
+    "t4_time": "오후 9:30",
+    "t4_title": "댄스",
+    "t4_desc": "마지막 촛불이 녹아내릴 때까지",
+    "venue_eyebrow": "장소 & 안내",
+    "venue_title": "샤토 드 생레미",
+    "venue_lead": "올리브 숲과 라벤더 밭 사이에 자리한 18세기 석조 샤토 — 생레미드프로방스에서 차로 잠시.",
+    "venue_addr": "슈맹 데 올리비에, 13210 생레미드프로방스, 프랑스",
+    "venue_dress_t": "드레스 코드",
+    "venue_dress_d": "블랙 타이 · 샴페인 & 아이보리",
+    "venue_dress_n": "아이보리와 화이트는 신부에게 양보해 주세요.",
+    "venue_stay_t": "숙소",
+    "venue_stay_d": "생레미의 오텔 드 라 가리그에 객실을 확보해 두었습니다 — 예약 시 ‘Claire & Etienne’을 말씀해 주세요.",
+    "venue_stay_n": "2027년 8월 1일까지 예약해 주세요.",
+    "venue_travel_t": "오시는 길",
+    "venue_travel_d": "마르세유 프로방스 공항(MRS)에서 차로 55분, 파리에서 출발하는 TGV는 아비뇽에 정차합니다(차로 20분).",
+    "rsvp_eyebrow": "참석 회신",
+    "rsvp_title": "함께해 주시겠어요?",
+    "rsvp_lead": "2027년 8월 1일까지 회신해 주세요.",
+    "rsvp_attend_q": "함께해 주시겠어요?",
+    "rsvp_yes": "기쁜 마음으로 참석합니다",
+    "rsvp_no": "아쉽지만 참석이 어렵습니다",
+    "rsvp_name": "성함",
+    "rsvp_name_ph": "성함을 적어 주세요",
+    "rsvp_guests": "본인을 포함한 인원",
+    "rsvp_minus_aria": "인원 줄이기",
+    "rsvp_plus_aria": "인원 늘리기",
+    "rsvp_diet": "식이 요청",
+    "rsvp_diet_ph": "알레르기, 채식, 비건 등 (선택)",
+    "rsvp_submit": "회신 봉인하기",
+    "rsvp_err_name": "성함을 적어 주세요.",
+    "rsvp_err_attend": "참석 여부를 알려 주세요.",
+    "rsvp_thanks_yes": "{name}님, 감사합니다.",
+    "rsvp_thanks_no": "{name}님, 감사합니다.",
+    "rsvp_msg_yes": "함께해 주셔서 기쁩니다 — 자리를 마련해 두었습니다.",
+    "rsvp_msg_no": "못 오시게 되어 아쉽습니다 — 알려 주셔서 감사합니다.",
+    "rsvp_sum_one": "1명 · 기쁜 마음으로 참석",
+    "rsvp_sum_many": "{n}명 · 기쁜 마음으로 참석",
+    "rsvp_sum_no": "아쉽지만 참석이 어렵습니다",
+    "rsvp_sum_diet": "식이 요청: {d}",
+    "rsvp_edit": "회신 수정",
+    "rsvp_seal_aria": "은색 모노그램 씰 — 회신이 봉인되었습니다",
+    "rsvp_toast": "회신이 봉인되었습니다."
+  },
+  "es": {
+    "doc_title": "Claire y Etienne · 18 de septiembre de 2027",
+    "meta_desc": "Claire y Etienne te invitan a celebrar su boda el 18 de septiembre de 2027 en la Provenza, Francia.",
+    "env_aria": "Puertas dobles arqueadas de damasco marfil con ojo de cerradura plateado antiguo y llave con borla",
+    "env_btn": "Abrir la invitación",
+    "strip_alt": "Tira de fotomatón en blanco y negro con tres imágenes: Claire y Etienne riendo en un jardín de la Provenza",
+    "kicker_1": "NOS",
+    "kicker_2": "CASAMOS",
+    "names": "Claire & Etienne",
+    "date": "18 · 09 · 2027",
+    "reveal_btn": "TOCA PARA DESCUBRIR",
+    "reveal_aria": "Toca para descubrir la tira de fotos",
+    "slot_aria": "Toca la ranura del marco para descubrir la tira de fotos",
+    "cal_btn": "AÑADIR AL CALENDARIO",
+    "cal_toast": "Archivo de calendario guardado (.ics)",
+    "caption": "PROVENZA · SEPTIEMBRE 2027",
+    "inquiries": "CONSULTAS ↗",
+    "print_aria": "Ampliar la tira de tres fotos",
+    "zoom_aria": "Tira de fotos ampliada",
+    "zoom_close_aria": "Cerrar la foto ampliada",
+    "lang_aria": "Elegir idioma",
+    "scroll_cue": "DESLIZA",
+    "scroll_aria": "Desliza hasta la invitación",
+    "letter_eyebrow": "LA INVITACIÓN",
+    "letter_families": "Junto a sus familias",
+    "letter_line": "te invitan a celebrar su matrimonio",
+    "letter_date": "18 · 09 · 2027 · Provenza, Francia",
+    "letter_time": "A las cuatro de la tarde",
+    "letter_place": "Château de Saint-Rémy",
+    "letter_note": "Una tarde dorada en la Provenza — champán al atardecer, luz de velas y baile bajo las estrellas.",
+    "cd_eyebrow": "CUENTA ATRÁS",
+    "cd_title": "Hasta la hora dorada",
+    "cd_lead": "El champán se enfría y las velas ya están contadas — estamos deseando recibirte en la Provenza.",
+    "cd_days": "DÍAS",
+    "cd_hours": "HORAS",
+    "cd_min": "MINUTOS",
+    "cd_sec": "SEGUNDOS",
+    "cd_line": "18 de septiembre de 2027 · 16:00 · Provenza (CEST)",
+    "story_eyebrow": "NUESTRA HISTORIA",
+    "story_title": "Tres momentos, una promesa",
+    "story_lead": "De una librería lluviosa de París a los olivares de la Provenza — tres capítulos que nos trajeron hasta aquí.",
+    "story_alt": "Retrato en blanco y negro de Claire y Etienne, frente contra frente, en un jardín de rosas bañado por el sol",
+    "story_cap": "Claire & Etienne · Provenza",
+    "story_t1": "Una primera mirada",
+    "story_d1": "Una librería lluviosa a orillas del Sena, dos cafés que se enfriaron y una conversación que no quería terminar.",
+    "story_t2": "Un hogar juntos",
+    "story_d2": "Mercados de domingo, una cocina que siempre huele a limón y albahaca, y una puerta azul con dos nombres en el timbre.",
+    "story_t3": "La promesa",
+    "story_d3": "En una terraza al atardecer, una pregunta susurrada sobre las colinas de la Provenza — y un «sí» que resonó entre los olivos.",
+    "day_eyebrow": "EL GRAN DÍA",
+    "day_title": "Sábado, dieciocho",
+    "day_lead": "Programa del día",
+    "t1_time": "16:00",
+    "t1_title": "Ceremonia",
+    "t1_desc": "Bajo la logia de piedra del château",
+    "t2_time": "17:15",
+    "t2_title": "Champán y canapés",
+    "t2_desc": "Copas y rosas en la terraza sur",
+    "t3_time": "19:00",
+    "t3_title": "Cena a la luz de las velas",
+    "t3_desc": "Mesas largas bajo el cielo abierto",
+    "t4_time": "21:30",
+    "t4_title": "Baile",
+    "t4_desc": "Hasta que se apague la última vela",
+    "venue_eyebrow": "EL LUGAR Y LOS DETALLES",
+    "venue_title": "Château de Saint-Rémy",
+    "venue_lead": "Un château de piedra del siglo XVIII entre olivares y campos de lavanda, a un paso de Saint-Rémy-de-Provence.",
+    "venue_addr": "Chemin des Oliviers, 13210 Saint-Rémy-de-Provence, Francia",
+    "venue_dress_t": "Código de vestimenta",
+    "venue_dress_d": "Etiqueta · Champán y marfil",
+    "venue_dress_n": "Por favor, deja el marfil y el blanco para la novia.",
+    "venue_stay_t": "Alojamiento",
+    "venue_stay_d": "Tenemos una reserva de habitaciones en el Hôtel de la Garrigue, en Saint-Rémy — menciona «Claire & Etienne» al reservar.",
+    "venue_stay_n": "Reserva antes del 1 de agosto de 2027.",
+    "venue_travel_t": "Cómo llegar",
+    "venue_travel_d": "El aeropuerto de Marsella Provenza (MRS) está a 55 minutos en coche; el TGV desde París para en Aviñón, a 20 minutos.",
+    "rsvp_eyebrow": "RSVP",
+    "rsvp_title": "¿Nos acompañarás?",
+    "rsvp_lead": "Confirma antes del 1 de agosto de 2027.",
+    "rsvp_attend_q": "¿Te unes a nosotros?",
+    "rsvp_yes": "Acepto con alegría",
+    "rsvp_no": "Lo siento, no podré",
+    "rsvp_name": "Nombre completo",
+    "rsvp_name_ph": "Tu nombre completo",
+    "rsvp_guests": "Invitados, incluido tú",
+    "rsvp_minus_aria": "Quitar un invitado",
+    "rsvp_plus_aria": "Añadir un invitado",
+    "rsvp_diet": "Notas alimentarias",
+    "rsvp_diet_ph": "Alergias, vegetariano, vegano… (opcional)",
+    "rsvp_submit": "Sellar mi respuesta",
+    "rsvp_err_name": "Por favor, escribe tu nombre.",
+    "rsvp_err_attend": "Cuéntanos si podrás venir.",
+    "rsvp_thanks_yes": "Gracias, {name}.",
+    "rsvp_thanks_no": "Gracias, {name}.",
+    "rsvp_msg_yes": "Nos hace muchísima ilusión — tu sitio en la mesa está guardado.",
+    "rsvp_msg_no": "Te echaremos mucho de menos — gracias por avisarnos.",
+    "rsvp_sum_one": "1 invitado · Acepto con alegría",
+    "rsvp_sum_many": "{n} invitados · Acepto con alegría",
+    "rsvp_sum_no": "Lo siento, no podré",
+    "rsvp_sum_diet": "Notas alimentarias: {d}",
+    "rsvp_edit": "Editar respuesta",
+    "rsvp_seal_aria": "Sello de monograma plateado — tu respuesta está sellada",
+    "rsvp_toast": "Tu respuesta ha quedado sellada."
+  },
+  "fr": {
+    "doc_title": "Claire & Etienne · 18 septembre 2027",
+    "meta_desc": "Claire et Etienne vous invitent à célébrer leur mariage le 18 septembre 2027 en Provence, France.",
+    "env_aria": "Portes doubles arquées en damas ivoire, avec serrure ovale en argent ancien et clé à pompon",
+    "env_btn": "Ouvrir l’invitation",
+    "strip_alt": "Bande de photomaton en noir et blanc de trois clichés : Claire et Etienne riant dans un jardin provençal",
+    "kicker_1": "NOUS",
+    "kicker_2": "NOUS MARIONS",
+    "names": "Claire & Etienne",
+    "date": "18 · 09 · 2027",
+    "reveal_btn": "TOUCHEZ POUR DÉCOUVRIR",
+    "reveal_aria": "Touchez pour découvrir la bande de photos",
+    "slot_aria": "Touchez la fente du cadre pour découvrir la bande de photos",
+    "cal_btn": "AJOUTER AU CALENDRIER",
+    "cal_toast": "Fichier calendrier enregistré (.ics)",
+    "caption": "PROVENCE · SEPTEMBRE 2027",
+    "inquiries": "RENSEIGNEMENTS ↗",
+    "print_aria": "Agrandir la bande de trois photos",
+    "zoom_aria": "Bande de photos agrandie",
+    "zoom_close_aria": "Fermer la photo agrandie",
+    "lang_aria": "Choisir la langue",
+    "scroll_cue": "DÉFILER",
+    "scroll_aria": "Défiler jusqu’à l’invitation",
+    "letter_eyebrow": "L’INVITATION",
+    "letter_families": "Avec leurs familles",
+    "letter_line": "vous invitent à célébrer leur mariage",
+    "letter_date": "18 · 09 · 2027 · Provence, France",
+    "letter_time": "À seize heures",
+    "letter_place": "Château de Saint-Rémy",
+    "letter_note": "Un après-midi doré en Provence — champagne au crépuscule, lumières de bougies et danse sous les étoiles.",
+    "cd_eyebrow": "COMPTE À REBOURS",
+    "cd_title": "Jusqu’à l’heure dorée",
+    "cd_lead": "Le champagne se rafraîchit et les bougies sont comptées — nous avons hâte de vous accueillir en Provence.",
+    "cd_days": "JOURS",
+    "cd_hours": "HEURES",
+    "cd_min": "MINUTES",
+    "cd_sec": "SECONDES",
+    "cd_line": "18 septembre 2027 · 16 h · Provence (CEST)",
+    "story_eyebrow": "NOTRE HISTOIRE",
+    "story_title": "Trois moments, une promesse",
+    "story_lead": "D’une librairie pluvieuse de Paris aux oliveraies de Provence — trois chapitres qui nous ont menés jusqu’ici.",
+    "story_alt": "Portrait en noir et blanc de Claire et Etienne, front contre front, dans une roseraie ensoleillée",
+    "story_cap": "Claire & Etienne · Provence",
+    "story_t1": "Un premier regard",
+    "story_d1": "Une librairie pluvieuse sur les quais, deux cafés refroidis et une conversation qui ne voulait pas finir.",
+    "story_t2": "Une maison à deux",
+    "story_d2": "Les marchés du dimanche, une cuisine qui sent le citron et le basilic, et une petite porte bleue avec deux noms sur l’interphone.",
+    "story_t3": "La promesse",
+    "story_d3": "Sur une terrasse au crépuscule, une question murmurée face aux collines de Provence — et un « oui » qui a résonné dans les oliviers.",
+    "day_eyebrow": "LE JOUR J",
+    "day_title": "Samedi, le dix-huit",
+    "day_lead": "Déroulé de la journée",
+    "t1_time": "16 h",
+    "t1_title": "Cérémonie",
+    "t1_desc": "Sous la loggia de pierre du château",
+    "t2_time": "17 h 15",
+    "t2_title": "Champagne & canapés",
+    "t2_desc": "Coupes et roses sur la terrasse sud",
+    "t3_time": "19 h",
+    "t3_title": "Dîner aux chandelles",
+    "t3_desc": "De longues tables à ciel ouvert",
+    "t4_time": "21 h 30",
+    "t4_title": "Danse",
+    "t4_desc": "Jusqu’à la dernière bougie",
+    "venue_eyebrow": "LE LIEU & LES DÉTAILS",
+    "venue_title": "Château de Saint-Rémy",
+    "venue_lead": "Un château de pierre du XVIIIᵉ siècle parmi les oliviers et les champs de lavande, à quelques minutes de Saint-Rémy-de-Provence.",
+    "venue_addr": "Chemin des Oliviers, 13210 Saint-Rémy-de-Provence, France",
+    "venue_dress_t": "Tenue",
+    "venue_dress_d": "Cravate noire · Champagne & ivoire",
+    "venue_dress_n": "Merci de laisser l’ivoire et le blanc à la mariée.",
+    "venue_stay_t": "Hébergement",
+    "venue_stay_d": "Un bloc de chambres est réservé à l’Hôtel de la Garrigue, à Saint-Rémy — mentionnez « Claire & Etienne » lors de votre réservation.",
+    "venue_stay_n": "Merci de réserver avant le 1ᵉʳ août 2027.",
+    "venue_travel_t": "Venir",
+    "venue_travel_d": "L’aéroport de Marseille Provence (MRS) est à 55 minutes en voiture ; le TGV de Paris s’arrête à Avignon, à 20 minutes.",
+    "rsvp_eyebrow": "RSVP",
+    "rsvp_title": "Serez-vous des nôtres ?",
+    "rsvp_lead": "Merci de répondre avant le 1ᵉʳ août 2027.",
+    "rsvp_attend_q": "Serez-vous des nôtres ?",
+    "rsvp_yes": "Oui, avec joie",
+    "rsvp_no": "Non, avec regret",
+    "rsvp_name": "Nom complet",
+    "rsvp_name_ph": "Votre nom complet",
+    "rsvp_guests": "Convives, vous compris",
+    "rsvp_minus_aria": "Retirer un convive",
+    "rsvp_plus_aria": "Ajouter un convive",
+    "rsvp_diet": "Allergies et régimes",
+    "rsvp_diet_ph": "Allergies, végétarien, vegan… (facultatif)",
+    "rsvp_submit": "Sceller ma réponse",
+    "rsvp_err_name": "Merci d’indiquer votre nom.",
+    "rsvp_err_attend": "Merci de nous dire si vous pouvez venir.",
+    "rsvp_thanks_yes": "Merci, {name}.",
+    "rsvp_thanks_no": "Merci, {name}.",
+    "rsvp_msg_yes": "Nous sommes ravis — votre place à table est réservée.",
+    "rsvp_msg_no": "Vous nous manquerez beaucoup — merci de nous avoir prévenus.",
+    "rsvp_sum_one": "1 convive · Oui, avec joie",
+    "rsvp_sum_many": "{n} convives · Oui, avec joie",
+    "rsvp_sum_no": "Non, avec regret",
+    "rsvp_sum_diet": "Régimes : {d}",
+    "rsvp_edit": "Modifier ma réponse",
+    "rsvp_seal_aria": "Sceau monogramme argenté — votre réponse est scellée",
+    "rsvp_toast": "Votre réponse est scellée."
+  },
+  "jp": {
+    "doc_title": "クレール & エティエンヌ · 2027年9月18日",
+    "meta_desc": "クレールとエティエンヌは、2027年9月18日にプロヴァンスで開催される結婚式に皆さまをご招待します。",
+    "env_aria": "アイボリーのダマスク柄のアーチ型両開き扉 — アンティークシルバーの鍵穴とタッセル付きの鍵",
+    "env_btn": "招待状を開く",
+    "strip_alt": "プロヴァンスの庭で笑うクレールとエティエンヌを収めた三コマのモノクロ写真ストリップ",
+    "kicker_1": "私たちは",
+    "kicker_2": "結婚します",
+    "names": "Claire & Etienne",
+    "date": "18 · 09 · 2027",
+    "reveal_btn": "タップして開く",
+    "reveal_aria": "タップして写真ストリップを開く",
+    "slot_aria": "フレームのスロットをタップして写真ストリップを出す",
+    "cal_btn": "カレンダーに追加",
+    "cal_toast": "カレンダーファイルを保存しました（.ics）",
+    "caption": "プロヴァンス · 2027年9月",
+    "inquiries": "お問い合わせ ↗",
+    "print_aria": "三コマの写真ストリップを拡大する",
+    "zoom_aria": "拡大した写真ストリップ",
+    "zoom_close_aria": "拡大した写真を閉じる",
+    "lang_aria": "言語を選択",
+    "scroll_cue": "スクロール",
+    "scroll_aria": "招待状へスクロール",
+    "letter_eyebrow": "ご招待",
+    "letter_families": "両家の名のもとに",
+    "letter_line": "クレールとエティエンヌの結婚式に皆さまをご招待いたします",
+    "letter_date": "18 · 09 · 2027 · プロヴァンス、フランス",
+    "letter_time": "午後4時",
+    "letter_place": "シャトー・ド・サン＝レミ",
+    "letter_note": "プロヴァンスの黄金の午後 — 夕暮れのシャンパン、キャンドルの灯り、そして星空の下でのダンス。",
+    "cd_eyebrow": "カウントダウン",
+    "cd_title": "黄金の時まで",
+    "cd_lead": "シャンパンは冷え、キャンドルは数えられています — プロヴァンスであなた方をお迎えできる日を心待ちにしています。",
+    "cd_days": "日",
+    "cd_hours": "時間",
+    "cd_min": "分",
+    "cd_sec": "秒",
+    "cd_line": "2027年9月18日 · 16:00 · プロヴァンス（CEST）",
+    "story_eyebrow": "私たちの物語",
+    "story_title": "三つの瞬間、ひとつの約束",
+    "story_lead": "雨のパリの書店からプロヴァンスのオリーブ畑まで — 今日へと続く三つの章。",
+    "story_alt": "陽光あふれるバラ園で額を寄せ合うクレールとエティエンヌのモノクロ写真",
+    "story_cap": "クレール & エティエンヌ · プロヴァンス",
+    "story_t1": "最初の眼差し",
+    "story_d1": "パリ、セーヌ左岸の雨の書店。冷めてしまった二杯のコーヒーと、終わらない会話。",
+    "story_t2": "二人の家",
+    "story_d2": "日曜日のマルシェ、レモンとバジルの香るキッチン、二つの名前が並ぶ小さな青い扉。",
+    "story_t3": "約束",
+    "story_d3": "夕暮れのテラスで、プロヴァンスの丘を前に囁かれた問い — そしてオリーブの木々に響いた「はい」。",
+    "day_eyebrow": "当日のご案内",
+    "day_title": "9月18日、土曜日",
+    "day_lead": "当日の流れ",
+    "t1_time": "16:00",
+    "t1_title": "挙式",
+    "t1_desc": "シャトーの石造りのロッジアにて",
+    "t2_time": "17:15",
+    "t2_title": "シャンパン & カナッペ",
+    "t2_desc": "南のテラスで、シャンパーニュとロゼを",
+    "t3_time": "19:00",
+    "t3_title": "キャンドル・ディナー",
+    "t3_desc": "夜空の下の長いテーブルで",
+    "t4_time": "21:30",
+    "t4_title": "ダンス",
+    "t4_desc": "最後のキャンドルが消えるまで",
+    "venue_eyebrow": "会場 & ご案内",
+    "venue_title": "シャトー・ド・サン＝レミ",
+    "venue_lead": "オリーブ畑とラベンダー畑に囲まれた18世紀の石造りのシャトー — サン＝レミ＝ド＝プロヴァンスから車ですぐ。",
+    "venue_addr": "Chemin des Oliviers, 13210 Saint-Rémy-de-Provence, France",
+    "venue_dress_t": "ドレスコード",
+    "venue_dress_d": "ブラックタイ · シャンパン & アイボリー",
+    "venue_dress_n": "アイボリーと白は花嫁のために残してください。",
+    "venue_stay_t": "宿泊",
+    "venue_stay_d": "サン＝レミのオテル・ド・ラ・ガリッグに客室を確保しています — ご予約の際は「Claire & Etienne」とお伝えください。",
+    "venue_stay_n": "2027年8月1日までにご予約ください。",
+    "venue_travel_t": "アクセス",
+    "venue_travel_d": "マルセイユ・プロヴァンス空港（MRS）から車で55分。パリ発のTGVはアヴィニョンに停車します（車で20分）。",
+    "rsvp_eyebrow": "RSVP",
+    "rsvp_title": "ご出席いただけますか",
+    "rsvp_lead": "2027年8月1日までにご返信ください。",
+    "rsvp_attend_q": "ご出席いただけますか",
+    "rsvp_yes": "喜んで出席します",
+    "rsvp_no": "残念ながら欠席します",
+    "rsvp_name": "お名前",
+    "rsvp_name_ph": "お名前をご記入ください",
+    "rsvp_guests": "ご本人を含むご人数",
+    "rsvp_minus_aria": "人数を減らす",
+    "rsvp_plus_aria": "人数を増やす",
+    "rsvp_diet": "食事のご要望",
+    "rsvp_diet_ph": "アレルギー、ベジタリアン、ヴィーガンなど（任意）",
+    "rsvp_submit": "返信を封じる",
+    "rsvp_err_name": "お名前をご記入ください。",
+    "rsvp_err_attend": "ご出席の可否をお知らせください。",
+    "rsvp_thanks_yes": "{name} 様、ありがとうございます。",
+    "rsvp_thanks_no": "{name} 様、ありがとうございます。",
+    "rsvp_msg_yes": "大変嬉しく思います — お席をご用意いたしました。",
+    "rsvp_msg_no": "お会いできず残念です — お知らせいただきありがとうございます。",
+    "rsvp_sum_one": "1名 · 喜んで出席します",
+    "rsvp_sum_many": "{n}名 · 喜んで出席します",
+    "rsvp_sum_no": "残念ながら欠席します",
+    "rsvp_sum_diet": "食事のご要望：{d}",
+    "rsvp_edit": "返信を編集",
+    "rsvp_seal_aria": "シルバーのモノグラムシール — 返信が封じられました",
+    "rsvp_toast": "返信を封じました。"
+  },
+  "zh": {
+    "doc_title": "克莱尔 & 艾蒂安 · 2027年9月18日",
+    "meta_desc": "克莱尔与艾蒂安诚邀您参加他们于2027年9月18日在法国普罗旺斯举行的婚礼。",
+    "env_aria": "象牙色大马士革纹拱形双开门，配有复古银色椭圆形锁孔与流苏钥匙",
+    "env_btn": "打开请柬",
+    "strip_alt": "克莱尔与艾蒂安在普罗旺斯花园中欢笑的三格黑白照相亭相纸",
+    "kicker_1": "我们",
+    "kicker_2": "要结婚了",
+    "names": "Claire & Etienne",
+    "date": "18 · 09 · 2027",
+    "reveal_btn": "轻触揭晓",
+    "reveal_aria": "轻触揭晓三格相纸",
+    "slot_aria": "轻触相框插槽，抽出三格相纸",
+    "cal_btn": "添加到日历",
+    "cal_toast": "日历文件已保存（.ics）",
+    "caption": "普罗旺斯 · 2027年9月",
+    "inquiries": "咨询 ↗",
+    "print_aria": "放大三格相纸",
+    "zoom_aria": "放大的三格相纸",
+    "zoom_close_aria": "关闭放大的照片",
+    "lang_aria": "选择语言",
+    "scroll_cue": "下滑",
+    "scroll_aria": "下滑至请柬",
+    "letter_eyebrow": "诚挚邀请",
+    "letter_families": "携双方家人",
+    "letter_line": "诚邀您共庆克莱尔与艾蒂安的婚礼",
+    "letter_date": "18 · 09 · 2027 · 法国普罗旺斯",
+    "letter_time": "下午四时",
+    "letter_place": "圣雷米庄园",
+    "letter_note": "普罗旺斯的金色午后 — 暮色中的香槟、烛光，以及星空下的共舞。",
+    "cd_eyebrow": "婚礼倒计时",
+    "cd_title": "静候金色时刻",
+    "cd_lead": "香槟已冰镇，烛光已数好 — 我们迫不及待在普罗旺斯迎接您的到来。",
+    "cd_days": "天",
+    "cd_hours": "时",
+    "cd_min": "分",
+    "cd_sec": "秒",
+    "cd_line": "2027年9月18日 · 16:00 · 普罗旺斯（CEST）",
+    "story_eyebrow": "我们的故事",
+    "story_title": "三个瞬间，一个誓言",
+    "story_lead": "从巴黎雨中的书店，到普罗旺斯的橄榄园 — 三个章节，带我们走到今天。",
+    "story_alt": "黑白肖像：克莱尔与艾蒂安在阳光明媚的玫瑰园中额头相抵",
+    "story_cap": "克莱尔 & 艾蒂安 · 普罗旺斯",
+    "story_t1": "初见",
+    "story_d1": "巴黎左岸一间雨中的书店，两杯渐渐凉去的咖啡，和一场不忍结束的交谈。",
+    "story_t2": "共同的家",
+    "story_d2": "周日的集市，总飘着柠檬与罗勒香气的厨房，还有门上挂着两个名字的小蓝门。",
+    "story_t3": "承诺",
+    "story_d3": "暮色中的露台上，面对普罗旺斯的山丘轻声许下的问题 — 以及回荡在橄榄林间的“我愿意”。",
+    "day_eyebrow": "婚礼当天",
+    "day_title": "九月十八日，星期六",
+    "day_lead": "当日流程",
+    "t1_time": "16:00",
+    "t1_title": "婚礼仪式",
+    "t1_desc": "在庄园的石砌凉廊下",
+    "t2_time": "17:15",
+    "t2_title": "香槟与茶点",
+    "t2_desc": "南露台上的香槟杯与玫瑰",
+    "t3_time": "19:00",
+    "t3_title": "烛光晚宴",
+    "t3_desc": "星空下的长桌",
+    "t4_time": "21:30",
+    "t4_title": "舞会",
+    "t4_desc": "直至最后一支蜡烛燃尽",
+    "venue_eyebrow": "场地与须知",
+    "venue_title": "圣雷米庄园",
+    "venue_lead": "一座坐落于橄榄林与薰衣草田之间的十八世纪石砌庄园，距普罗旺斯地区圣雷米仅片刻车程。",
+    "venue_addr": "Chemin des Oliviers, 13210 Saint-Rémy-de-Provence, France",
+    "venue_dress_t": "着装要求",
+    "venue_dress_d": "黑领结 · 香槟色与象牙白",
+    "venue_dress_n": "请将象牙白与纯白留给新娘。",
+    "venue_stay_t": "住宿",
+    "venue_stay_d": "我们在圣雷米的 Hôtel de la Garrigue 预留了客房 — 预订时请注明“Claire & Etienne”。",
+    "venue_stay_n": "请于 2027 年 8 月 1 日前预订。",
+    "venue_travel_t": "交通",
+    "venue_travel_d": "马赛普罗旺斯机场（MRS）车程 55 分钟；从巴黎出发的 TGV 停靠阿维尼翁，车程 20 分钟。",
+    "rsvp_eyebrow": "RSVP",
+    "rsvp_title": "您会来参加吗？",
+    "rsvp_lead": "请于 2027 年 8 月 1 日前回复。",
+    "rsvp_attend_q": "您能否出席？",
+    "rsvp_yes": "欣然出席",
+    "rsvp_no": "遗憾缺席",
+    "rsvp_name": "您的姓名",
+    "rsvp_name_ph": "请填写您的全名",
+    "rsvp_guests": "出席人数（含您本人）",
+    "rsvp_minus_aria": "减少一位宾客",
+    "rsvp_plus_aria": "增加一位宾客",
+    "rsvp_diet": "饮食备注",
+    "rsvp_diet_ph": "过敏、素食、纯素等（选填）",
+    "rsvp_submit": "封存回复",
+    "rsvp_err_name": "请填写您的姓名。",
+    "rsvp_err_attend": "请告知我们您能否出席。",
+    "rsvp_thanks_yes": "{name}，谢谢您。",
+    "rsvp_thanks_no": "{name}，谢谢您。",
+    "rsvp_msg_yes": "非常高兴 — 已为您备好席位。",
+    "rsvp_msg_no": "我们会想念您的 — 感谢您告知我们。",
+    "rsvp_sum_one": "1 位宾客 · 欣然出席",
+    "rsvp_sum_many": "{n} 位宾客 · 欣然出席",
+    "rsvp_sum_no": "遗憾缺席",
+    "rsvp_sum_diet": "饮食备注：{d}",
+    "rsvp_edit": "修改回复",
+    "rsvp_seal_aria": "银色字母印记 — 您的回复已封存",
+    "rsvp_toast": "您的回复已封存。"
+  }
+};
 
   var LANG_HTML = { en: 'en', kr: 'ko', es: 'es', fr: 'fr', jp: 'ja', zh: 'zh-Hans' };
   var LANG_LABEL = { en: 'EN', kr: 'KR', es: 'ES', fr: 'FR', jp: 'JP', zh: 'ZH' };
   var STORAGE_KEY = 'tfr-n07-lang';
+  var RSVP_KEY = 'tfr-n07-rsvp';
+  var WEDDING_TIME = new Date('2027-09-18T16:00:00+02:00').getTime();
 
   var root = document.documentElement;
   var exp = document.getElementById('experience');
@@ -486,6 +1357,8 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
   var printBtn = document.getElementById('print-btn');
   var after = document.getElementById('after');
   var calBtn = document.getElementById('cal-btn');
+  var calVenue = document.getElementById('cal-venue');
+  var scrollCue = document.getElementById('scroll-cue');
   var langFab = document.getElementById('lang-fab');
   var langTrigger = document.getElementById('lang-trigger');
   var langMenu = document.getElementById('lang-menu');
@@ -514,6 +1387,10 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
   var reduced = false;
   try { reduced = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches); } catch (e) {}
 
+  function t(key) { return (I18N[currentLang] && I18N[currentLang][key]) || I18N.en[key] || ''; }
+  function safeSet(k, v) { try { window.localStorage.setItem(k, v); } catch (e) {} }
+  function safeGet(k) { try { return window.localStorage.getItem(k); } catch (e) { return null; } }
+
   /* ─────────────── Language ─────────────── */
   function applyLang(code) {
     if (!I18N[code]) code = 'en';
@@ -536,6 +1413,10 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
       var key = el.getAttribute('data-i18n-alt');
       if (key && Object.prototype.hasOwnProperty.call(d, key)) el.setAttribute('alt', d[key]);
     });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-i18n-ph]'), function (el) {
+      var key = el.getAttribute('data-i18n-ph');
+      if (key && Object.prototype.hasOwnProperty.call(d, key)) el.setAttribute('placeholder', d[key]);
+    });
     langCode.textContent = LANG_LABEL[code];
     langButtons.forEach(function (b) {
       var active = b.getAttribute('data-lang') === code;
@@ -543,7 +1424,8 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
       b.setAttribute('aria-pressed', active ? 'true' : 'false');
     });
     if (toast && !toast.classList.contains('is-show')) toast.textContent = d.cal_toast;
-    try { window.localStorage.setItem(STORAGE_KEY, code); } catch (e) {}
+    renderRsvpDone();
+    safeSet(STORAGE_KEY, code);
   }
 
   function setLangMenu(open) {
@@ -569,8 +1451,9 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
   });
 
   /* ─────────────── Stage 1 → Stage 2 : the arched damask doors + silver keyhole ───────────────
-     Tap → ornament glints/sways (unlock, .46 s) → both leaves swing on their outer hinges
-     (rotateY ∓102°, 1.15 s, .38 s delay → ends 1.53 s) → Stage 1 is removed, plaque scene stays. */
+     Tap → pearl glint + bloom over the keyhole (0→.44 s) while the pristine plate cross-fades
+     (.20→.40 s) onto the clean door leaves → both leaves swing on their outer hinges
+     (rotateY ∓102°, 1.15 s, .40 s delay → ends 1.55 s) → Stage 1 is removed, plaque scene stays. */
   function openEnvelope() {
     if (busy || step !== 'envelope') return;
     busy = true;
@@ -604,6 +1487,7 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     var wait = reduced ? 30 : 1900;
     printTimer = window.setTimeout(function () {
       exp.classList.add('is-out');
+      root.classList.remove('is-locked');
       step = 'out';
       busy = false;
       after.removeAttribute('inert');
@@ -615,6 +1499,14 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
   }
   revealBtn.addEventListener('click', function (e) { revealStrip(e.detail === 0); });
   slotHit.addEventListener('click', function (e) { revealStrip(e.detail === 0); });
+
+  /* ─────────────── scroll-down chevron cue ─────────────── */
+  scrollCue.addEventListener('click', function () {
+    var invite = document.getElementById('invite');
+    if (!invite) return;
+    try { invite.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' }); }
+    catch (e) { invite.scrollIntoView(); }
+  });
 
   /* ─────────────── Enlarged strip lightbox ─────────────── */
   function openZoom() {
@@ -643,7 +1535,7 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     if (!langMenu.hidden) { setLangMenu(false); langTrigger.focus({ preventScroll: true }); }
   });
 
-  /* ─────────────── Calendar (.ics) ─────────────── */
+  /* ─────────────── Calendar (.ics) — Stage 3 button + venue button ─────────────── */
   function icsStamp() {
     return new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}Z$/, 'Z');
   }
@@ -660,8 +1552,8 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
       'DTSTART;VALUE=DATE:20270918',
       'DTEND;VALUE=DATE:20270919',
       'SUMMARY:Claire & Etienne Wedding',
-      'LOCATION:Paris, France',
-      'DESCRIPTION:Claire & Etienne are getting married in Paris in September 2027.',
+      'LOCATION:Château de Saint-Rémy\\, Saint-Rémy-de-Provence\\, France',
+      'DESCRIPTION:Claire & Etienne are getting married at Château de Saint-Rémy\\, Provence\\, on 18 September 2027.',
       'TRANSP:OPAQUE',
       'END:VEVENT',
       'END:VCALENDAR',
@@ -676,26 +1568,165 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     a.click();
     a.remove();
     window.setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
-    showToast();
+    showToastMsg('cal_toast');
   }
-  function showToast() {
-    toast.textContent = I18N[currentLang].cal_toast;
+  function showToastMsg(key) {
+    toast.textContent = t(key);
     toast.classList.add('is-show');
     window.clearTimeout(toastTimer);
     toastTimer = window.setTimeout(function () { toast.classList.remove('is-show'); }, 2600);
   }
   calBtn.addEventListener('click', downloadICS);
+  if (calVenue) calVenue.addEventListener('click', downloadICS);
+
+  /* ─────────────── CH · Live countdown → 2027-09-18T16:00:00+02:00 ─────────────── */
+  var cdD = document.getElementById('cd-d'), cdH = document.getElementById('cd-h'),
+      cdM = document.getElementById('cd-m'), cdS = document.getElementById('cd-s');
+  function pad(n, l) { n = String(n); while (n.length < l) n = '0' + n; return n; }
+  function tickCountdown() {
+    if (!cdD) return;
+    var diff = WEDDING_TIME - Date.now();
+    if (diff <= 0) {
+      cdD.textContent = '000'; cdH.textContent = '00'; cdM.textContent = '00'; cdS.textContent = '00';
+      return;
+    }
+    var s = Math.floor(diff / 1000);
+    var d = Math.floor(s / 86400); s -= d * 86400;
+    var h = Math.floor(s / 3600); s -= h * 3600;
+    var m = Math.floor(s / 60); s -= m * 60;
+    cdD.textContent = pad(d, 3); cdH.textContent = pad(h, 2); cdM.textContent = pad(m, 2); cdS.textContent = pad(s, 2);
+  }
+  tickCountdown();
+  window.setInterval(tickCountdown, 1000);
+
+  /* ─────────────── CH · RSVP reply card (client-side, no backend) ─────────────── */
+  var rsvpForm = document.getElementById('rsvp-form');
+  var rsvpDone = document.getElementById('rsvp-done');
+  var rsvpName = document.getElementById('rsvp-name');
+  var rsvpDiet = document.getElementById('rsvp-diet');
+  var rsvpCountEl = document.getElementById('rsvp-count');
+  var rsvpMinus = document.getElementById('rsvp-minus');
+  var rsvpPlus = document.getElementById('rsvp-plus');
+  var guestsField = document.getElementById('rsvp-guests-field');
+  var errName = document.getElementById('rsvp-err-name');
+  var errAttend = document.getElementById('rsvp-err-attend');
+  var attendBtns = Array.prototype.slice.call(document.querySelectorAll('.attend-btn'));
+  var rsvpEdit = document.getElementById('rsvp-edit');
+  var rsvpDoneH = document.getElementById('rsvp-done-h');
+  var rsvpDoneM = document.getElementById('rsvp-done-m');
+  var rsvpDoneSum = document.getElementById('rsvp-done-sum');
+  var attend = null, guests = 1, rsvpState = null;
+  var MAX_GUESTS = 4;
+
+  function syncGuests() {
+    if (rsvpCountEl) rsvpCountEl.textContent = String(guests);
+    if (rsvpMinus) rsvpMinus.disabled = (guests <= 1);
+    if (rsvpPlus) rsvpPlus.disabled = (guests >= MAX_GUESTS);
+  }
+  function setAttend(v) {
+    attend = v;
+    attendBtns.forEach(function (b) {
+      var on = b.getAttribute('data-attend') === v;
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if (guestsField) guestsField.hidden = (v !== 'yes');
+    if (errAttend) errAttend.textContent = '';
+  }
+  attendBtns.forEach(function (b) {
+    b.addEventListener('click', function () { setAttend(b.getAttribute('data-attend')); });
+  });
+  if (rsvpMinus) rsvpMinus.addEventListener('click', function () { guests = Math.max(1, guests - 1); syncGuests(); });
+  if (rsvpPlus) rsvpPlus.addEventListener('click', function () { guests = Math.min(MAX_GUESTS, guests + 1); syncGuests(); });
+
+  function renderRsvpDone() {
+    if (!rsvpState || !rsvpDoneH) return;
+    var yes = rsvpState.attend === 'yes';
+    rsvpDoneH.textContent = t(yes ? 'rsvp_thanks_yes' : 'rsvp_thanks_no').replace('{name}', rsvpState.name);
+    rsvpDoneM.textContent = t(yes ? 'rsvp_msg_yes' : 'rsvp_msg_no');
+    var sum = '';
+    if (yes) {
+      sum = rsvpState.guests > 1 ? t('rsvp_sum_many').replace('{n}', rsvpState.guests) : t('rsvp_sum_one');
+    } else {
+      sum = t('rsvp_sum_no');
+    }
+    if (rsvpState.diet) sum += ' · ' + t('rsvp_sum_diet').replace('{d}', rsvpState.diet);
+    rsvpDoneSum.textContent = sum;
+  }
+
+  function showRsvpDone() {
+    rsvpForm.hidden = true;
+    rsvpDone.hidden = false;
+    renderRsvpDone();
+    try { rsvpDone.focus({ preventScroll: true }); } catch (e) {}
+  }
+
+  if (rsvpForm) {
+    rsvpForm.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = (rsvpName.value || '').trim();
+      var ok = true;
+      if (!name) { errName.textContent = t('rsvp_err_name'); ok = false; } else { errName.textContent = ''; }
+      if (!attend) { errAttend.textContent = t('rsvp_err_attend'); ok = false; } else { errAttend.textContent = ''; }
+      if (!ok) {
+        if (!name) { try { rsvpName.focus({ preventScroll: true }); } catch (e2) {} }
+        return;
+      }
+      rsvpState = {
+        name: name,
+        attend: attend,
+        guests: attend === 'yes' ? guests : 0,
+        diet: (rsvpDiet.value || '').trim()
+      };
+      safeSet(RSVP_KEY, JSON.stringify(rsvpState));
+      showRsvpDone();
+      showToastMsg('rsvp_toast');
+    });
+  }
+  if (rsvpEdit) {
+    rsvpEdit.addEventListener('click', function () {
+      rsvpDone.hidden = true;
+      rsvpForm.hidden = false;
+      if (rsvpState) {
+        rsvpName.value = rsvpState.name;
+        rsvpDiet.value = rsvpState.diet || '';
+        guests = rsvpState.attend === 'yes' ? Math.max(1, Math.min(MAX_GUESTS, rsvpState.guests || 1)) : guests;
+        syncGuests();
+        setAttend(rsvpState.attend);
+      }
+      try { rsvpName.focus({ preventScroll: true }); } catch (e) {}
+    });
+  }
+  syncGuests();
+
+  /* ─────────────── scroll reveal of the invitation sections ─────────────── */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  function revealAll() { revealEls.forEach(function (el) { el.classList.add('in'); }); }
+  if ('IntersectionObserver' in window && !reduced) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, { rootMargin: '0px 0px -5% 0px', threshold: 0.05 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealAll();
+  }
 
   /* ─────────────── Initial state ─────────────── */
+  try { if ('scrollRestoration' in window.history) window.history.scrollRestoration = 'manual'; } catch (e) {}
   applyLang(currentLang);
   scene.setAttribute('inert', '');
   setLangMenu(false);
+  window.scrollTo(0, 0);
 
   /* small debugging / verification handle */
   window.__n07 = {
     get step() { return step; },
     get lang() { return currentLang; },
-    get busy() { return busy; }
+    get busy() { return busy; },
+    get rsvp() { return rsvpState; },
+    revealAll: revealAll,
+    target: WEDDING_TIME
   };
 })();
 

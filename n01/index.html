@@ -3,30 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Claire &amp; Thomas · September 18, 2027 — Digital Wedding Invitation · The Fine Rustic</title>
-<meta name="description" content="N° 01 Ivory Chantilly — an ivory-lace digital wedding invitation. A Chantilly-lace gatefold with a pearl cameo clasp opens onto a pen-and-ink glass conservatory arch. Six languages, live countdown, FAQ, hotels, Add to Calendar and RSVP. A fictional couple; an original concept by The Fine Rustic — weddings.thefinerustic.com.">
-<meta name="theme-color" content="#FBF9F4">
+<title>Claire &amp; Thomas · September 18, 2027</title>
+<meta name="description" content="Claire and Thomas invite you to celebrate their wedding on Saturday, 18 September 2027 at The Glass Conservatory, Carmel-by-the-Sea, California.">
+<meta name="theme-color" content="#F6F1E7">
 <meta property="og:title" content="Claire &amp; Thomas · September 18, 2027">
-<meta property="og:description" content="Unfasten the pearl cameo clasp — Invitation N° 01, Ivory Chantilly. Six languages, an original concept by The Fine Rustic — weddings.thefinerustic.com.">
+<meta property="og:description" content="Together with our families, we invite you to celebrate our wedding on Saturday, 18 September 2027 at The Glass Conservatory, Carmel-by-the-Sea.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="The Fine Rustic">
+<meta property="og:site_name" content="Claire &amp; Thomas">
 <meta property="og:url" content="https://thefinerustic-weddings.github.io/n01/">
 <meta property="og:image" content="https://thefinerustic-weddings.github.io/n01/images/og-1200x630.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The Fine Rustic · Weddings — Claire &amp; Thomas, September 18, 2027 · Invitation N° 01 Ivory Chantilly.">
+<meta property="og:image:alt" content="Claire &amp; Thomas · September 18, 2027">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Claire &amp; Thomas · September 18, 2027">
-<meta name="twitter:description" content="Unfasten the pearl cameo clasp — Invitation N° 01, Ivory Chantilly. Six languages, an original concept by The Fine Rustic — weddings.thefinerustic.com.">
+<meta name="twitter:description" content="Together with our families, we invite you to celebrate our wedding on Saturday, 18 September 2027 at The Glass Conservatory, Carmel-by-the-Sea.">
 <meta name="twitter:image" content="https://thefinerustic-weddings.github.io/n01/images/og-1200x630.jpg">
 <link rel="canonical" href="https://thefinerustic-weddings.github.io/n01/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232B2520'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='25' font-style='italic' fill='%23EDE6DA'%3EC%26amp%3BT%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/paper-tile.jpg" as="image">
+<link rel="preload" href="images/ivory-chantilly-embossed-hd.jpg" as="image">
 <link rel="preload" href="images/pearl-cameo-clasp.png" as="image">
+<link rel="preload" href="images/linen-cream-fine.jpg" as="image">
 <style>
 /* ───────────────────────── Fonts (self-hosted, OFL) ───────────────────────── */
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:300 700;font-display:swap;src:url('assets/fonts/cormorant-garamond-latin-normal.woff2') format('woff2');}
@@ -81,114 +82,122 @@ main{display:block;outline:none;}
 .sec-head .h2{margin-top:8px;}
 .dec{pointer-events:none;}
 
-/* ───────────────────────── Gatefold opening — the first 0.5 s ─────────────────────────
-   A horizontal gatefold lace pocket: two cotton doors meet at the seam under a champagne
-   sash and a PEARL CAMEO CLASP. Tap the pearl → the doors crack open to show the engraved
-   conservatory liner (peek) → then swing wide to reveal the pen-and-ink conservatory arch. */
-.gatefold{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  padding:20px 20px 64px;overflow:hidden;text-align:center;
-  background-color:#F5F0E7;
-  background-image:
-    radial-gradient(120% 80% at 18% 6%, rgba(255,255,255,.92), rgba(255,255,255,0) 60%),
-    linear-gradient(180deg, rgba(251,249,244,.30), rgba(243,236,224,.80)),
-    url('images/bg-embossed-linen.jpg');
-  background-size:cover,cover,cover;background-position:center;
+/* ───────────────────────── Opening · The 4-Flap Sculpted Diamond Lacefold ─────────────────────────
+   FULL-BLEED 100vw × 100dvh on phones: the whole screen IS deep blind-embossed ivory
+   Chantilly lace (ivory-chantilly-embossed-hd.jpg) framing a smooth diamond centre.
+   A pearl cameo rests in the diamond; nothing is written on the closed fold.
+   On tap the four triangular diamond flaps (clip-path polygons sharing the exact same
+   HD texture, pixel-aligned) unfold outward in 3D — top & bottom on rotateX, left &
+   right on rotateY — like a couture Chantilly lace letterfold opening onto the luminous
+   ivory invitation. On desktop (≥760px) the fold is a centred 9:16 phone-tall frame. */
+.pocket{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:10px;
+  padding:0 16px calc(22px + env(safe-area-inset-bottom, 0px));overflow:hidden;text-align:center;
+  background-color:#E7E0D2;
+  background-image:radial-gradient(120% 90% at 50% 36%, #F3EDE1 0%, #E6DECF 60%, #D5CBB7 100%);
   opacity:1;transition:opacity .7s ease, transform .9s var(--ease), visibility 0s linear 0s;will-change:opacity,transform;}
-.gatefold.is-gone{opacity:0;transform:scale(1.03);visibility:hidden;pointer-events:none;transition:opacity .7s ease, transform .9s var(--ease), visibility 0s linear .7s;}
-.gatefold.is-quick{transition-duration:.32s,.32s,0s !important;}
-.gatefold.is-quiet,.gatefold.is-quiet *{transition:none !important;animation:none !important;}
-.gf-overline{display:flex;align-items:center;gap:12px;color:var(--ink-2);}
-.gf-overline::before,.gf-overline::after{content:"";width:26px;height:1px;background:var(--champ);opacity:.85;}
-.gf-collection{margin:7px 0 0;font-family:'Cormorant Garamond',var(--cjk);font-style:italic;font-size:15px;letter-spacing:.02em;color:var(--champ-deep);}
-.gf-stage{position:relative;margin:16px 0 8px;perspective:1500px;}
-.gatefold.is-opening .gf-card{transform:rotate(0deg) scale(1.03);}
-.gf-inner{position:absolute;inset:0;border-radius:4px;overflow:hidden;background:#FBF8F1;
-  box-shadow:inset 0 0 0 1px rgba(255,255,255,.6), inset 0 12px 24px -10px rgba(43,37,32,.42);}
-.gf-inner img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;transform:scale(1.3);transform-origin:50% 38%;transition:transform 1.5s var(--ease);}
-.gatefold.is-opening .gf-inner img{transform:scale(1.18);}
-.gf-inner::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, rgba(43,37,32,.18), rgba(43,37,32,0) 22%, rgba(43,37,32,0) 78%, rgba(43,37,32,.20));}
-.gf-liner{position:absolute;inset:0;z-index:2;border-radius:4px;
-  background:#F7F2E7 url('images/liner-conservatory-engraving.jpg') center 44%/cover no-repeat;
-  box-shadow:inset 0 0 0 1px rgba(255,255,255,.55), inset 0 10px 24px -10px rgba(43,37,32,.42);
-  transition:opacity .75s ease .45s;}
-.gatefold.is-opening .gf-liner{opacity:0;}
-.gf-card{position:relative;width:min(80vw,318px);aspect-ratio:5/7;transform:rotate(-1.2deg);transform-style:preserve-3d;transition:transform 1s var(--ease);}
-.gf-door{position:absolute;top:0;bottom:0;width:50%;z-index:3;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;pointer-events:none;
-  background-color:#FDFBF6;
-  background-image:linear-gradient(165deg, rgba(255,255,255,.92), rgba(255,255,255,.18) 46%, rgba(243,234,218,.5)), url('images/paper-tile.jpg');
-  background-size:cover,360px 360px;
-  transition:transform 1.3s cubic-bezier(.62,.02,.2,1);will-change:transform;
-  box-shadow:inset 0 0 0 1px rgba(255,255,255,.72);}
-.gf-door--l{left:0;border-radius:4px 0 0 4px;transform-origin:0% 50%;transform:rotateY(0deg);border-right:1px solid rgba(43,37,32,.10);box-shadow:inset 0 0 0 1px rgba(255,255,255,.72), 6px 0 14px -10px rgba(43,37,32,.35);}
-.gf-door--r{right:0;border-radius:0 4px 4px 0;transform-origin:100% 50%;transform:rotateY(0deg);}
-.gf-door::after{content:"";position:absolute;inset:9px;border:1px solid rgba(201,174,130,.5);pointer-events:none;}
-.gatefold.is-peek .gf-door--l{transform:rotateY(-12deg);}
-.gatefold.is-peek .gf-door--r{transform:rotateY(12deg);}
-.gatefold.is-opening .gf-door--l{transform:rotateY(-100deg);}
-.gatefold.is-opening .gf-door--r{transform:rotateY(100deg);}
-.gf-lace{position:absolute;width:54%;max-width:122px;opacity:.9;z-index:1;filter:drop-shadow(1px 2px 2px rgba(60,48,36,.2));}
-.gf-door--l .gf-lace{left:-9%;top:-8%;transform:rotate(-2deg);}
-.gf-door--r .gf-lace{right:-9%;top:-8%;transform:scaleX(-1) rotate(-2deg);}
-.gf-sprig{position:absolute;width:52%;max-width:118px;z-index:1;opacity:.62;}
-.gf-door--l .gf-sprig{left:-8%;bottom:9%;transform:rotate(-8deg);}
-.gf-door--r .gf-sprig{right:-10%;bottom:12%;transform:scaleX(-1) rotate(6deg);}
-.gf-sash{position:absolute;left:-3px;right:-3px;top:36.5%;height:24px;z-index:2;
-  background:linear-gradient(180deg,#F0E1C5 0%, #D9C196 30%, #C2A273 52%, #B2915F 62%, #D7C096 86%, #EADABD 100%);
-  box-shadow:0 1px 0 rgba(255,255,255,.55) inset, 0 -1px 0 rgba(255,255,255,.35) inset, 0 3px 6px rgba(43,37,32,.22);}
-.gf-door--r .gf-sash{left:0;}
-.gf-door--l .gf-doortag{position:absolute;left:10%;right:14%;top:22%;font-family:'Jost',var(--cjk);font-size:8px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--champ-deep);text-align:right;}
-.gf-door--r .gf-doortag{position:absolute;left:14%;right:10%;top:22%;font-family:'Jost',var(--cjk);font-size:8px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--champ-deep);text-align:left;}
-.gf-name{position:absolute;top:59.5%;font-family:'Cormorant Garamond',var(--cjk);font-style:italic;font-weight:400;font-size:clamp(29px,8.6vw,34px);line-height:1;color:var(--ink);letter-spacing:.01em;}
-.gf-door--l .gf-name{left:4%;right:16%;text-align:right;}
-.gf-door--r .gf-name{left:16%;right:4%;text-align:left;}
-.gf-year{position:absolute;bottom:7%;font-family:'Jost',var(--cjk);font-size:8.5px;font-weight:500;letter-spacing:.3em;color:var(--ink-2);}
-.gf-door--l .gf-year{left:10%;right:14%;text-align:right;}
-.gf-door--r .gf-year{left:14%;right:10%;text-align:left;}
-.gf-amp{position:absolute;left:50%;top:63%;transform:translate(-50%,-50%);z-index:4;font-family:'Cormorant Garamond';font-style:italic;font-size:24px;line-height:1;color:var(--champ-deep);pointer-events:none;transition:opacity .3s ease;}
-.gf-clasp{position:absolute;left:50%;top:41%;width:28.5%;max-width:92px;z-index:9;padding:0;border:0;background:transparent;cursor:pointer;
-  transform:translate(-50%,-50%);-webkit-tap-highlight-color:transparent;animation:claspBreath 4.4s ease-in-out infinite;}
-.gf-clasp img{width:100%;height:auto;pointer-events:none;filter:drop-shadow(2px 6px 8px rgba(43,37,32,.42));}
-.gf-clasp:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:50%;}
-.clasp-glow{position:absolute;inset:-36%;border-radius:50%;z-index:-1;pointer-events:none;
-  background:radial-gradient(circle, rgba(201,174,130,.42) 0%, rgba(201,174,130,.16) 46%, rgba(201,174,130,0) 70%);
-  animation:glowPulse 4.4s ease-in-out infinite;}
-@keyframes claspBreath{0%,100%{transform:translate(-50%,-50%) scale(1);}50%{transform:translate(-50%,-50%) scale(1.035);}}
-@keyframes glowPulse{0%,100%{opacity:.32;transform:scale(.92);}50%{opacity:.85;transform:scale(1.06);}}
-.gatefold.is-opening .gf-clasp{animation:none;opacity:0;pointer-events:none;transform:translate(-50%,-50%) scale(.62) translateY(-12px);
-  transition:transform .5s cubic-bezier(.4,0,.8,.6) .18s, opacity .45s linear .22s;}
-.gatefold.is-opening .gf-amp{opacity:0;transition:opacity .3s ease;}
-.gatefold.is-opening .gf-hint,.gatefold.is-opening .gf-open,.gatefold.is-opening .lang-switch--env,.gatefold.is-opening .gf-overline,.gatefold.is-opening .gf-collection{opacity:0;transition:opacity .3s ease;}
-.gf-hint{margin:6px 0 0;font-family:'Jost',var(--cjk);font-size:9.5px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--ink-2);transition:opacity .3s ease;}
-.gf-open{margin-top:10px;padding:5px 2px 7px;border:0;border-bottom:1px solid rgba(43,37,32,.4);background:none;cursor:pointer;
-  font-family:'Jost',var(--cjk);font-size:10px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);transition:opacity .3s ease,border-color .3s;}
-.gf-open:hover{border-bottom-color:var(--ink);}
-.gf-skip{position:absolute;right:20px;bottom:20px;z-index:3;padding:8px 2px;border:0;background:none;cursor:pointer;
-  font-family:'Jost',var(--cjk);font-size:9.5px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid rgba(142,131,117,.5);}
-.gf-skip:hover{color:var(--ink);}
-.gf-brand{position:absolute;left:20px;bottom:24px;z-index:3;margin:0;font-family:'Jost',var(--cjk);font-size:8px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);opacity:.85;}
+.pocket.is-gone{opacity:0;transform:scale(1.03);visibility:hidden;pointer-events:none;transition:opacity .7s ease, transform .9s var(--ease), visibility 0s linear .7s;}
+.pocket.is-quiet,.pocket.is-quiet *{transition:none !important;animation:none !important;}
+.pk-stage{position:absolute;inset:0;z-index:1;margin:0;overflow:hidden;}
 
-/* Language pill */
-.lang-switch{display:inline-flex;align-items:center;gap:0;padding:2px;border:1px solid var(--line-2);border-radius:999px;background:rgba(255,253,249,.76);}
-.lang-btn{appearance:none;-webkit-appearance:none;border:0;background:transparent;min-width:25px;height:23px;padding:0 4px;border-radius:999px;
-  font-family:'Jost',sans-serif;font-size:9px;font-weight:500;letter-spacing:.05em;line-height:1;color:var(--muted);cursor:pointer;transition:background .25s ease,color .25s ease;}
+.vw-frame{position:absolute;inset:0;width:100vw;height:100dvh;perspective:1500px;perspective-origin:50% 50%;}
+.vw-inner{position:absolute;inset:0;padding:0;overflow:hidden;background:#F9F5EE url('images/linen-cream-fine.jpg') center/cover no-repeat;}
+.vw-card{position:relative;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12vh 9%;text-align:center;opacity:0;transition:opacity .6s ease .55s;
+  background-color:#FAF6EF;
+  background-image:
+    radial-gradient(110% 72% at 32% 20%, rgba(255,255,255,.86), rgba(255,255,255,0) 62%),
+    linear-gradient(180deg, rgba(255,253,248,.24), rgba(243,235,220,.44)),
+    url('images/linen-cream-fine.jpg');
+  background-size:cover,cover,cover;background-position:center;}
+.vw-card::before{content:"";position:absolute;inset:16px;border:1px solid rgba(201,174,130,.55);pointer-events:none;}
+.vw-card::after{content:"";position:absolute;inset:22px;border:1px solid rgba(201,174,130,.24);pointer-events:none;}
+.pocket:not(.is-opening):not(.is-open) .vw-card{visibility:hidden;}
+.pocket.is-opening .vw-card,.pocket.is-open .vw-card{opacity:1;}
+.vw-kicker{position:relative;z-index:1;margin:0;font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--champ-deep);line-height:1.4;}
+html[lang="ko"] .vw-kicker,html[lang="ja"] .vw-kicker,html[lang="zh-Hans"] .vw-kicker{letter-spacing:.12em;}
+.vw-names{position:relative;z-index:1;margin:14px 0 0;font-family:var(--f-script);font-weight:400;font-size:clamp(58px,16.5vw,96px);line-height:.94;color:var(--ink);}
+.vw-names span,.vw-names em{display:block;}
+.vw-names em{font-style:normal;font-family:var(--f-display);font-size:.32em;line-height:1;color:var(--champ-deep);margin:.14em 0 .04em;}
+.vw-rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:20px 0 16px;}
+.vw-rule::before,.vw-rule::after{content:"";width:54px;height:1px;background:var(--champ-deep);opacity:.7;}
+.vw-rule i{width:6px;height:6px;background:var(--champ-deep);transform:rotate(45deg);display:block;}
+.vw-date{margin:0;font-family:var(--f-display);font-size:clamp(17px,4.8vw,21px);font-weight:400;letter-spacing:.1em;color:var(--ink);}
+.vw-day{margin:8px 0 0;font-family:var(--f-ui);font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+.vw-place{margin:14px 0 0;max-width:16em;font-family:var(--f-ui);font-size:14.5px;font-weight:500;line-height:1.45;letter-spacing:.01em;color:var(--ink-2);text-wrap:balance;}
+
+.vw-flap{position:absolute;inset:0;z-index:5;transform-style:preserve-3d;pointer-events:none;will-change:transform;
+  transition:transform 1.25s cubic-bezier(.52,.04,.2,1), opacity .42s ease 0s;}
+.vw-flap .vw-face{position:absolute;inset:-2.8%;display:block;background-image:url('images/ivory-chantilly-embossed-hd.jpg');background-size:cover;background-position:center;background-repeat:no-repeat;
+  -webkit-backface-visibility:hidden;backface-visibility:hidden;}
+.vw-flap.is-top{clip-path:polygon(0 0, 100% 0, 50% 50%);transform-origin:50% 0%;}
+.vw-flap.is-right{clip-path:polygon(100% 0, 100% 100%, 50% 50%);transform-origin:100% 50%;}
+.vw-flap.is-bottom{clip-path:polygon(100% 100%, 0 100%, 50% 50%);transform-origin:50% 100%;}
+.vw-flap.is-left{clip-path:polygon(0 100%, 0 0, 50% 50%);transform-origin:0% 50%;}
+.vw-flap.is-left,.vw-flap.is-right{transition-delay:.08s;}
+.pocket.is-opening .vw-flap{filter:drop-shadow(0 10px 16px rgba(43,37,32,.30));}
+.pocket.is-opening .vw-flap.is-top{transform:rotateX(106deg);}
+.pocket.is-opening .vw-flap.is-bottom{transform:rotateX(-106deg);}
+.pocket.is-opening .vw-flap.is-right{transform:rotateY(106deg);}
+.pocket.is-opening .vw-flap.is-left{transform:rotateY(-106deg);}
+.pocket.is-open .vw-flap{opacity:0;transition:transform 1.25s cubic-bezier(.52,.04,.2,1), opacity .42s ease 1.08s;}
+
+.pk-seal{position:absolute;left:50%;top:50%;width:clamp(102px,29vw,138px);transform:translate(-50%,-50%);z-index:8;padding:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  transition:opacity .5s ease, transform .55s ease;}
+.pk-seal img{width:100%;height:auto;filter:drop-shadow(0 12px 14px rgba(60,48,36,.42)) drop-shadow(0 2px 3px rgba(60,48,36,.38));transition:transform .25s var(--ease);}
+.pk-seal:hover img{transform:scale(1.05);}
+.pk-seal:active img{transform:scale(.96);}
+.pk-seal::before{content:"";position:absolute;left:14%;right:14%;top:56%;height:40%;border-radius:50%;background:radial-gradient(ellipse at 50% 50%, rgba(43,37,32,.34), rgba(43,37,32,0) 70%);filter:blur(7px);z-index:-1;pointer-events:none;}
+.pk-seal::after{content:"";position:absolute;inset:-8% -14%;border-radius:50%;pointer-events:none;animation:sealPulse 2.8s ease-out infinite;}
+@keyframes sealPulse{0%{box-shadow:0 0 0 0 rgba(201,174,130,.5);}70%{box-shadow:0 0 0 13px rgba(201,174,130,0);}100%{box-shadow:0 0 0 0 rgba(201,174,130,0);}}
+.pk-seal:focus-visible{outline:2px solid var(--accent);outline-offset:5px;border-radius:50%;}
+.pocket.is-opening .pk-seal{opacity:0;transform:translate(-50%,-50%) scale(1.16);pointer-events:none;transition:opacity .45s ease .05s, transform .5s ease .05s;}
+
+.pk-open{position:relative;z-index:10;opacity:0;pointer-events:none;transform:translateY(8px);min-height:48px;padding:0 30px;
+  display:inline-flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid rgba(233,214,174,.92);
+  background:linear-gradient(135deg,#EBDAB4,#C9AE82 55%,#B2925F);color:#241F1A;
+  font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;
+  box-shadow:0 16px 26px -16px rgba(60,48,36,.75), inset 0 1px 0 rgba(255,255,255,.5);
+  transition:opacity .5s ease .1s, transform .5s var(--ease) .1s, filter .25s ease;}
+.pk-open:hover{filter:brightness(1.05);}
+.pk-open:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.pocket.is-open .pk-open{opacity:1;pointer-events:auto;transform:none;}
+html[lang="ko"] .pk-open,html[lang="ja"] .pk-open,html[lang="zh-Hans"] .pk-open{letter-spacing:.08em;}
+
+/* desktop ≥760px — a centred 9:16 phone-tall lacefold frame */
+@media (min-width:760px){
+  .pocket{padding-bottom:22px;gap:12px;}
+  .vw-frame{inset:auto;left:50%;top:0;right:auto;bottom:auto;transform:translateX(-50%);width:calc(100dvh * 9 / 16);height:100dvh;max-width:100vw;perspective:1700px;}
+  .vw-inner{box-shadow:0 30px 70px -34px rgba(43,37,32,.62);}
+  .vw-card{padding:9% 8%;}
+  .vw-card::before{inset:14px;}
+  .vw-card::after{display:none;}
+  .vw-names{font-size:clamp(42px,4.9vw,60px);}
+  .vw-rule{margin:12px 0 10px;}
+  .vw-rule::before,.vw-rule::after{width:38px;}
+  .vw-rule i{width:5px;height:5px;}
+  .vw-date{font-size:14px;letter-spacing:.09em;}
+  .vw-day{margin-top:5px;font-size:11.5px;letter-spacing:.2em;}
+  .vw-place{margin-top:9px;font-size:12px;}
+  .pk-seal{width:25.5%;}
+}
+
+/* ─────────────── Floating language trigger (top-right, whisper-quiet) ─────────────── */
+.lang-fab{position:fixed;top:calc(12px + env(safe-area-inset-top, 0px));right:12px;z-index:70;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-family:var(--f-ui);opacity:1;transition:opacity .35s ease, visibility 0s linear 0s;}
+html.is-locked .lang-fab{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease, visibility 0s linear .35s;}
+.lang-trigger{display:inline-flex;align-items:center;justify-content:center;gap:5px;height:32px;min-width:48px;padding:0 10px 0 12px;border-radius:999px;border:1px solid rgba(201,174,130,.62);background:rgba(251,249,244,.72);-webkit-backdrop-filter:blur(10px) saturate(1.05);backdrop-filter:blur(10px) saturate(1.05);color:var(--ink);font-family:var(--f-ui);font-size:11.5px;font-weight:700;letter-spacing:.12em;line-height:1;cursor:pointer;box-shadow:0 8px 18px -12px rgba(43,37,32,.4), inset 0 1px 0 rgba(255,255,255,.65);-webkit-tap-highlight-color:transparent;transition:background .22s ease, border-color .22s ease;}
+.lang-trigger:hover{background:rgba(251,249,244,.9);border-color:rgba(201,174,130,.85);}
+.lang-trigger:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+.lang-trigger.is-open{background:rgba(251,249,244,.95);}
+.lang-chev{display:inline-block;width:0;height:0;border-left:3.2px solid transparent;border-right:3.2px solid transparent;border-top:4.2px solid var(--ink);opacity:.82;transform:translateY(1px);transition:transform .22s ease;}
+.lang-trigger[aria-expanded="true"] .lang-chev{transform:rotate(180deg) translateY(-1px);}
+.lang-menu{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;background:rgba(251,249,244,.9);-webkit-backdrop-filter:blur(12px) saturate(1.1);backdrop-filter:blur(12px) saturate(1.1);border:1px solid rgba(201,174,130,.58);box-shadow:0 14px 26px -14px rgba(43,37,32,.45), inset 0 1px 0 rgba(255,255,255,.7);transform-origin:top right;animation:langIn .2s var(--ease);}
+@keyframes langIn{from{opacity:0;transform:translateY(-4px) scale(.96);}to{opacity:1;transform:none;}}
+.lang-btn{appearance:none;border:0;background:none;min-width:30px;height:28px;padding:0 5px;border-radius:999px;font-family:var(--f-ui);font-size:11.5px;font-weight:600;letter-spacing:.02em;color:var(--ink-2);cursor:pointer;transition:background .2s ease, color .2s ease;-webkit-tap-highlight-color:transparent;}
 .lang-btn:hover{color:var(--ink);}
-.lang-btn.is-active{background:var(--espresso);color:var(--ivory);}
+.lang-btn.is-active{background:var(--ink);color:var(--ivory);font-weight:700;box-shadow:0 4px 8px -4px rgba(0,0,0,.35);}
 .lang-btn:focus-visible{outline:2px solid var(--accent);outline-offset:1px;}
-.lang-switch--env{margin-top:14px;background:rgba(255,253,249,.82);transition:opacity .3s ease;}
-.lang-switch--env .lang-btn{min-width:30px;height:27px;font-size:10px;letter-spacing:.06em;}
 
-/* ───────────────────────── Top bar ───────────────────────── */
-.topbar{position:sticky;top:0;z-index:50;height:54px;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 12px 0 16px;
-  background:rgba(251,249,244,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,174,130,.42);}
-.mono{display:inline-flex;align-items:center;gap:8px;text-decoration:none;min-width:0;}
-.mono-mark{flex:none;display:inline-flex;align-items:center;justify-content:center;width:30px;height:24px;border-radius:999px;border:1px solid var(--champ);background:var(--cotton);
-  font-family:'Cormorant Garamond',serif;font-size:12px;font-style:italic;letter-spacing:.04em;color:var(--ink);}
-.mono-text{display:flex;flex-direction:column;line-height:1.1;font-family:'Jost',var(--cjk);font-size:7.5px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap;}
-.mono-text i{font-style:normal;font-size:6.5px;letter-spacing:.24em;color:var(--champ-deep);}
-.topbar-right{display:flex;align-items:center;gap:9px;min-width:0;}
-.top-rsvp{flex:none;font-family:'Jost',var(--cjk);font-size:9px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line-2);padding-bottom:2px;white-space:nowrap;}
-.top-rsvp:hover{border-bottom-color:var(--ink);}
-.topbar .lang-btn{min-width:22px;height:22px;font-size:8px;padding:0 3px;}
+.sr-only{position:absolute !important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;}
+.sr-only:focus-visible{position:static !important;width:auto;height:auto;margin:8px auto 0;padding:6px 10px;clip:auto;overflow:visible;white-space:normal;display:inline-block;}
 
 /* ───────────────────────── Face-Safe Editorial Photo System ─────────────────────────
    · markup : <span class="fv-frame"><img class="fv-photo-grade" style="--fv-focal-x:50%;--fv-focal-y:44%"><span class="fv-grain"></span></span>
@@ -593,9 +602,7 @@ html[lang="ko"] .eyebrow,html[lang="ja"] .eyebrow,html[lang="zh-Hans"] .eyebrow{
 .gf-open{font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);}
 .gf-skip{font-family:var(--f-ui);font-weight:500;font-size:12.5px;letter-spacing:.04em;text-transform:none;color:var(--muted);}
 .gf-brand{font-family:var(--f-ui);font-weight:500;font-size:11.5px;letter-spacing:.16em;color:var(--muted);opacity:.9;}
-.lang-btn{font-family:var(--f-ui);font-size:11.5px;min-width:29px;height:26px;padding:0 6px;letter-spacing:.02em;color:var(--ink-2);}
-.lang-switch--env .lang-btn{min-width:32px;height:30px;font-size:12px;letter-spacing:.02em;}
-.topbar .lang-btn{min-width:22px;height:24px;font-size:11.5px;padding:0 2px;}
+.lang-btn{font-family:var(--f-ui);font-size:11.5px;font-weight:600;letter-spacing:.02em;color:var(--ink-2);}
 
 /* ── Top bar ─────────────────────────────────────────────────────────── */
 .mono-mark{font-family:var(--f-display);font-style:normal;font-size:11.5px;letter-spacing:.02em;width:30px;height:26px;}
@@ -613,6 +620,7 @@ html[lang="ko"] .eyebrow,html[lang="ja"] .eyebrow,html[lang="zh-Hans"] .eyebrow{
 .hero-place{margin:8px auto 0;max-width:34em;font-family:var(--f-ui);font-size:15px;font-weight:500;letter-spacing:.012em;text-transform:none;color:var(--ink-2);line-height:1.42;text-wrap:balance;}
 .hero-place .hp-dot{margin:0 .5em;color:var(--champ-deep);}
 @media (max-width:640px){.hero-place .hp-a,.hero-place .hp-b{display:block}.hero-place .hp-dot{display:none}}
+.vw-place .hp-a,.vw-place .hp-b{display:block}.vw-place .hp-dot{display:none}
 .scroll-cue span{font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.18em;color:var(--muted);}
 
 /* ── Scratch medallion ───────────────────────────────────────────────── */
@@ -728,9 +736,9 @@ html[lang="ko"] .scrap{grid-template-columns:minmax(0,1fr) 100px;}
 .footer-credit{margin-top:30px;max-width:340px;font-family:var(--f-ui);font-style:normal;font-weight:400;font-size:12.5px;line-height:1.5;letter-spacing:.01em;color:var(--foot-ink-2);text-wrap:balance;}
 .footer-demo{margin-top:12px;max-width:340px;font-family:var(--f-ui);font-weight:400;font-size:12.5px;line-height:1.5;letter-spacing:.01em;color:var(--foot-ink-2);text-wrap:balance;}
 .footer-mail{margin-top:24px;font-size:12.5px;}
-.footer-mail a{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 30px;border-radius:999px;border:1px solid rgba(228,213,184,.8);background:rgba(255,253,249,.10);font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#F5EFE4;text-decoration:none;line-height:1.2;box-shadow:0 14px 24px -20px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12);transition:background .25s,color .25s,border-color .25s,transform .25s;}
-.footer-mail a::after{content:'↗';font-size:12px;font-weight:500;letter-spacing:0;transform:translateY(-.08em);}
-.footer-mail a:hover,.footer-mail a:focus-visible{background:var(--champ-2);border-color:var(--champ-2);color:var(--espresso);transform:translateY(-1px);}
+.footer-mail a{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;min-height:44px;padding:0 30px;border-radius:999px;border:1px solid rgba(233,214,174,.9);background:linear-gradient(135deg,#EBDAB4,#C9AE82 55%,#B2925F);font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:#241F1A;text-decoration:none;line-height:1.2;box-shadow:0 14px 24px -18px rgba(0,0,0,.75),inset 0 1px 0 rgba(255,255,255,.5);transition:filter .25s,transform .25s;}
+.footer-mail a::after{content:'↗';font-size:12.5px;font-weight:500;letter-spacing:0;transform:translateY(-.08em);}
+.footer-mail a:hover,.footer-mail a:focus-visible{filter:brightness(1.06);transform:translateY(-1px);}
 .footer-mail a:focus-visible{outline:2px solid var(--champ-2);outline-offset:3px;}
 html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans"] .footer-mail a{letter-spacing:.08em;}
 .footer-top{margin-top:22px;font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.1em;color:#D8CEBB;}
@@ -739,52 +747,92 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
 .toast{font-family:var(--f-ui);font-weight:500;font-size:12px;letter-spacing:.01em;}
 .demo-wm{font-family:var(--f-ui);font-size:11.5px;letter-spacing:.22em;color:rgba(43,37,32,.32);}
 
+/* ═════════════════════════ MOBILE FULL-BLEED READING (≤759px) ═════════════════════════
+   "The phone itself IS the invitation": zero outer card edge, zero side margin,
+   zero floating box-shadow. Every reading section runs 100% edge-to-edge on one
+   continuous sheet of silky fine cotton rag (linen-cream-fine.jpg) from top to bottom. */
+.paper-bg{display:none;}
+@media (max-width:759px){
+  html{scroll-padding-top:12px;}
+  body{background:#F7F3EA;}
+  .paper-bg{display:block;position:fixed;inset:0;z-index:-2;pointer-events:none;background:#F7F3EA url('images/linen-cream-fine.jpg') center/cover no-repeat;}
+  .page{background:transparent;}
+  .section{padding-left:20px;padding-right:20px;}
+  .wrap{max-width:none;}
+
+  /* Hero — the first screen after the lacefold is one continuous sheet of fine linen */
+  .hero{padding:66px 0 20px;background:transparent;}
+  .hero-bg{display:none;}
+  .hero-plate{width:100%;max-width:none;margin:16px 0 0;padding:0 4px 6px;background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;box-shadow:none;border-radius:0;}
+  .hero-plate::after{display:none;}
+  .scroll-cue{margin-top:16px;}
+
+  /* Reveal medallion: air on the same sheet */
+  .rv-sec{padding-top:46px;padding-bottom:30px;}
+
+  /* Countdown espresso ledger — full-bleed band, flush to the sheet */
+  .countdown{margin-top:0;padding:14px 10px;}
+  .cd-inner{padding:24px 8px 22px;border-left:0;border-right:0;}
+
+  /* The Invitation — vellum wording directly on the sheet */
+  .invite{padding-top:46px;}
+  .inv-sheet{max-width:none;width:calc(100% + 40px);margin:0 -20px;padding:40px 24px 30px;background:transparent;box-shadow:none;}
+  .inv-sheet::before{display:none;}
+  .inv-vellum{margin:16px 0 0;padding:20px 8px 22px;background:rgba(255,253,249,.34);border-left:0;border-right:0;border-color:rgba(201,174,130,.48);}
+  .inv-lily{right:2px;top:-30px;width:74px;}
+
+  /* Story · Venue · Day · Dress · Stay · FAQ · RSVP — edge-to-edge, no card borders */
+  .scrap{max-width:none;}
+  .venue-plate{max-width:none;width:calc(100% + 40px);margin-left:-20px;margin-right:-20px;padding:0;background:none;box-shadow:none;}
+  .venue-plate figcaption{padding:0 26px;}
+  .venue-card{max-width:none;margin:20px 0 0;padding:24px 2px 4px;border-left:0;border-right:0;}
+  .faq-figure{max-width:none;width:calc(100% + 40px);margin:0 -20px 22px;padding:0;background:none;box-shadow:none;}
+  .faq-figure figcaption{padding:0 26px;}
+  .faq-list{max-width:none;}
+  .reply-card{max-width:none;width:calc(100% + 40px);margin:36px -20px 0;padding:44px 24px 34px;background:transparent;box-shadow:none;}
+  .reply-card::before{display:none;}
+  .footer{padding-left:24px;padding-right:24px;}
+  .section.story,.section.venue,.section.day,.section.dress,.section.stay,.section.faq{padding-top:48px;}
+  .section.day,.section.rsvp{padding-bottom:4px;}
+}
+
 </style>
 </head>
 <body>
+<div class="paper-bg" aria-hidden="true"></div>
 
-<!-- ══════════════════════ OPENING · THE GATEFOLD & PEARL CAMEO CLASP ══════════════════════ -->
-<div class="gatefold" id="gatefold" role="dialog" aria-modal="true" aria-label="Wedding invitation gatefold">
-  <p class="eyebrow gf-overline" data-i18n="gf_overline">The Fine Rustic · Weddings</p>
-  <p class="gf-collection" data-i18n="gf_collection">Invitation N° 01 — Ivory Chantilly</p>
-
-  <div class="gf-stage" id="gf-stage">
-    <div class="gf-card" id="gf-card">
-      <div class="gf-inner" aria-hidden="true">
-        <img src="images/conservatory-arch.jpg" alt="" data-i18n-alt="img_alt_arch">
+<!-- ══════════════════════ OPENING · THE 4-FLAP SCULPTED DIAMOND LACEFOLD ══════════════════════ -->
+<div class="pocket" id="pocket" role="dialog" aria-modal="true" aria-label="Wedding invitation">
+  <div class="pk-stage" id="pk-stage">
+    <div class="vw-frame" id="vw-frame">
+      <div class="vw-inner" id="vw-inner">
+        <div class="vw-card" id="vw-card">
+          <p class="vw-kicker" data-i18n="hero_families">Together with their families</p>
+          <p class="vw-names"><span>Claire</span><em>&amp;</em><span>Thomas</span></p>
+          <span class="vw-rule" aria-hidden="true"><i></i></span>
+          <p class="vw-date">18 · 09 · 2027</p>
+          <p class="vw-day" data-i18n="pk_card_day">Saturday</p>
+          <p class="vw-place" data-i18n="pk_card_place">The Glass Conservatory · Carmel-by-the-Sea</p>
+        </div>
       </div>
-      <div class="gf-liner" aria-hidden="true"></div>
-
-      <div class="gf-door gf-door--l" aria-hidden="true">
-        <img class="gf-lace dec" src="images/lace-corner.png" alt="">
-        <img class="gf-sprig dec" src="images/watercolor-lily.png" alt="">
-        <span class="gf-doortag">Invitation</span>
-        <span class="gf-sash"></span>
-        <span class="gf-name">Claire</span>
-        <span class="gf-year">18 · 09</span>
-      </div>
-      <div class="gf-door gf-door--r" aria-hidden="true">
-        <img class="gf-lace dec" src="images/lace-corner.png" alt="">
-        <img class="gf-sprig dec" src="images/watercolor-babysbreath.png" alt="">
-        <span class="gf-doortag">N° 01</span>
-        <span class="gf-sash"></span>
-        <span class="gf-name">Thomas</span>
-        <span class="gf-year">2027</span>
-      </div>
-
-      <span class="gf-amp" aria-hidden="true">&amp;</span>
+      <div class="vw-flap is-top" aria-hidden="true"><i class="vw-face"></i></div>
+      <div class="vw-flap is-right" aria-hidden="true"><i class="vw-face"></i></div>
+      <div class="vw-flap is-bottom" aria-hidden="true"><i class="vw-face"></i></div>
+      <div class="vw-flap is-left" aria-hidden="true"><i class="vw-face"></i></div>
+      <button class="pk-seal" id="pk-seal" type="button" aria-label="Open the invitation" data-i18n-aria="pk_seal_aria">
+        <img src="images/pearl-cameo-clasp.png" alt="">
+      </button>
     </div>
-
-    <button class="gf-clasp" id="gf-clasp" type="button" aria-label="Unfasten the pearl cameo clasp and open the gatefold" data-i18n-aria="gf_clasp_aria">
-      <span class="clasp-glow" aria-hidden="true"></span>
-      <img src="images/pearl-cameo-clasp.png" alt="">
-    </button>
   </div>
+  <button class="pk-open" id="pk-open" type="button" data-i18n="pk_open_btn">Enter the invitation</button>
+</div>
 
-  <p class="gf-hint" id="gf-hint" data-i18n="gf_hint">Tap the pearl clasp to open</p>
-  <button class="gf-open" id="gf-open" type="button" data-i18n="gf_open_btn">Open the invitation</button>
-
-  <div class="lang-switch lang-switch--env" id="lang-env" role="group" aria-label="Choose language" data-i18n-aria="lang_aria">
+<!-- ═════════════ FLOATING LANGUAGE TRIGGER ═════════════ -->
+<div class="lang-fab" id="lang-fab">
+  <button type="button" class="lang-trigger" id="lang-trigger" aria-expanded="false" aria-controls="lang-menu" aria-haspopup="true" aria-label="Choose language" data-i18n-aria="lang_aria">
+    <span id="lang-code">EN</span><span class="lang-chev" aria-hidden="true"></span>
+  </button>
+  <div class="lang-menu" id="lang-menu" role="group" aria-label="Choose language" data-i18n-aria="lang_aria" hidden>
     <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
     <button type="button" class="lang-btn" data-lang="kr" aria-pressed="false">KR</button>
     <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
@@ -792,31 +840,10 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
     <button type="button" class="lang-btn" data-lang="jp" aria-pressed="false">JP</button>
     <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">ZH</button>
   </div>
-
-  <button class="gf-skip" id="gf-skip" type="button" data-i18n="gf_skip">Skip intro</button>
-  <p class="gf-brand">The Fine Rustic · Demo</p>
 </div>
 
 <!-- ══════════════════════ PAGE ══════════════════════ -->
 <div class="page">
-
-  <header class="topbar" id="topbar">
-    <a class="mono" href="#top" aria-label="Claire &amp; Thomas — The Fine Rustic · Weddings">
-      <span class="mono-mark" aria-hidden="true">C&amp;T</span>
-      <span class="mono-text">The Fine Rustic<i>Weddings · N° 01</i></span>
-    </a>
-    <div class="topbar-right">
-      <a href="#rsvp" class="top-rsvp" data-i18n="nav_rsvp">RSVP</a>
-      <div class="lang-switch" id="lang-top" role="group" aria-label="Choose language" data-i18n-aria="lang_aria">
-        <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" class="lang-btn" data-lang="kr" aria-pressed="false">KR</button>
-        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
-        <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
-        <button type="button" class="lang-btn" data-lang="jp" aria-pressed="false">JP</button>
-        <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">ZH</button>
-      </div>
-    </div>
-  </header>
 
   <main id="main" tabindex="-1">
 
@@ -825,7 +852,6 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
       <div class="hero-bg" aria-hidden="true"></div>
       <header class="hero-head reveal">
         <p class="eyebrow" data-i18n="hero_families">Together with their families</p>
-        <p class="hero-collection" data-i18n="hero_collection">N° 01 · Ivory Chantilly</p>
       </header>
 
       <figure class="arch reveal">
@@ -868,8 +894,8 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
           <div class="sparkles" id="sparkles" aria-hidden="true"></div>
         </div>
 
-        <p class="scratch-hint" id="scratch-hint" data-i18n="reveal_hint">Trace the pearl leaf to find our day</p>
-        <button type="button" class="scratch-skip" id="scratch-skip" data-i18n="reveal_skip">Lift gently to view</button>
+        <p class="scratch-hint" id="scratch-hint" data-i18n="reveal_hint">Scratch</p>
+        <button type="button" class="scratch-skip sr-only" id="scratch-skip" data-i18n-aria="reveal_skip" aria-label="Lift gently to view"></button>
         <p class="scratch-done" id="scratch-done" role="status" hidden data-i18n="reveal_revealed">Pressed softly into memory — we await you.</p>
 
         <div class="cal-keep-wrap" id="cal-keep-wrap">
@@ -960,14 +986,12 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
 
       <figure class="venue-plate">
         <img src="images/conservatory-interior.jpg" alt="Pen-and-ink drawing of the glass conservatory interior set for a wedding dinner, with a long candlelit table beneath the glass dome" data-i18n-alt="img_alt_interior" width="1100" height="619" loading="lazy">
-        <figcaption data-i18n="venue_fig_cap">The Glass Conservatory, set for dinner — pen-and-ink plate</figcaption>
+        <figcaption data-i18n="venue_fig_cap">The Glass Conservatory, set for dinner</figcaption>
       </figure>
 
       <div class="venue-card">
-        <p class="badge" data-i18n="venue_badge">Sample venue · Demo</p>
         <p class="venue-name">The Glass Conservatory</p>
-        <p class="venue-addr" data-i18n="venue_addr">Ocean Avenue &amp; Scenic Road, Carmel-by-the-Sea, CA 93921 — sample address</p>
-        <p class="venue-note" data-i18n="venue_note">This is a demo venue. In your real invitation, this links to your venue’s address and an interactive map.</p>
+        <p class="venue-addr" data-i18n="venue_addr">Ocean Avenue &amp; Scenic Road, Carmel-by-the-Sea, CA 93921</p>
         <a class="btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Carmel-by-the-Sea%2C+CA+93921" target="_blank" rel="noopener noreferrer">
           <span data-i18n="venue_btn">Open in Google Maps</span><span class="arr" aria-hidden="true">↗</span>
         </a>
@@ -1028,16 +1052,15 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
       <header class="sec-head">
         <p class="eyebrow" id="stay-eyebrow" data-i18n="stay_eyebrow">Where to stay</p>
         <h2 class="h2"><span data-i18n="stay_title_a">Rooms by the</span> <em data-i18n="stay_title_b">sea.</em></h2>
-        <p class="stay-sub" data-i18n="stay_sub">A small block of rooms is held at each — mention Claire &amp; Thomas when you book. Sample listings for this demo.</p>
+        <p class="stay-sub" data-i18n="stay_sub">A small block of rooms is held at each — mention Claire &amp; Thomas when you book.</p>
       </header>
 
       <ol class="stay-list">
         <li class="stay-item">
           <span class="stay-num" aria-hidden="true">01</span>
           <div class="stay-body">
-            <p class="badge" data-i18n="stay_badge">Sample listing · Demo</p>
             <h3 class="stay-name" data-i18n="stay_h1_name">The Cypress &amp; Salt Inn</h3>
-            <p class="stay-meta" data-i18n="stay_h1_meta">A 4-minute walk from the conservatory · from $385 / night · sample</p>
+            <p class="stay-meta" data-i18n="stay_h1_meta">A 4-minute walk from the conservatory · from $385 / night</p>
             <p class="stay-note" data-i18n="stay_h1_note">A twelve-room cottage inn wrapped in cypress and wild jasmine, with a breakfast terrace facing the water.</p>
             <a class="stay-link" href="https://www.google.com/maps/search/?api=1&amp;query=Carmel-by-the-Sea%2C+CA+93921" target="_blank" rel="noopener noreferrer"><span data-i18n="stay_h1_btn">View on map</span> ↗</a>
           </div>
@@ -1045,9 +1068,8 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
         <li class="stay-item">
           <span class="stay-num" aria-hidden="true">02</span>
           <div class="stay-body">
-            <p class="badge" data-i18n="stay_badge">Sample listing · Demo</p>
             <h3 class="stay-name" data-i18n="stay_h2_name">Villa Marigold, Carmel</h3>
-            <p class="stay-meta" data-i18n="stay_h2_meta">A 6-minute drive · from $420 / night · sample</p>
+            <p class="stay-meta" data-i18n="stay_h2_meta">A 6-minute drive · from $420 / night</p>
             <p class="stay-note" data-i18n="stay_h2_note">A quiet garden villa of seven suites, with a library lounge and a fireside cellar for a slow morning after the dancing.</p>
             <a class="stay-link" href="https://www.google.com/maps/search/?api=1&amp;query=Carmel-by-the-Sea%2C+CA+93921" target="_blank" rel="noopener noreferrer"><span data-i18n="stay_h2_btn">View on map</span> ↗</a>
           </div>
@@ -1064,7 +1086,6 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
 
       <figure class="faq-figure">
         <img src="images/envelope-liner-flatlay.jpg" alt="An open cream gatefold card edged with Chantilly lace and tied with a champagne satin bow, a pearl cameo brooch at its centre and a white wax seal beside it" data-i18n-alt="img_alt_flatlay" width="1100" height="825" loading="lazy">
-        <figcaption data-i18n="faq_fig_cap">Ivory Chantilly — the gatefold, the cameo and the wax seal</figcaption>
       </figure>
 
       <div class="faq-list">
@@ -1101,8 +1122,6 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
 
       <div class="reply-card reveal">
         <img class="reply-seal dec" src="images/wax-seal-white-lily.png" alt="" aria-hidden="true" width="552" height="560" loading="lazy">
-
-        <p class="demo-pill"><span class="dot" aria-hidden="true"></span><span data-i18n="rsvp_demo">Demo mode — nothing is sent to a server.</span></p>
 
         <form class="rsvp-form" id="rsvp-form" novalidate>
           <div class="field">
@@ -1157,43 +1176,9 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
           <h3 class="thanks-title" id="thanks-title"></h3>
           <p class="thanks-msg" id="thanks-msg"></p>
           <p class="thanks-sum" id="thanks-sum"></p>
-          <p class="thanks-demo" data-i18n="thanks_demo">Demo only — no data was sent.</p>
           <div><button type="button" class="link-btn" id="thanks-edit" data-i18n="btn_edit">Edit response</button></div>
         </div>
       </div>
-    </section>
-
-    <!-- ───────── THE SIGNATURE COLLECTIONS (N° 01 LIVE DEMO) ───────── -->
-    <section class="section collections reveal" id="collections" aria-labelledby="col-eyebrow">
-      <header class="sec-head">
-        <p class="eyebrow" id="col-eyebrow" data-i18n="col_eyebrow">The Signature Collections</p>
-        <h2 class="h2" data-i18n="col_title">Four house moods.</h2>
-        <p class="col-note" data-i18n="col_note">Every collection is a complete invitation suite — six languages, RSVP, calendar and the face-safe photo system. N° 01 Ivory Chantilly is live in this demo.</p>
-      </header>
-
-      <ul class="col-grid">
-        <li class="col-item is-live">
-          <span class="col-sw" aria-hidden="true"><i style="background:#FBF9F4"></i><i style="background:#EDE6DA"></i><i style="background:#C9AE82"></i></span>
-          <span class="col-no">N° 01</span>
-          <span class="col-name">Ivory Chantilly</span>
-          <span class="col-live" data-i18n="col_live">Live demo</span>
-        </li>
-        <li class="col-item">
-          <span class="col-sw" aria-hidden="true"><i style="background:#FAF8F4"></i><i style="background:#7E9388"></i><i style="background:#495E54"></i></span>
-          <span class="col-no">N° 03</span>
-          <span class="col-name">Sage Garden</span>
-        </li>
-        <li class="col-item">
-          <span class="col-sw" aria-hidden="true"><i style="background:#FBF4F1"></i><i style="background:#E6C4BC"></i><i style="background:#C9AE82"></i></span>
-          <span class="col-no">N° 02</span>
-          <span class="col-name">Blush Pearl</span>
-        </li>
-        <li class="col-item">
-          <span class="col-sw" aria-hidden="true"><i style="background:#F2F5F8"></i><i style="background:#A9BDD0"></i><i style="background:#6E869C"></i></span>
-          <span class="col-no">N° 04</span>
-          <span class="col-name">Dusty Blue Lace</span>
-        </li>
-      </ul>
     </section>
 
   </main>
@@ -1204,27 +1189,10 @@ html[lang="ko"] .footer-mail a,html[lang="ja"] .footer-mail a,html[lang="zh-Hans
     <p class="foot-mono">Claire <i>&amp;</i> Thomas</p>
     <p class="footer-date" data-i18n="hero_date">Saturday · September 18, 2027</p>
     <div class="footer-rule" aria-hidden="true"></div>
-
-    <button type="button" class="footer-replay" id="replay"><span class="arr" aria-hidden="true">↺</span><span data-i18n="footer_replay">Replay the gatefold</span></button>
-
-    <div class="tone-wrap">
-      <span class="tone-label" id="tone-label" data-i18n="tone_label">Photo tone</span>
-      <div class="tone" id="tone" role="group" aria-labelledby="tone-label">
-        <button type="button" class="tone-btn is-active" data-tone="natural" aria-pressed="true" data-i18n="tone_natural">Natural</button>
-        <button type="button" class="tone-btn" data-tone="warm" aria-pressed="false" data-i18n="tone_warm">Editorial Warm</button>
-        <button type="button" class="tone-btn" data-tone="bw" aria-pressed="false" data-i18n="tone_bw">Classic B&amp;W</button>
-      </div>
-      <p class="tone-note" data-i18n="tone_note">Every couple photo is graded the same gentle, skin-safe way. Pick the finish that suits your photos.</p>
-    </div>
-
-    <p class="footer-credit" data-i18n="footer_credit">Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com</p>
-    <p class="footer-demo" data-i18n="footer_demo">Demo invitation · Claire &amp; Thomas are fictional · Venue, address and hotels are samples.</p>
     <p class="footer-mail"><a href="mailto:thefinerustic@gmail.com" data-i18n="footer_inquiries">Inquiries</a></p>
-    <a class="footer-top" href="#top" data-i18n="footer_top">Back to top</a>
   </footer>
 </div>
 
-<div class="demo-wm" aria-hidden="true">The Fine Rustic · Demo</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
@@ -1285,502 +1253,14 @@ var CONFIG = {
   'use strict';
 
   /* ─────────────── Six-language dictionary ─────────────── */
+
   var I18N = {
-    en: {
-      doc_title: 'Claire & Thomas · September 18, 2027 — Digital Wedding Invitation · The Fine Rustic',
-      gf_overline: 'The Fine Rustic · Weddings', gf_collection: 'Invitation N° 01 — Ivory Chantilly',
-      gf_clasp_aria: 'Unfasten the pearl cameo clasp and open the gatefold', gf_hint: 'Tap the pearl clasp to open',
-      gf_open_btn: 'Open the invitation', gf_skip: 'Skip intro', lang_aria: 'Choose language', nav_rsvp: 'RSVP',
-      hero_families: 'Together with their families', hero_collection: 'N° 01 · Ivory Chantilly',
-      hero_invite: 'are delighted to invite you', hero_name_a: 'Claire', hero_name_b: 'Thomas',
-      hero_date: 'Saturday · September 18, 2027', hero_place: 'The Glass Conservatory · Carmel-by-the-Sea, California', hero_scroll: 'Scroll',
-      img_alt_arch: 'A pen-and-ink illustration of a grand Victorian glass conservatory with a domed roof, arched glass windows and white lilies in the garden',
-      img_alt_booth: 'Black-and-white photo booth strip of three frames: a couple laughing, kissing a cheek and touching foreheads',
-      img_alt_interior: 'Pen-and-ink drawing of the glass conservatory interior set for a wedding dinner, with a long candlelit table beneath the glass dome',
-      img_alt_flatlay: 'An open cream gatefold card edged with Chantilly lace and tied with a champagne satin bow, a pearl cameo brooch at its centre and a white wax seal beside it',
-      cd_eyebrow: 'Until we say “I do”', cd_days: 'Days', cd_hours: 'Hours', cd_min: 'Minutes', cd_sec: 'Seconds',
-      cd_today: 'Today is the day — we’re getting married!', cd_date: '18 · 09 · 2027 — four o’clock in the afternoon',
-      inv_eyebrow: 'The Invitation', inv_lead: 'Together with their families',
-      inv_name_a: 'Claire Marie Laurent', inv_name_b: 'Thomas Edward Whitaker', inv_and: 'and',
-      inv_body: 'request the pleasure of your company at the celebration of their marriage',
-      inv_date: 'Saturday, the eighteenth of September · two thousand and twenty-seven',
-      inv_time: 'at four o’clock in the afternoon', inv_place: 'The Glass Conservatory · Carmel-by-the-Sea, California',
-      inv_note: 'From a borrowed umbrella on a rainy bookshop doorstep to this evening among the lilies — we cannot wait to begin the rest of our story with you beside us.',
-      inv_sign: 'With love, Claire & Thomas',
-      story_eyebrow: 'Our story', story_title_a: 'It began between the shelves of a', story_title_b: 'little bookshop.',
-      story_p: 'Carmel, autumn 2020. Claire reached for the last copy of a poetry collection; Thomas reached for the same one. Two coffees later, neither of them had finished arguing about the ending — and neither wanted to. Six years, three seaside apartments and one very spoiled spaniel on, he asked her under the glass dome, just before the lilies bloomed.',
-      story_caption: 'Photo booth, Carmel — summer 2026',
-      ms1_title: 'The last copy', ms1_line: 'Autumn 2020 — one bookshop, two hands on the same book.',
-      ms2_title: 'Sundays by the sea', ms2_line: 'Every year since: coffee at the same window, walks along Scenic Road.',
-      ms3_title: 'She said yes', ms3_line: 'Spring 2026 — beneath the glass dome, surrounded by white lilies.',
-      venue_eyebrow: 'The venue', venue_title_a: 'The', venue_title_b: 'Glass Conservatory',
-      venue_sub: 'A Victorian glasshouse by the sea — iron, glass and white lilies, with the California light pouring through the dome.',
-      venue_badge: 'Sample venue · Demo', venue_name: 'The Glass Conservatory',
-      venue_addr: 'Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921 — sample address',
-      venue_note: 'This is a demo venue. In your real invitation, this links to your venue’s address and an interactive map.',
-      venue_btn: 'Open in Google Maps', venue_fig_cap: 'The Glass Conservatory, set for dinner — pen-and-ink plate',
-      day_eyebrow: 'The day', day_title_a: 'Saturday,', day_title_b: 'the eighteenth.', menu_kicker: 'Order of the Day',
-      t1_time: '4:00 PM', t1_title: 'Ceremony', t1_desc: 'Beneath the glass dome',
-      t2_time: '5:00 PM', t2_title: 'Champagne & canapés', t2_desc: 'The conservatory terrace',
-      t3_time: '6:30 PM', t3_title: 'Dinner by candlelight', t3_desc: 'Long tables among the lilies',
-      t4_time: '8:30 PM', t4_title: 'Dancing', t4_desc: 'Until the last song',
-      cal_btn: 'Add to calendar', cal_toast: 'Calendar file saved (.ics)', cal_title: 'Claire & Thomas — Wedding',
-      cal_location: 'The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921',
-      cal_desc: 'Ceremony 4:00 PM · Champagne & canapés · Dinner · Dancing. Black tie in ivory, champagne and espresso. The Fine Rustic demo invitation.',
-      dress_eyebrow: 'Dress code', dress_title_a: 'Black Tie in', dress_title_b: 'Ivory & Champagne',
-      dress_desc: 'Formal evening attire in ivory, pearl, champagne and espresso. Kindly leave pure white to the bride. The terrace and garden path are paved — heels or elegant flats both work.',
-      dress_note: 'Soft neutrals are welcome — a little lily sage is lovely too.',
-      sw_iname: 'Ivory Chantilly', sw_pearl: 'Antique Pearl', sw_champ: 'Warm Champagne', sw_esp: 'Espresso Charcoal', sw_sage: 'Lily Sage',
-      stay_eyebrow: 'Where to stay', stay_title_a: 'Rooms by the', stay_title_b: 'sea.',
-      stay_sub: 'A small block of rooms is held at each — mention Claire & Thomas when you book. Sample listings for this demo.',
-      stay_badge: 'Sample listing · Demo',
-      stay_h1_name: 'The Cypress & Salt Inn', stay_h1_meta: 'A 4-minute walk from the conservatory · from $385 / night · sample',
-      stay_h1_note: 'A twelve-room cottage inn wrapped in cypress and wild jasmine, with a breakfast terrace facing the water.', stay_h1_btn: 'View on map',
-      stay_h2_name: 'Villa Marigold, Carmel', stay_h2_meta: 'A 6-minute drive · from $420 / night · sample',
-      stay_h2_note: 'A quiet garden villa of seven suites, with a library lounge and a fireside cellar for a slow morning after the dancing.', stay_h2_btn: 'View on map',
-      faq_eyebrow: 'Good to know', faq_title: 'Questions', faq_fig_cap: 'Ivory Chantilly — the gatefold, the cameo and the wax seal',
-      q1: 'Can I bring a plus-one?', a1: 'Your invitation reserves seats for the names on your envelope. If you would like to bring a guest, write to us and we will do our best.',
-      q2: 'What should I wear?', a2: 'Black tie in ivory, pearl, champagne and espresso tones. Kindly leave pure white to the bride; heels or elegant flats both suit the conservatory.',
-      q3: 'Are children invited?', a3: 'We adore your little ones, but this will be an adults-only evening, apart from immediate family.',
-      q4: 'Where do I park?', a4: 'Complimentary valet is available at the conservatory gate from 3:15 PM, and the garden path to the dome is level and short.',
-      q5: 'Can I change my RSVP later?', a5: 'Of course. Reply again from this same link before August 18, 2027 and we will update your seat.',
-      rsvp_eyebrow: 'RSVP', rsvp_title: 'Will you join us?', rsvp_sub: 'Kindly reply by August 18, 2027.',
-      rsvp_demo: 'Demo mode — nothing is sent to a server.',
-      lbl_name: 'Full name', ph_name: 'Your name', lbl_attend: 'Will you attend?',
-      att_yes: 'Joyfully accepts', att_no: 'Regretfully declines', lbl_guests: 'Guests, including you', lbl_meal: 'Menu preference',
-      meal_1: 'Cider-braised chicken', meal_2: 'Herb-crusted salmon', meal_3: 'Conservatory risotto (vegetarian)', meal_4: 'Vegan',
-      lbl_song: 'A song that will get you dancing (optional)', ph_song: 'Artist — Song',
-      lbl_message: 'A note for the couple (optional)', ph_message: 'Send your love…',
-      btn_submit: 'Send RSVP', err_name: 'Please share your name.', err_attend: 'Please let us know if you can come.',
-      thanks_title: 'Thank you, {name}!', thanks_yes: 'We can’t wait to celebrate with you.', thanks_no: 'We’ll miss you — thank you for telling us.',
-      thanks_demo: 'Demo only — no data was sent.', btn_edit: 'Edit response', party: 'Party of {n}', toast_rsvp: 'RSVP saved (demo)',
-      aria_minus: 'Remove a guest', aria_plus: 'Add a guest',
-      col_eyebrow: 'The Signature Collections', col_title: 'Four house moods.',
-      col_note: 'Every collection is a complete invitation suite — six languages, RSVP, calendar and the face-safe photo system. N° 01 Ivory Chantilly is live in this demo.',
-      col_live: 'Live demo',
-      tone_label: 'Photo tone', tone_natural: 'Natural', tone_warm: 'Editorial Warm', tone_bw: 'Classic B&W',
-      tone_note: 'Every couple photo is graded the same gentle, skin-safe way. Pick the finish that suits your photos.',
-      footer_replay: 'Replay the gatefold', footer_demo: 'Demo invitation · Claire & Thomas are fictional · Venue, address and hotels are samples.',
-      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: 'Inquiries', footer_top: 'Back to top',
-      reveal_eyebrow: 'Reserved for you', reveal_title_a: 'A Date Held Beneath', reveal_title_b: 'Pearl & Gold',
-      reveal_hint: 'Trace the pearl leaf to find our day', reveal_skip: 'Lift gently to view',
-      reveal_revealed: 'Pressed softly into memory — we await you.',
-      scratch_aria: 'A pearl-gilded scalloped medallion with a lace filigree edge — trace it with your finger to reveal the wedding date',
-      cal_keep: 'Keep This Date', cal_menu_aria: 'Choose your calendar',
-      cal_google: 'Google Calendar', cal_apple: 'Apple Calendar (.ics)', cal_yahoo: 'Yahoo Calendar', cal_outlook: 'Outlook (.ics)'
-    },
-    kr: {
-      doc_title: '클레어 & 토마스 · 2027년 9월 18일 — 디지털 웨딩 초대장 · The Fine Rustic',
-      gf_overline: 'The Fine Rustic · Weddings', gf_collection: '초대장 N° 01 — Ivory Chantilly',
-      gf_clasp_aria: '진주 카메오 잠금을 풀어 초대장 열기', gf_hint: '진주 클래스프를 눌러 열어 보세요',
-      gf_open_btn: '초대장 열기', gf_skip: '인트로 건너뛰기', lang_aria: '언어 선택', nav_rsvp: '참석 여부',
-      hero_families: '두 사람의 가족이 함께', hero_collection: 'N° 01 · Ivory Chantilly',
-      hero_invite: '여러분을 정중히 모십니다', hero_name_a: 'Claire', hero_name_b: 'Thomas',
-      hero_date: '2027년 9월 18일 토요일', hero_place: '더 글래스 컨서버토리 · 캘리포니아 카멜바이더시', hero_scroll: '아래로',
-      img_alt_arch: '둥근 유리 돔과 아치형 창, 정원의 흰 백합이 어우러진 빅토리아 시대 유리 온실의 펜화 일러스트',
-      img_alt_booth: '웃음짓고, 뺨에 입을 맞추고, 이마를 맞대는 두 사람이 담긴 흑백 포토부스 세 칸',
-      img_alt_interior: '유리 돔 아래 긴 촛불 식탁이 차려진 유리 온실 내부의 펜화',
-      img_alt_flatlay: '샹티이 레이스로 가장자리를 두르고 샴페인 새틴 리본을 묶은 펼친 크림색 게이트폴드 카드, 가운데 진주 카메오 브로치와 옆의 화이트 왁스실',
-      cd_eyebrow: '우리가 서약하는 날까지', cd_days: '일', cd_hours: '시간', cd_min: '분', cd_sec: '초',
-      cd_today: '오늘이 그날입니다 — 우리 결혼해요!', cd_date: '18 · 09 · 2027 — 오후 네 시',
-      inv_eyebrow: '초대의 글', inv_lead: '두 사람의 가족이 함께',
-      inv_name_a: 'Claire Marie Laurent', inv_name_b: 'Thomas Edward Whitaker', inv_and: '그리고',
-      inv_body: '두 사람의 혼인을 축하하는 자리에 여러분을 정중히 모시고자 합니다',
-      inv_date: '2027년 9월 18일 토요일', inv_time: '오후 네 시', inv_place: '더 글래스 컨서버토리 · 캘리포니아 카멜바이더시',
-      inv_note: '비 오던 서점 문 앞에서 빌려준 우산 하나로 시작해, 백합 사이의 이 저녁에 이르기까지 — 남은 이야기를 여러분과 함께 시작할 수 있기를 기다립니다.',
-      inv_sign: '사랑을 담아, Claire & Thomas',
-      story_eyebrow: '우리 이야기', story_title_a: '작은 서점의 책장 사이에서', story_title_b: '시작됐어요.',
-      story_p: '2020년 가을, 카멜. 클레어와 토마스는 시집 한 권의 마지막 한 부를 동시에 손에 쥐었어요. 커피 두 잔을 마시는 동안에도 결말을 두고 다툼은 끝나지 않았고, 어느 쪽도 끝내고 싶지 않았죠. 6년, 바다를 마주한 세 번의 집, 버릇없이 사랑받는 스패니얼 한 마리를 지나 — 백합이 피기 직전, 토마스는 유리 돔 아래에서 청혼했습니다.',
-      story_caption: '포토부스, 카멜 — 2026년 여름',
-      ms1_title: '마지막 한 부', ms1_line: '2020년 가을 — 같은 책을 동시에 집어 든 두 사람.',
-      ms2_title: '바다 곁의 일요일', ms2_line: '그 후 매년, 같은 창가의 커피와 시닉 로드의 산책.',
-      ms3_title: '그리고, 프로포즈', ms3_line: '2026년 봄 — 흰 백합이 둘러선 유리 돔 아래에서.',
-      venue_eyebrow: '오시는 길', venue_title_a: '더', venue_title_b: '글래스 컨서버토리',
-      venue_sub: '바다 곁의 빅토리아 유리 온실 — 철과 유리, 그리고 흰 백합 사이로 캘리포니아의 햇살이 쏟아집니다.',
-      venue_badge: '샘플 장소 · 데모', venue_name: 'The Glass Conservatory',
-      venue_addr: '오션 애비뉴 & 시닉 로드, 카멜바이더시, CA 93921 — 샘플 주소',
-      venue_note: '데모용 가상 장소입니다. 실제 청첩장에는 실제 예식장 주소와 길찾기 지도가 연결됩니다.',
-      venue_btn: '구글 지도에서 열기', venue_fig_cap: '저녁 식탁을 차린 글래스 컨서버토리 — 펜화',
-      day_eyebrow: '예식 안내', day_title_a: '9월 18일,', day_title_b: '토요일.', menu_kicker: '오늘의 순서',
-      t1_time: '오후 4:00', t1_title: '예식', t1_desc: '유리 돔 아래에서',
-      t2_time: '오후 5:00', t2_title: '샴페인 & 카나페', t2_desc: '컨서버토리 테라스',
-      t3_time: '오후 6:30', t3_title: '촛불 저녁 식사', t3_desc: '백합 사이의 긴 식탁',
-      t4_time: '오후 8:30', t4_title: '댄스 파티', t4_desc: '마지막 곡까지',
-      cal_btn: '캘린더에 저장', cal_toast: '캘린더 파일이 저장되었습니다 (.ics)', cal_title: 'Claire & Thomas 결혼식',
-      cal_location: 'The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921',
-      cal_desc: '예식 오후 4시 · 샴페인 & 카나페 · 저녁 식사 · 댄스 파티. 블랙 타이, 아이보리·샴페인·에스프레소. The Fine Rustic 데모 초대장.',
-      dress_eyebrow: '드레스 코드', dress_title_a: '블랙 타이,', dress_title_b: '아이보리 & 샴페인',
-      dress_desc: '아이보리, 펄, 샴페인, 에스프레소 톤의 정장 예복으로 부탁드려요. 순백은 신부의 몫으로 남겨 주세요. 테라스와 정원 산책로는 포장되어 있어 하이힐도 플랫도 편안합니다.',
-      dress_note: '부드러운 뉴트럴 톤도 환영해요 — 백합빛 세이지 한 점이면 더 좋아요.',
-      sw_iname: '아이보리 샹티이', sw_pearl: '앤티크 펄', sw_champ: '웜 샴페인', sw_esp: '에스프레소 차콜', sw_sage: '릴리 세이지',
-      stay_eyebrow: '숙소 안내', stay_title_a: '바다 곁의', stay_title_b: '방.',
-      stay_sub: '두 곳 모두 소량의 객실을 잡아 두었어요 — 예약 시 Claire & Thomas 이름을 말씀해 주세요. 데모용 샘플 숙소입니다.',
-      stay_badge: '샘플 숙소 · 데모',
-      stay_h1_name: 'The Cypress & Salt Inn', stay_h1_meta: '컨서버토리에서 도보 4분 · 1박 $385부터 · 샘플',
-      stay_h1_note: '사이프러스와 자스민에 둘러싸인 12실 코티지 여관. 바다를 마주한 테라스에서 아침을 즐길 수 있어요.', stay_h1_btn: '지도에서 보기',
-      stay_h2_name: 'Villa Marigold, Carmel', stay_h2_meta: '차로 6분 · 1박 $420부터 · 샘플',
-      stay_h2_note: '스위트 7실의 조용한 정원 빌라. 서재 라운지와 벽난로가 있는 셀러에서 여유로운 아침을 보내세요.', stay_h2_btn: '지도에서 보기',
-      faq_eyebrow: '알아 두실 것', faq_title: '자주 묻는 질문', faq_fig_cap: '아이보리 샹티이 — 게이트폴드와 카메오, 왁스실',
-      q1: '동반인을 데려가도 되나요?', a1: '초대장에는 봉투에 적힌 성함만큼 좌석이 마련되어 있어요. 동반인과 오시고 싶으시면 편하게 연락 주세요. 최대한 배려해 드릴게요.',
-      q2: '어떤 옷을 입어야 하나요?', a2: '아이보리, 펄, 샴페인, 에스프레소 톤의 블랙 타이입니다. 순백은 신부의 몫으로 남겨 주세요. 유리 온실에는 하이힐도 플랫도 잘 어울려요.',
-      q3: '아이도 함께 와도 되나요?', a3: '아이들을 아주 사랑하지만, 이번 저녁은 직계 가족을 제외하고 성인만을 위한 자리입니다.',
-      q4: '주차는 어떻게 하나요?', a4: '오후 3시 15분부터 컨서버토리 정문에서 무료 발렛 주차를 이용하실 수 있어요. 돔까지 이어지는 정원 산책로는 짧고 평탄합니다.',
-      q5: '참석 여부를 나중에 바꿀 수 있나요?', a5: '물론이에요. 2027년 8월 18일 전까지 같은 링크로 다시 답변해 주시면 좌석을 업데이트해 드릴게요.',
-      rsvp_eyebrow: '참석 여부', rsvp_title: '함께해 주실 건가요?', rsvp_sub: '2027년 8월 18일까지 답변 부탁드려요.',
-      rsvp_demo: '데모 모드 — 서버로 전송되지 않습니다.',
-      lbl_name: '성함', ph_name: '성함을 적어 주세요', lbl_attend: '참석하시나요?',
-      att_yes: '기쁘게 참석합니다', att_no: '아쉽지만 불참합니다', lbl_guests: '함께 오시는 인원 (본인 포함)', lbl_meal: '식사 선택',
-      meal_1: '사과주 조림 치킨', meal_2: '허브 크러스트 연어', meal_3: '컨서버토리 리조토 (채식)', meal_4: '비건',
-      lbl_song: '신나게 춤출 노래 한 곡 (선택)', ph_song: '가수 — 곡명',
-      lbl_message: '신랑 신부에게 한마디 (선택)', ph_message: '축하의 한마디를 남겨 주세요…',
-      btn_submit: '답변 보내기', err_name: '성함을 적어 주세요.', err_attend: '참석 여부를 선택해 주세요.',
-      thanks_title: '{name}님, 감사합니다!', thanks_yes: '함께 축하할 그날이 기다려져요.', thanks_no: '아쉽지만, 알려 주셔서 고마워요.',
-      thanks_demo: '데모 전용 — 어떤 정보도 전송되지 않았어요.', btn_edit: '답변 수정하기', party: '일행 {n}명', toast_rsvp: '답변이 저장되었습니다 (데모)',
-      aria_minus: '인원 줄이기', aria_plus: '인원 늘리기',
-      col_eyebrow: '시그니처 컬렉션', col_title: '네 가지 하우스 무드.',
-      col_note: '모든 컬렉션은 6개 국어, RSVP, 캘린더, 피부톤 보존 포토 시스템을 갖춘 완성형 초대장이에요. 지금은 N° 01 Ivory Chantilly가 라이브 데모로 열려 있습니다.',
-      col_live: '라이브 데모',
-      tone_label: '사진 톤', tone_natural: '내추럴', tone_warm: '에디토리얼 웜', tone_bw: '클래식 흑백',
-      tone_note: '모든 커플 사진에는 피부톤을 해치지 않는 같은 방식의 그레이딩을 적용했어요. 사진에 어울리는 톤을 골라 보세요.',
-      footer_replay: '게이트폴드 다시 열기', footer_demo: '데모 초대장 · Claire & Thomas는 가상 인물 · 장소·주소·숙소는 샘플입니다.',
-      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: '문의', footer_top: '맨 위로',
-      reveal_eyebrow: '오직 여러분을 위해', reveal_title_a: '진주와 금빛 아래', reveal_title_b: '감춰진 날',
-      reveal_hint: '진주빛 금박을 따라 두 사람의 날을 열어 주세요', reveal_skip: '살며시 들어 올려 보기',
-      reveal_revealed: '마음에 조용히 새긴 날 — 그날 뵙기를 기다립니다.',
-      scratch_aria: '레이스 필리그리 테두리의 진주빛 타원 메달리온 — 손가락으로 문질러 결혼 날짜를 확인하세요',
-      cal_keep: '이 날을 간직하기', cal_menu_aria: '캘린더 선택',
-      cal_google: '구글 캘린더', cal_apple: '애플 캘린더 (.ics)', cal_yahoo: '야후 캘린더', cal_outlook: '아웃룩 (.ics)'
-    },
-    es: {
-      doc_title: 'Claire y Thomas · 18 de septiembre de 2027 — Invitación de boda digital · The Fine Rustic',
-      gf_overline: 'The Fine Rustic · Weddings', gf_collection: 'Invitación N° 01 — Ivory Chantilly',
-      gf_clasp_aria: 'Desabrochar el broche de camafeo de perla y abrir la tarjeta', gf_hint: 'Toca el broche de perla para abrir',
-      gf_open_btn: 'Abrir la invitación', gf_skip: 'Saltar introducción', lang_aria: 'Elegir idioma', nav_rsvp: 'Confirmar',
-      hero_families: 'Junto a sus familias', hero_collection: 'N° 01 · Ivory Chantilly',
-      hero_invite: 'tienen el honor de invitarte', hero_name_a: 'Claire', hero_name_b: 'Thomas',
-      hero_date: 'Sábado · 18 de septiembre de 2027', hero_place: 'The Glass Conservatory · Carmel-by-the-Sea, California', hero_scroll: 'Desliza',
-      img_alt_arch: 'Ilustración a pluma de un gran invernadero victoriano de cristal con cúpula, ventanales en arco y lirios blancos en el jardín',
-      img_alt_booth: 'Tira de fotomatón en blanco y negro con tres fotos: una pareja riendo, besándose en la mejilla y tocando sus frentes',
-      img_alt_interior: 'Dibujo a pluma del interior del invernadero de cristal preparado para una cena de boda, con una larga mesa a la luz de las velas bajo la cúpula',
-      img_alt_flatlay: 'Tarjeta gatefold crema abierta con bordes de encaje Chantilly y lazo de satén champán, un broche de camafeo de perla en el centro y un sello de cera blanco al lado',
-      cd_eyebrow: 'Hasta el sí, quiero', cd_days: 'Días', cd_hours: 'Horas', cd_min: 'Minutos', cd_sec: 'Segundos',
-      cd_today: '¡Hoy es el día — nos casamos!', cd_date: '18 · 09 · 2027 — a las cuatro de la tarde',
-      inv_eyebrow: 'La invitación', inv_lead: 'Junto a sus familias',
-      inv_name_a: 'Claire Marie Laurent', inv_name_b: 'Thomas Edward Whitaker', inv_and: 'y',
-      inv_body: 'se complacen en invitarle a la celebración de su matrimonio',
-      inv_date: 'Sábado, 18 de septiembre · dos mil veintisiete', inv_time: 'a las cuatro de la tarde',
-      inv_place: 'The Glass Conservatory · Carmel-by-the-Sea, California',
-      inv_note: 'De un paraguas prestado en la puerta de una librería a esta noche entre los lirios: no podemos esperar para comenzar el resto de nuestra historia a tu lado.',
-      inv_sign: 'Con amor, Claire y Thomas',
-      story_eyebrow: 'Nuestra historia', story_title_a: 'Comenzó entre los estantes de una', story_title_b: 'pequeña librería.',
-      story_p: 'Carmel, otoño de 2020. Claire buscó el último ejemplar de un libro de poesía; Thomas buscó el mismo. Dos cafés después, ninguno había terminado de discutir sobre el final — y ninguno quería. Seis años, tres apartamentos frente al mar y un spaniel muy consentido después, él se arrodilló bajo la cúpula de cristal, justo antes de que florecieran los lirios.',
-      story_caption: 'Fotomatón, Carmel — verano de 2026',
-      ms1_title: 'El último ejemplar', ms1_line: 'Otoño de 2020 — una librería, dos manos sobre el mismo libro.',
-      ms2_title: 'Domingos junto al mar', ms2_line: 'Cada año desde entonces: café en la misma ventana, paseos por Scenic Road.',
-      ms3_title: 'Ella dijo sí', ms3_line: 'Primavera de 2026 — bajo la cúpula de cristal, entre lirios blancos.',
-      venue_eyebrow: 'El lugar', venue_title_a: 'The', venue_title_b: 'Glass Conservatory',
-      venue_sub: 'Un invernadero victoriano junto al mar — hierro, cristal y lirios blancos, con la luz de California entrando por la cúpula.',
-      venue_badge: 'Lugar de ejemplo · Demostración', venue_name: 'The Glass Conservatory',
-      venue_addr: 'Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921 — dirección de ejemplo',
-      venue_note: 'Este es un lugar de ejemplo. En tu invitación real, este enlace llevará a la dirección de tu lugar y a un mapa interactivo.',
-      venue_btn: 'Abrir en Google Maps', venue_fig_cap: 'The Glass Conservatory, dispuesto para la cena — lámina a pluma',
-      day_eyebrow: 'El gran día', day_title_a: 'Sábado,', day_title_b: '18 de septiembre.', menu_kicker: 'Orden del día',
-      t1_time: '4:00 PM', t1_title: 'Ceremonia', t1_desc: 'Bajo la cúpula de cristal',
-      t2_time: '5:00 PM', t2_title: 'Champán y aperitivos', t2_desc: 'La terraza del invernadero',
-      t3_time: '6:30 PM', t3_title: 'Cena a la luz de las velas', t3_desc: 'Mesas largas entre los lirios',
-      t4_time: '8:30 PM', t4_title: 'Baile', t4_desc: 'Hasta la última canción',
-      cal_btn: 'Añadir al calendario', cal_toast: 'Archivo de calendario guardado (.ics)', cal_title: 'Claire y Thomas — Boda',
-      cal_location: 'The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921',
-      cal_desc: 'Ceremonia 4:00 PM · Champán y aperitivos · Cena · Baile. Etiqueta formal en marfil, champán y espresso. Invitación de demostración de The Fine Rustic.',
-      dress_eyebrow: 'Código de vestimenta', dress_title_a: 'Etiqueta formal en', dress_title_b: 'marfil y champán',
-      dress_desc: 'Traje formal de noche en marfil, perla, champán y espresso. Reserva el blanco puro para la novia. La terraza y el camino del jardín están pavimentados: tacones o pisos elegantes, ambos funcionan.',
-      dress_note: 'Los tonos neutros suaves son bienvenidos — un toque de salvia lirio queda precioso.',
-      sw_iname: 'Marfil Chantilly', sw_pearl: 'Perla Antigua', sw_champ: 'Champán Cálido', sw_esp: 'Carbón Espresso', sw_sage: 'Salvia Lirio',
-      stay_eyebrow: 'Dónde alojarse', stay_title_a: 'Habitaciones junto al', stay_title_b: 'mar.',
-      stay_sub: 'Hemos reservado un pequeño bloque de habitaciones en cada uno — menciona a Claire y Thomas al reservar. Alojamientos de ejemplo para esta demostración.',
-      stay_badge: 'Alojamiento de ejemplo · Demostración',
-      stay_h1_name: 'The Cypress & Salt Inn', stay_h1_meta: 'A 4 minutos a pie del invernadero · desde $385 / noche · ejemplo',
-      stay_h1_note: 'Una posada de doce habitaciones entre cipreses y jazmín silvestre, con una terraza para el desayuno frente al mar.', stay_h1_btn: 'Ver en el mapa',
-      stay_h2_name: 'Villa Marigold, Carmel', stay_h2_meta: 'A 6 minutos en coche · desde $420 / noche · ejemplo',
-      stay_h2_note: 'Una villa tranquila de siete suites con salón-biblioteca y bodega con chimenea para una mañana tranquila después del baile.', stay_h2_btn: 'Ver en el mapa',
-      faq_eyebrow: 'Conviene saber', faq_title: 'Preguntas', faq_fig_cap: 'Ivory Chantilly — la tarjeta gatefold, el camafeo y el sello de cera',
-      q1: '¿Puedo llevar acompañante?', a1: 'Tu invitación reserva asientos para los nombres de tu sobre. Si deseas venir con alguien, escríbenos y haremos lo posible.',
-      q2: '¿Qué debo llevar puesto?', a2: 'Etiqueta formal en tonos marfil, perla, champán y espresso. Reserva el blanco puro para la novia; tacones o pisos elegantes van bien con el invernadero.',
-      q3: '¿Están invitados los niños?', a3: 'Adoramos a los más pequeños, pero esta será una velada solo para adultos, salvo familia directa.',
-      q4: '¿Dónde puedo aparcar?', a4: 'Hay servicio de aparcacoches gratuito en la puerta del invernadero desde las 3:15 PM, y el camino del jardín hasta la cúpula es corto y llano.',
-      q5: '¿Puedo cambiar mi respuesta más tarde?', a5: 'Por supuesto. Vuelve a responder desde este mismo enlace antes del 18 de agosto de 2027 y actualizaremos tu asiento.',
-      rsvp_eyebrow: 'Confirmación', rsvp_title: '¿Nos acompañarás?', rsvp_sub: 'Confirma antes del 18 de agosto de 2027.',
-      rsvp_demo: 'Modo demostración — nada se envía a un servidor.',
-      lbl_name: 'Nombre completo', ph_name: 'Tu nombre', lbl_attend: '¿Asistirás?',
-      att_yes: 'Acepta con alegría', att_no: 'Lamenta no poder asistir', lbl_guests: 'Invitados, incluido tú', lbl_meal: 'Preferencia de menú',
-      meal_1: 'Pollo estofado en sidra', meal_2: 'Salmón con costra de hierbas', meal_3: 'Risotto del invernadero (vegetariano)', meal_4: 'Vegano',
-      lbl_song: 'Una canción que te haga bailar (opcional)', ph_song: 'Artista — Canción',
-      lbl_message: 'Una nota para los novios (opcional)', ph_message: 'Envía tu cariño…',
-      btn_submit: 'Enviar confirmación', err_name: 'Por favor, indica tu nombre.', err_attend: 'Dinos si podrás venir.',
-      thanks_title: '¡Gracias, {name}!', thanks_yes: 'Estamos deseando celebrarlo contigo.', thanks_no: 'Te echaremos de menos — gracias por avisarnos.',
-      thanks_demo: 'Solo demostración — no se envió ningún dato.', btn_edit: 'Editar respuesta', party: 'Grupo de {n}', toast_rsvp: 'Confirmación guardada (demostración)',
-      aria_minus: 'Quitar un invitado', aria_plus: 'Añadir un invitado',
-      col_eyebrow: 'Las colecciones signature', col_title: 'Cuatro estilos de la casa.',
-      col_note: 'Cada colección es una suite de invitación completa — seis idiomas, RSVP, calendario y el sistema de fotos que cuida la piel. N° 01 Ivory Chantilly está en vivo en esta demostración.',
-      col_live: 'Demo en vivo',
-      tone_label: 'Tono de la foto', tone_natural: 'Natural', tone_warm: 'Cálido editorial', tone_bw: 'Blanco y negro clásico',
-      tone_note: 'Todas las fotos de la pareja reciben el mismo tratamiento suave y respetuoso con la piel. Elige el acabado que mejor vaya con tus fotos.',
-      footer_replay: 'Repetir la tarjeta gatefold', footer_demo: 'Invitación de demostración · Claire y Thomas son ficticios · Lugar, dirección y hoteles son ejemplos.',
-      footer_credit: 'Invitación N° 01 — Ivory Chantilly · un concepto original de The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: 'Consultas', footer_top: 'Volver arriba',
-      reveal_eyebrow: 'Reservado para ti', reveal_title_a: 'Una fecha guardada bajo', reveal_title_b: 'perla y oro',
-      reveal_hint: 'Sigue la hoja de perla para descubrir nuestro día', reveal_skip: 'Levantar con suavidad para ver',
-      reveal_revealed: 'Grabado con ternura en la memoria — te esperamos.',
-      scratch_aria: 'Un medallón ovalado con orla de encaje y lámina de perla — frótalo con el dedo para revelar la fecha de la boda',
-      cal_keep: 'Guardar esta fecha', cal_menu_aria: 'Elegir calendario',
-      cal_google: 'Google Calendar', cal_apple: 'Apple Calendar (.ics)', cal_yahoo: 'Yahoo Calendar', cal_outlook: 'Outlook (.ics)'
-    },
-    fr: {
-      doc_title: 'Claire & Thomas · 18 septembre 2027 — Invitation de mariage numérique · The Fine Rustic',
-      gf_overline: 'The Fine Rustic · Weddings', gf_collection: 'Invitation N° 01 — Ivory Chantilly',
-      gf_clasp_aria: 'Défaire le fermoir camée perle et ouvrir le pliage', gf_hint: 'Touchez le fermoir perle pour ouvrir',
-      gf_open_btn: 'Ouvrir l’invitation', gf_skip: 'Passer l’introduction', lang_aria: 'Choisir la langue', nav_rsvp: 'RSVP',
-      hero_families: 'Avec leurs familles', hero_collection: 'N° 01 · Ivory Chantilly',
-      hero_invite: 'ont le plaisir de vous convier', hero_name_a: 'Claire', hero_name_b: 'Thomas',
-      hero_date: 'Samedi · 18 septembre 2027', hero_place: 'The Glass Conservatory · Carmel-by-the-Sea, Californie', hero_scroll: 'Défiler',
-      img_alt_arch: 'Illustration à la plume d’une grande serre victorienne en verre, avec coupole, fenêtres en arc et lys blancs dans le jardin',
-      img_alt_booth: 'Bande de photomaton en noir et blanc en trois cases : un couple riant, s’embrassant sur la joue et front contre front',
-      img_alt_interior: 'Dessin à la plume de l’intérieur de la serre de verre dressée pour un dîner de mariage, avec une longue table aux chandelles sous la coupole',
-      img_alt_flatlay: 'Carte pliante crème ouverte bordée de dentelle Chantilly et nouée d’un ruban de satin champagne, un broche camée perle au centre et un sceau de cire blanc à côté',
-      cd_eyebrow: 'Jusqu’au « oui »', cd_days: 'Jours', cd_hours: 'Heures', cd_min: 'Minutes', cd_sec: 'Secondes',
-      cd_today: 'C’est le grand jour — nous nous marions !', cd_date: '18 · 09 · 2027 — quatre heures de l’après-midi',
-      inv_eyebrow: 'L’invitation', inv_lead: 'Avec leurs familles',
-      inv_name_a: 'Claire Marie Laurent', inv_name_b: 'Thomas Edward Whitaker', inv_and: 'et',
-      inv_body: 'vous prient de leur faire l’honneur d’assister à la célébration de leur mariage',
-      inv_date: 'Samedi 18 septembre · deux mille vingt-sept', inv_time: 'à quatre heures de l’après-midi',
-      inv_place: 'The Glass Conservatory · Carmel-by-the-Sea, Californie',
-      inv_note: 'D’un parapluie prêté devant une librairie à cette soirée parmi les lys — nous avons hâte d’écrire la suite de notre histoire à vos côtés.',
-      inv_sign: 'Avec amour, Claire & Thomas',
-      story_eyebrow: 'Notre histoire', story_title_a: 'Tout a commencé entre les rayons d’une', story_title_b: 'petite librairie.',
-      story_p: 'Carmel, automne 2020. Claire tendit la main vers le dernier exemplaire d’un recueil de poèmes ; Thomas aussi. Deux cafés plus tard, aucun n’avait fini de discuter de la fin — et aucun ne le souhaitait. Six ans, trois appartements face à la mer et un épagneul terriblement gâté plus tard, il lui a demandé sa main sous la coupole de verre, juste avant la floraison des lys.',
-      story_caption: 'Photomaton, Carmel — été 2026',
-      ms1_title: 'Le dernier exemplaire', ms1_line: 'Automne 2020 — une librairie, deux mains sur le même livre.',
-      ms2_title: 'Les dimanches au bord de la mer', ms2_line: 'Chaque année depuis : café à la même fenêtre, promenades sur Scenic Road.',
-      ms3_title: 'Elle a dit oui', ms3_line: 'Printemps 2026 — sous la coupole de verre, entourés de lys blancs.',
-      venue_eyebrow: 'Le lieu', venue_title_a: 'The', venue_title_b: 'Glass Conservatory',
-      venue_sub: 'Une serre victorienne face à la mer — fer, verre et lys blancs, avec la lumière de Californie qui traverse la coupole.',
-      venue_badge: 'Lieu d’exemple · Démo', venue_name: 'The Glass Conservatory',
-      venue_addr: 'Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921 — adresse d’exemple',
-      venue_note: 'Ceci est un lieu d’exemple. Sur votre vraie invitation, ce lien mènera à l’adresse de votre lieu et à une carte interactive.',
-      venue_btn: 'Ouvrir dans Google Maps', venue_fig_cap: 'The Glass Conservatory, dressé pour le dîner — planche à la plume',
-      day_eyebrow: 'Le jour J', day_title_a: 'Samedi', day_title_b: '18 septembre.', menu_kicker: 'Ordre du jour',
-      t1_time: '16 h 00', t1_title: 'Cérémonie', t1_desc: 'Sous la coupole de verre',
-      t2_time: '17 h 00', t2_title: 'Champagne & canapés', t2_desc: 'La terrasse de la serre',
-      t3_time: '18 h 30', t3_title: 'Dîner aux chandelles', t3_desc: 'De longues tables parmi les lys',
-      t4_time: '20 h 30', t4_title: 'Danse', t4_desc: 'Jusqu’à la dernière chanson',
-      cal_btn: 'Ajouter au calendrier', cal_toast: 'Fichier calendrier enregistré (.ics)', cal_title: 'Claire & Thomas — Mariage',
-      cal_location: 'The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921',
-      cal_desc: 'Cérémonie 16 h · Champagne & canapés · Dîner · Danse. Tenue de soirée ivoire, champagne et espresso. Invitation de démonstration The Fine Rustic.',
-      dress_eyebrow: 'Tenue', dress_title_a: 'Tenue de soirée', dress_title_b: 'ivoire & champagne',
-      dress_desc: 'Tenue formelle de soirée dans les tons ivoire, perle, champagne et espresso. Merci de laisser le blanc pur à la mariée. La terrasse et le chemin du jardin sont pavés : talons ou souliers plats élégants conviendront.',
-      dress_note: 'Les neutres doux sont bienvenus — une touche de sauge lys est ravissante.',
-      sw_iname: 'Ivoire Chantilly', sw_pearl: 'Perle Ancienne', sw_champ: 'Champagne Chaud', sw_esp: 'Charbon Espresso', sw_sage: 'Sauge Lys',
-      stay_eyebrow: 'Où dormir', stay_title_a: 'Des chambres face à la', stay_title_b: 'mer.',
-      stay_sub: 'Un petit bloc de chambres est réservé dans chacun — mentionnez Claire & Thomas à la réservation. Établissements d’exemple pour cette démo.',
-      stay_badge: 'Hébergement d’exemple · Démo',
-      stay_h1_name: 'The Cypress & Salt Inn', stay_h1_meta: 'À 4 minutes à pied de la serre · à partir de 385 $ / nuit · exemple',
-      stay_h1_note: 'Une auberge de douze chambres entourée de cyprès et de jasmin sauvage, avec une terrasse petit-déjeuner face à l’eau.', stay_h1_btn: 'Voir sur la carte',
-      stay_h2_name: 'Villa Marigold, Carmel', stay_h2_meta: 'À 6 minutes en voiture · à partir de 420 $ / nuit · exemple',
-      stay_h2_note: 'Une villa paisible de sept suites, avec salon-bibliothèque et cave au coin du feu pour un matin tranquille après la danse.', stay_h2_btn: 'Voir sur la carte',
-      faq_eyebrow: 'Bon à savoir', faq_title: 'Questions', faq_fig_cap: 'Ivory Chantilly — le pliage, le camée et le sceau de cire',
-      q1: 'Puis-je venir avec un accompagnant ?', a1: 'Votre invitation réserve des places pour les noms inscrits sur votre enveloppe. Si vous souhaitez venir accompagné, écrivez-nous et nous ferons au mieux.',
-      q2: 'Que dois-je porter ?', a2: 'Tenue de soirée dans les tons ivoire, perle, champagne et espresso. Merci de laisser le blanc pur à la mariée ; talons ou souliers plats élégants conviennent à la serre.',
-      q3: 'Les enfants sont-ils invités ?', a3: 'Nous adorons les petits, mais cette soirée sera réservée aux adultes, hormis la famille proche.',
-      q4: 'Où se garer ?', a4: 'Un voiturier gratuit vous attend à la grille de la serre à partir de 15 h 15, et le chemin du jardin jusqu’à la coupole est court et plat.',
-      q5: 'Puis-je modifier ma réponse plus tard ?', a5: 'Bien sûr. Répondez à nouveau via ce même lien avant le 18 août 2027 et nous mettrons à jour votre place.',
-      rsvp_eyebrow: 'RSVP', rsvp_title: 'Serez-vous des nôtres ?', rsvp_sub: 'Merci de répondre avant le 18 août 2027.',
-      rsvp_demo: 'Mode démo — rien n’est envoyé à un serveur.',
-      lbl_name: 'Nom complet', ph_name: 'Votre nom', lbl_attend: 'Serez-vous présent ?',
-      att_yes: 'Avec joie, je serai là', att_no: 'À regret, je ne pourrai pas venir', lbl_guests: 'Invités, vous compris', lbl_meal: 'Choix du menu',
-      meal_1: 'Poulet braisé au cidre', meal_2: 'Saumon en croûte d’herbes', meal_3: 'Risotto de la serre (végétarien)', meal_4: 'Végétalien',
-      lbl_song: 'Une chanson qui vous fera danser (facultatif)', ph_song: 'Artiste — Chanson',
-      lbl_message: 'Un mot pour les mariés (facultatif)', ph_message: 'Envoyez votre affection…',
-      btn_submit: 'Envoyer la réponse', err_name: 'Merci d’indiquer votre nom.', err_attend: 'Merci de nous dire si vous pourrez venir.',
-      thanks_title: 'Merci, {name} !', thanks_yes: 'Nous avons hâte de fêter cela avec vous.', thanks_no: 'Vous allez nous manquer — merci de nous avoir prévenus.',
-      thanks_demo: 'Démo uniquement — aucune donnée n’a été envoyée.', btn_edit: 'Modifier la réponse', party: 'Table de {n}', toast_rsvp: 'Réponse enregistrée (démo)',
-      aria_minus: 'Retirer un invité', aria_plus: 'Ajouter un invité',
-      col_eyebrow: 'Les collections signature', col_title: 'Quatre ambiances de la maison.',
-      col_note: 'Chaque collection est une suite d’invitation complète — six langues, RSVP, calendrier et le système photo respectueux de la peau. N° 01 Ivory Chantilly est en démo live.',
-      col_live: 'Démo live',
-      tone_label: 'Tonalité photo', tone_natural: 'Naturel', tone_warm: 'Chaleur éditoriale', tone_bw: 'Noir & blanc classique',
-      tone_note: 'Toutes les photos du couple reçoivent le même traitement doux et respectueux de la peau. Choisissez la finition qui convient à vos photos.',
-      footer_replay: 'Rejouer le pliage', footer_demo: 'Invitation de démonstration · Claire & Thomas sont fictifs · Lieu, adresse et hôtels sont des exemples.',
-      footer_credit: 'Invitation N° 01 — Ivory Chantilly · un concept original de The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: 'Renseignements', footer_top: 'Retour en haut',
-      reveal_eyebrow: 'Réservé pour vous', reveal_title_a: 'Une date gardée sous', reveal_title_b: 'perle & or',
-      reveal_hint: 'Suivez la feuille de nacre pour trouver notre jour', reveal_skip: 'Soulever doucement pour voir',
-      reveal_revealed: 'Gravé tout en douceur dans la mémoire — nous vous attendons.',
-      scratch_aria: 'Un médaillon ovale festonné, bordé de dentelle et feuille de perle — frottez-le du doigt pour révéler la date du mariage',
-      cal_keep: 'Garder cette date', cal_menu_aria: 'Choisir un calendrier',
-      cal_google: 'Google Calendar', cal_apple: 'Apple Calendar (.ics)', cal_yahoo: 'Yahoo Calendar', cal_outlook: 'Outlook (.ics)'
-    },
-    jp: {
-      doc_title: 'クレア & トーマス · 2027年9月18日 — デジタルウェディング招待状 · The Fine Rustic',
-      gf_overline: 'The Fine Rustic · Weddings', gf_collection: 'Invitation N° 01 — Ivory Chantilly',
-      gf_clasp_aria: 'パールカメオの留め具を外して開く', gf_hint: 'パールの留め具をタップして開く',
-      gf_open_btn: '招待状を開く', gf_skip: 'イントロをスキップ', lang_aria: '言語を選択', nav_rsvp: 'RSVP',
-      hero_families: '両家の家族とともに', hero_collection: 'N° 01 · Ivory Chantilly',
-      hero_invite: '皆さまを心よりご招待申し上げます', hero_name_a: 'Claire', hero_name_b: 'Thomas',
-      hero_date: '2027年9月18日 土曜日', hero_place: 'ザ・グラス・コンサーバトリー · カリフォルニア州カーメル・バイ・ザ・シー', hero_scroll: 'スクロール',
-      img_alt_arch: 'ドーム屋根とアーチ窓、庭の白いユリを描いたヴィクトリア朝のガラス温室のペン画',
-      img_alt_booth: '笑い合う、頬にキスをする、額を寄せる二人を収めた白黒のフォトブース3コマ',
-      img_alt_interior: 'ガラスドームの下に長いキャンドルテーブルが整えられた温室の内部を描いたペン画',
-      img_alt_flatlay: 'シャンティレースの縁取りとシャンパンサテンのリボンで留めたクリーム色のゲートフォールドカード、中央にパールカメオのブローチと隣に白いワックスシール',
-      cd_eyebrow: '「はい」と誓う日まで', cd_days: '日', cd_hours: '時間', cd_min: '分', cd_sec: '秒',
-      cd_today: '今日がその日です — 結婚式を挙げます！', cd_date: '18 · 09 · 2027 — 午後4時',
-      inv_eyebrow: 'ご招待', inv_lead: '両家の家族とともに',
-      inv_name_a: 'Claire Marie Laurent', inv_name_b: 'Thomas Edward Whitaker', inv_and: 'ならびに',
-      inv_body: '皆さまを二人の結婚を祝う会に心よりご招待申し上げます',
-      inv_date: '2027年9月18日（土）', inv_time: '午後4時より', inv_place: 'ザ・グラス・コンサーバトリー · カリフォルニア州カーメル・バイ・ザ・シー',
-      inv_note: '雨の書店の軒先で借りた一本の傘から、ユリに囲まれたこの夜まで — これからの物語を皆さまと一緒に始められる日を楽しみにしています。',
-      inv_sign: '愛を込めて、Claire & Thomas',
-      story_eyebrow: '私たちの物語', story_title_a: '小さな書店の棚の間で', story_title_b: '始まりました。',
-      story_p: '2020年秋、カーメル。クレアとトーマスは詩集の最後の一冊に同時に手を伸ばしました。コーヒーを二杯飲んでも結末をめぐる言い争いは終わらず、どちらも終わらせたくありませんでした。6年、海を望む3つの住まい、甘やかされたスパニエル1匹を経て — ユリが咲く直前、彼はガラスドームの下でプロポーズしました。',
-      story_caption: 'フォトブース、カーメル — 2026年夏',
-      ms1_title: '最後の一冊', ms1_line: '2020年秋 — 一軒の書店、同じ本に触れた二人の手。',
-      ms2_title: '海辺の日曜日', ms2_line: 'それから毎年、同じ窓辺のコーヒーとシーニック・ロードの散歩。',
-      ms3_title: '「はい」と答えた日', ms3_line: '2026年春 — 白いユリに囲まれたガラスドームの下で。',
-      venue_eyebrow: '会場', venue_title_a: 'ザ・', venue_title_b: 'グラス・コンサーバトリー',
-      venue_sub: '海辺のヴィクトリア朝ガラス温室 — 鉄とガラス、白いユリ、そしてドームから降り注ぐカリフォルニアの光。',
-      venue_badge: 'サンプル会場 · デモ', venue_name: 'The Glass Conservatory',
-      venue_addr: 'Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921 — サンプル住所',
-      venue_note: 'これはデモ用の架空の会場です。実際の招待状では、会場の住所とインタラクティブな地図にリンクされます。',
-      venue_btn: 'Google マップで開く', venue_fig_cap: 'ディナーの準備が整ったグラス・コンサーバトリー — ペン画',
-      day_eyebrow: '当日のご案内', day_title_a: '9月18日、', day_title_b: '土曜日。', menu_kicker: '当日の流れ',
-      t1_time: '16:00', t1_title: '挙式', t1_desc: 'ガラスドームの下で',
-      t2_time: '17:00', t2_title: 'シャンパン & カナッペ', t2_desc: '温室のテラスにて',
-      t3_time: '18:30', t3_title: 'キャンドルのディナー', t3_desc: 'ユリに囲まれた長いテーブル',
-      t4_time: '20:30', t4_title: 'ダンス', t4_desc: '最後の一曲まで',
-      cal_btn: 'カレンダーに追加', cal_toast: 'カレンダーファイルを保存しました（.ics）', cal_title: 'Claire & Thomas 結婚式',
-      cal_location: 'The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921',
-      cal_desc: '挙式 16:00 · シャンパン & カナッペ · ディナー · ダンス。ドレスコードはアイボリー・シャンパン・エスプレッソのブラックタイ。The Fine Rustic デモ招待状。',
-      dress_eyebrow: 'ドレスコード', dress_title_a: 'ブラックタイ、', dress_title_b: 'アイボリー & シャンパン',
-      dress_desc: 'アイボリー、パール、シャンパン、エスプレッソの色合いのフォーマルな夜会服でお越しください。純白は花嫁のために残していただけますようお願いいたします。テラスと庭の小道は舗装されているので、ヒールでもフラットでも快適です。',
-      dress_note: 'やわらかなニュートラルカラーも歓迎です — リリーセージを少し添えても素敵です。',
-      sw_iname: 'アイボリー・シャンティ', sw_pearl: 'アンティークパール', sw_champ: 'ウォームシャンパン', sw_esp: 'エスプレッソチャコール', sw_sage: 'リリーセージ',
-      stay_eyebrow: '宿泊のご案内', stay_title_a: '海辺の', stay_title_b: '宿。',
-      stay_sub: '各宿に少数の部屋を押さえています — ご予約の際は Claire & Thomas とお伝えください。このデモではサンプルの宿泊施設です。',
-      stay_badge: 'サンプル宿泊 · デモ',
-      stay_h1_name: 'The Cypress & Salt Inn', stay_h1_meta: '温室から徒歩4分 · 1泊 $385〜 · サンプル',
-      stay_h1_note: '糸杉と野ジャスミンに包まれた12室のコテージ・イン。海を望むテラスで朝食を。', stay_h1_btn: '地図で見る',
-      stay_h2_name: 'Villa Marigold, Carmel', stay_h2_meta: '車で6分 · 1泊 $420〜 · サンプル',
-      stay_h2_note: '7スイートの静かな庭園ヴィラ。ライブラリーラウンジと暖炉のあるセラーで、ダンスの後の朝をゆっくりと。', stay_h2_btn: '地図で見る',
-      faq_eyebrow: 'ご案内', faq_title: 'よくあるご質問', faq_fig_cap: 'Ivory Chantilly — ゲートフォールド、カメオ、ワックスシール',
-      q1: '同伴者を連れて行けますか？', a1: 'ご招待状には封筒に記されたお名前分のお席をご用意しています。どなたかとご一緒にいらっしゃりたい場合は、お気軽にご連絡ください。できる限り対応いたします。',
-      q2: 'ドレスコードは？', a2: 'アイボリー、パール、シャンパン、エスプレッソの色合いのブラックタイです。純白は花嫁のために残してください。温室にはヒールでもエレガントなフラットでもお似合いです。',
-      q3: '子どもは招待されていますか？', a3: 'お子さまもとても大切ですが、今回は近親を除き大人だけの夜会となります。',
-      q4: '駐車場はありますか？', a4: '15:15より温室の門で無料のバレットパーキングをご利用いただけます。ドームまでの庭の小道は短く平坦です。',
-      q5: '後から出欠を変更できますか？', a5: 'もちろんです。2027年8月18日までに同じリンクから再度ご回答いただければ、お席を更新いたします。',
-      rsvp_eyebrow: 'RSVP', rsvp_title: 'ご出席いただけますか？', rsvp_sub: '2027年8月18日までにご回答ください。',
-      rsvp_demo: 'デモモード — サーバーには送信されません。',
-      lbl_name: 'お名前', ph_name: 'お名前をご記入ください', lbl_attend: 'ご出席は？',
-      att_yes: '喜んで出席します', att_no: '残念ながら欠席します', lbl_guests: 'ご同伴を含む人数', lbl_meal: 'お食事のご希望',
-      meal_1: 'シードル煮込みのチキン', meal_2: 'ハーブクラストのサーモン', meal_3: '温室のリゾット（ベジタリアン）', meal_4: 'ヴィーガン',
-      lbl_song: '踊りたくなる一曲（任意）', ph_song: 'アーティスト — 曲名',
-      lbl_message: 'お二人へのメッセージ（任意）', ph_message: 'お祝いの言葉をお寄せください…',
-      btn_submit: '回答を送る', err_name: 'お名前をご記入ください。', err_attend: 'ご出席の有無をお選びください。',
-      thanks_title: '{name} さま、ありがとうございます！', thanks_yes: '一緒にお祝いできる日を楽しみにしています。', thanks_no: '寂しくなりますが、お知らせいただきありがとうございます。',
-      thanks_demo: 'デモのみ — データは何も送信されていません。', btn_edit: '回答を修正', party: '{n}名さま', toast_rsvp: '回答を保存しました（デモ）',
-      aria_minus: '人数を減らす', aria_plus: '人数を増やす',
-      col_eyebrow: 'シグネチャー コレクション', col_title: '4つのハウスムード。',
-      col_note: 'どのコレクションも6言語・RSVP・カレンダー・肌色を守るフォトシステムを備えた完成形の招待状スイートです。現在 N° 01 Ivory Chantilly がライブデモとして公開中です。',
-      col_live: 'ライブデモ',
-      tone_label: '写真のトーン', tone_natural: 'ナチュラル', tone_warm: 'エディトリアル ウォーム', tone_bw: 'クラシック モノクロ',
-      tone_note: 'カップルの写真にはすべて、肌色を損なわない同じやさしいグレーディングを施しています。お好みの仕上がりをお選びください。',
-      footer_replay: 'ゲートフォールドを再生', footer_demo: 'デモ招待状 · Claire & Thomas は架空の人物 · 会場・住所・宿はサンプルです。',
-      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: 'お問い合わせ', footer_top: 'トップへ戻る',
-      reveal_eyebrow: 'あなたのために', reveal_title_a: 'パールと金の下に', reveal_title_b: 'しまわれた日',
-      reveal_hint: '真珠の箔をなぞって、二人の日を開いてください', reveal_skip: 'そっとめくって見る',
-      reveal_revealed: '記憶にそっと刻んで — お会いできる日を待っています。',
-      scratch_aria: 'レースのフィリグリー縁取りがついた真珠色の楕円メダリオン — 指でなぞって結婚式の日付を現します',
-      cal_keep: 'この日を留める', cal_menu_aria: 'カレンダーを選ぶ',
-      cal_google: 'Google カレンダー', cal_apple: 'Apple カレンダー (.ics)', cal_yahoo: 'Yahoo カレンダー', cal_outlook: 'Outlook (.ics)'
-    },
-    zh: {
-      doc_title: 'Claire & Thomas · 2027年9月18日 — 电子婚礼请柬 · The Fine Rustic',
-      gf_overline: 'The Fine Rustic · Weddings', gf_collection: 'Invitation N° 01 — Ivory Chantilly',
-      gf_clasp_aria: '解开珍珠浮雕扣并打开折页请柬', gf_hint: '轻触珍珠扣环即可打开',
-      gf_open_btn: '打开请柬', gf_skip: '跳过片头', lang_aria: '选择语言', nav_rsvp: 'RSVP',
-      hero_families: '与双方家人一同', hero_collection: 'N° 01 · Ivory Chantilly',
-      hero_invite: '诚挚邀请您', hero_name_a: 'Claire', hero_name_b: 'Thomas',
-      hero_date: '2027年9月18日 星期六', hero_place: '玻璃温室 · 加州卡梅尔海边小镇', hero_scroll: '向下滑动',
-      img_alt_arch: '一幅钢笔插画：宏伟的维多利亚玻璃温室，穹顶与拱形玻璃窗，庭中盛开着白色百合',
-      img_alt_booth: '黑白拍照亭三格照片：一对情侣大笑、亲吻脸颊、额头相抵',
-      img_alt_interior: '钢笔插画：玻璃温室内部摆好婚宴长桌，烛光餐桌位于玻璃穹顶之下',
-      img_alt_flatlay: '打开的奶油色折页卡，边缘饰有尚蒂伊蕾丝并系着香槟色缎带蝴蝶结，中央是珍珠浮雕胸针，旁边是一枚白色火漆印',
-      cd_eyebrow: '直到我们说“我愿意”', cd_days: '天', cd_hours: '时', cd_min: '分', cd_sec: '秒',
-      cd_today: '就是今天——我们结婚啦！', cd_date: '18 · 09 · 2027 — 下午四点',
-      inv_eyebrow: '请柬', inv_lead: '双方家人谨邀',
-      inv_name_a: 'Claire Marie Laurent', inv_name_b: 'Thomas Edward Whitaker', inv_and: '与',
-      inv_body: '诚邀您莅临见证他们的婚礼庆典',
-      inv_date: '二零二七年九月十八日 · 星期六', inv_time: '下午四点', inv_place: '玻璃温室 · 加州卡梅尔海边小镇',
-      inv_note: '从雨天书店门口借出的一把伞，到今晚百合丛中的相聚——我们期盼与您一同书写接下来的故事。',
-      inv_sign: '爱你们的，Claire 与 Thomas',
-      story_eyebrow: '我们的故事', story_title_a: '一切始于一家小小书店的', story_title_b: '书架之间。',
-      story_p: '2020年秋，卡梅尔。克莱尔伸手去拿最后一本诗集，托马斯也伸出了手。两杯咖啡之后，两人还没争论完结局——也都不愿就此结束。六年、三间海景公寓和一只被宠坏的猎犬之后，在百合花即将盛开之时，他在玻璃穹顶下向她求婚。',
-      story_caption: '拍照亭，卡梅尔 — 2026年夏',
-      ms1_title: '最后一本', ms1_line: '2020年秋 — 一家书店，两只手同时伸向同一本书。',
-      ms2_title: '海边的星期天', ms2_line: '从那以后每年：同一扇窗边的咖啡，沿着海滨路散步。',
-      ms3_title: '她说“愿意”', ms3_line: '2026年春 — 在白色百合环绕的玻璃穹顶下。',
-      venue_eyebrow: '婚礼场地', venue_title_a: '玻璃', venue_title_b: '温室',
-      venue_sub: '海边的维多利亚式玻璃温室——铁艺、玻璃与白色百合，加州阳光从穹顶倾泻而下。',
-      venue_badge: '示例场地 · 演示', venue_name: 'The Glass Conservatory',
-      venue_addr: 'Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921 — 示例地址',
-      venue_note: '这是演示用的虚构场地。在您的真实请柬中，此链接会指向您的场地地址与互动地图。',
-      venue_btn: '在谷歌地图中打开', venue_fig_cap: '为晚宴布置好的玻璃温室 — 钢笔插画',
-      day_eyebrow: '婚礼日程', day_title_a: '九月十八日，', day_title_b: '星期六。', menu_kicker: '当日流程',
-      t1_time: '下午 4:00', t1_title: '婚礼仪式', t1_desc: '玻璃穹顶之下',
-      t2_time: '下午 5:00', t2_title: '香槟与小点', t2_desc: '温室露台',
-      t3_time: '下午 6:30', t3_title: '烛光晚宴', t3_desc: '百合丛中的长桌',
-      t4_time: '下午 8:30', t4_title: '舞会', t4_desc: '直到最后一曲',
-      cal_btn: '添加到日历', cal_toast: '日历文件已保存（.ics）', cal_title: 'Claire & Thomas 婚礼',
-      cal_location: 'The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921',
-      cal_desc: '仪式 16:00 · 香槟与小点 · 晚宴 · 舞会。正装出席，象牙白、香槟色与浓咖啡色。The Fine Rustic 演示请柬。',
-      dress_eyebrow: '着装要求', dress_title_a: '正装：', dress_title_b: '象牙白与香槟色',
-      dress_desc: '请着象牙白、珍珠白、香槟色与浓咖啡色调的正式晚礼服。纯白色请留给新娘。露台与花园小径均有铺装，细高跟与优雅平底鞋皆可。',
-      dress_note: '柔和的中性色同样欢迎——点缀一抹百合鼠尾草绿也很动人。',
-      sw_iname: '象牙白尚蒂伊', sw_pearl: '古董珍珠', sw_champ: '暖香槟', sw_esp: '浓咖啡炭黑', sw_sage: '百合鼠尾草',
-      stay_eyebrow: '住宿推荐', stay_title_a: '海边的', stay_title_b: '客房。',
-      stay_sub: '两家均预留了少量房间——预订时请提及 Claire & Thomas。本演示为示例酒店。',
-      stay_badge: '示例酒店 · 演示',
-      stay_h1_name: 'The Cypress & Salt Inn', stay_h1_meta: '距温室步行4分钟 · 每晚 $385 起 · 示例',
-      stay_h1_note: '十二间客房的乡间小栈，被柏树与野茉莉环绕，海景露台供应早餐。', stay_h1_btn: '在地图上查看',
-      stay_h2_name: 'Villa Marigold, Carmel', stay_h2_meta: '车程6分钟 · 每晚 $420 起 · 示例',
-      stay_h2_note: '七间套房的安静花园别墅，设有图书室休息厅与壁炉酒窖，舞会后可享悠闲清晨。', stay_h2_btn: '在地图上查看',
-      faq_eyebrow: '须知', faq_title: '常见问题', faq_fig_cap: 'Ivory Chantilly — 折页卡、浮雕胸针与火漆印',
-      q1: '可以带一位同伴吗？', a1: '请柬已按信封上所列姓名预留座位。若您希望携伴出席，请写信告诉我们，我们会尽力安排。',
-      q2: '应该穿什么？', a2: '象牙白、珍珠白、香槟色与浓咖啡色调的正装。纯白色请留给新娘；细高跟或优雅平底鞋都很适合温室。',
-      q3: '孩子可以参加吗？', a3: '我们很喜欢小朋友，但此次晚宴仅限成人参加，直系亲属除外。',
-      q4: '在哪里停车？', a4: '下午 3:15 起温室门口提供免费代客泊车，通往穹顶的花园小径短而平坦。',
-      q5: '之后可以更改回复吗？', a5: '当然可以。请在 2027年8月18日前通过同一链接再次回复，我们会为您更新座位。',
-      rsvp_eyebrow: '出席回复', rsvp_title: '您会来吗？', rsvp_sub: '请于 2027年8月18日前回复。',
-      rsvp_demo: '演示模式 — 不会向服务器发送任何内容。',
-      lbl_name: '姓名', ph_name: '请填写您的姓名', lbl_attend: '您会出席吗？',
-      att_yes: '欣然赴约', att_no: '遗憾缺席', lbl_guests: '出席人数（含您本人）', lbl_meal: '餐点偏好',
-      meal_1: '苹果酒炖鸡', meal_2: '香草酥皮三文鱼', meal_3: '温室烩饭（素食）', meal_4: '纯素',
-      lbl_song: '想让您起舞的一首歌（选填）', ph_song: '歌手 — 歌名',
-      lbl_message: '给新人的留言（选填）', ph_message: '请写下您的祝福…',
-      btn_submit: '发送回复', err_name: '请填写您的姓名。', err_attend: '请告知我们您能否出席。',
-      thanks_title: '{name}，谢谢您！', thanks_yes: '我们迫不及待与您一同庆祝。', thanks_no: '我们会想念您——感谢您告知我们。',
-      thanks_demo: '仅演示 — 未发送任何数据。', btn_edit: '修改回复', party: '共 {n} 位', toast_rsvp: '回复已保存（演示）',
-      aria_minus: '减少一位', aria_plus: '增加一位',
-      col_eyebrow: '标志性系列', col_title: '四种品牌气质。',
-      col_note: '每个系列都是完整的请柬套装——六种语言、RSVP、日历与呵护肤色的照片系统。本演示中 N° 01 Ivory Chantilly 为实时演示。',
-      col_live: '实时演示',
-      tone_label: '照片色调', tone_natural: '自然', tone_warm: '杂志暖调', tone_bw: '经典黑白',
-      tone_note: '所有新人照片都采用同样温和、不损肤色的调色处理。请选择最适合您照片的质感。',
-      footer_replay: '重播折页请柬', footer_demo: '演示请柬 · Claire 与 Thomas 为虚构人物 · 场地、地址与酒店均为示例。',
-      footer_credit: 'Invitation N° 01 — Ivory Chantilly · an original concept by The Fine Rustic · weddings.thefinerustic.com', footer_inquiries: '咨询', footer_top: '回到顶部',
-      reveal_eyebrow: '为你留的席位', reveal_title_a: '藏在珍珠与金箔下的', reveal_title_b: '那一天',
-      reveal_hint: '沿着珍珠金箔轻轻描画，找出我们的日子', reveal_skip: '轻轻揭开查看',
-      reveal_revealed: '已悄然印在心上 — 我们等你。',
-      scratch_aria: '一枚带蕾丝花边纹样的珍珠色椭圆浮雕章 — 用手指涂抹即可揭晓婚礼日期',
-      cal_keep: '留住这一天', cal_menu_aria: '选择日历',
-      cal_google: 'Google 日历', cal_apple: 'Apple 日历 (.ics)', cal_yahoo: 'Yahoo 日历', cal_outlook: 'Outlook (.ics)'
-    }
+    en: {"doc_title": "Claire & Thomas · September 18, 2027", "lang_aria": "Choose language", "hero_families": "Together with their families", "hero_invite": "are delighted to invite you", "hero_name_a": "Claire", "hero_name_b": "Thomas", "hero_date": "Saturday · September 18, 2027", "hero_place": "The Glass Conservatory · Carmel-by-the-Sea, California", "hero_scroll": "Scroll", "img_alt_arch": "A pen-and-ink illustration of a grand Victorian glass conservatory with a domed roof, arched glass windows and white lilies in the garden", "img_alt_booth": "Black-and-white photo booth strip of three frames: a couple laughing, kissing a cheek and touching foreheads", "img_alt_interior": "Pen-and-ink drawing of the glass conservatory interior set for a wedding dinner, with a long candlelit table beneath the glass dome", "img_alt_flatlay": "An open cream gatefold card edged with Chantilly lace and tied with a champagne satin bow, a pearl cameo brooch at its centre and a white wax seal beside it", "cd_eyebrow": "Until we say “I do”", "cd_days": "Days", "cd_hours": "Hours", "cd_min": "Minutes", "cd_sec": "Seconds", "cd_today": "Today is the day — we’re getting married!", "cd_date": "18 · 09 · 2027 — four o’clock in the afternoon", "inv_eyebrow": "The Invitation", "inv_lead": "Together with their families", "inv_name_a": "Claire Marie Laurent", "inv_name_b": "Thomas Edward Whitaker", "inv_and": "and", "inv_body": "request the pleasure of your company at the celebration of their marriage", "inv_date": "Saturday, the eighteenth of September · two thousand and twenty-seven", "inv_time": "at four o’clock in the afternoon", "inv_place": "The Glass Conservatory · Carmel-by-the-Sea, California", "inv_note": "From a borrowed umbrella on a rainy bookshop doorstep to this evening among the lilies — we cannot wait to begin the rest of our story with you beside us.", "inv_sign": "With love, Claire & Thomas", "story_eyebrow": "Our story", "story_title_a": "It began between the shelves of a", "story_title_b": "little bookshop.", "story_p": "Carmel, autumn 2020. Claire reached for the last copy of a poetry collection; Thomas reached for the same one. Two coffees later, neither of them had finished arguing about the ending — and neither wanted to. Six years, three seaside apartments and one very spoiled spaniel on, he asked her under the glass dome, just before the lilies bloomed.", "story_caption": "Photo booth, Carmel — summer 2026", "ms1_title": "The last copy", "ms1_line": "Autumn 2020 — one bookshop, two hands on the same book.", "ms2_title": "Sundays by the sea", "ms2_line": "Every year since: coffee at the same window, walks along Scenic Road.", "ms3_title": "She said yes", "ms3_line": "Spring 2026 — beneath the glass dome, surrounded by white lilies.", "venue_eyebrow": "The venue", "venue_title_a": "The", "venue_title_b": "Glass Conservatory", "venue_sub": "A Victorian glasshouse by the sea — iron, glass and white lilies, with the California light pouring through the dome.", "venue_name": "The Glass Conservatory", "venue_addr": "Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "venue_btn": "Open in Google Maps", "venue_fig_cap": "The Glass Conservatory, set for dinner", "day_eyebrow": "The day", "day_title_a": "Saturday,", "day_title_b": "the eighteenth.", "menu_kicker": "Order of the Day", "t1_time": "4:00 PM", "t1_title": "Ceremony", "t1_desc": "Beneath the glass dome", "t2_time": "5:00 PM", "t2_title": "Champagne & canapés", "t2_desc": "The conservatory terrace", "t3_time": "6:30 PM", "t3_title": "Dinner by candlelight", "t3_desc": "Long tables among the lilies", "t4_time": "8:30 PM", "t4_title": "Dancing", "t4_desc": "Until the last song", "cal_btn": "Add to calendar", "cal_toast": "Calendar file saved (.ics)", "cal_title": "Claire & Thomas — Wedding", "cal_location": "The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "cal_desc": "Ceremony 4:00 PM · Champagne & canapés · Dinner · Dancing. Black tie in ivory, champagne and espresso.", "dress_eyebrow": "Dress code", "dress_title_a": "Black Tie in", "dress_title_b": "Ivory & Champagne", "dress_desc": "Formal evening attire in ivory, pearl, champagne and espresso. Kindly leave pure white to the bride. The terrace and garden path are paved — heels or elegant flats both work.", "dress_note": "Soft neutrals are welcome — a little lily sage is lovely too.", "sw_iname": "Ivory Chantilly", "sw_pearl": "Antique Pearl", "sw_champ": "Warm Champagne", "sw_esp": "Espresso Charcoal", "sw_sage": "Lily Sage", "stay_eyebrow": "Where to stay", "stay_title_a": "Rooms by the", "stay_title_b": "sea.", "stay_sub": "A small block of rooms is held at each — mention Claire & Thomas when you book.", "stay_h1_name": "The Cypress & Salt Inn", "stay_h1_meta": "A 4-minute walk from the conservatory · from $385 / night", "stay_h1_note": "A twelve-room cottage inn wrapped in cypress and wild jasmine, with a breakfast terrace facing the water.", "stay_h1_btn": "View on map", "stay_h2_name": "Villa Marigold, Carmel", "stay_h2_meta": "A 6-minute drive · from $420 / night", "stay_h2_note": "A quiet garden villa of seven suites, with a library lounge and a fireside cellar for a slow morning after the dancing.", "stay_h2_btn": "View on map", "faq_eyebrow": "Good to know", "faq_title": "Questions", "q1": "Can I bring a plus-one?", "a1": "Your invitation reserves seats for the names on your envelope. If you would like to bring a guest, write to us and we will do our best.", "q2": "What should I wear?", "a2": "Black tie in ivory, pearl, champagne and espresso tones. Kindly leave pure white to the bride; heels or elegant flats both suit the conservatory.", "q3": "Are children invited?", "a3": "We adore your little ones, but this will be an adults-only evening, apart from immediate family.", "q4": "Where do I park?", "a4": "Complimentary valet is available at the conservatory gate from 3:15 PM, and the garden path to the dome is level and short.", "q5": "Can I change my RSVP later?", "a5": "Of course. Reply again from this same link before August 18, 2027 and we will update your seat.", "rsvp_eyebrow": "RSVP", "rsvp_title": "Will you join us?", "rsvp_sub": "Kindly reply by August 18, 2027.", "lbl_name": "Full name", "ph_name": "Your name", "lbl_attend": "Will you attend?", "att_yes": "Joyfully accepts", "att_no": "Regretfully declines", "lbl_guests": "Guests, including you", "lbl_meal": "Menu preference", "meal_1": "Cider-braised chicken", "meal_2": "Herb-crusted salmon", "meal_3": "Conservatory risotto (vegetarian)", "meal_4": "Vegan", "lbl_song": "A song that will get you dancing (optional)", "ph_song": "Artist — Song", "lbl_message": "A note for the couple (optional)", "ph_message": "Send your love…", "btn_submit": "Send RSVP", "err_name": "Please share your name.", "err_attend": "Please let us know if you can come.", "thanks_title": "Thank you, {name}!", "thanks_yes": "We can’t wait to celebrate with you.", "thanks_no": "We’ll miss you — thank you for telling us.", "btn_edit": "Edit response", "party": "Party of {n}", "toast_rsvp": "RSVP saved", "aria_minus": "Remove a guest", "aria_plus": "Add a guest", "footer_inquiries": "Inquiries", "reveal_eyebrow": "Reserved for you", "reveal_title_a": "A Date Held Beneath", "reveal_title_b": "Pearl & Gold", "reveal_hint": "Scratch", "reveal_skip": "Lift gently to view", "reveal_revealed": "Pressed softly into memory — we await you.", "scratch_aria": "A pearl-gilded scalloped medallion with a lace filigree edge — trace it with your finger to reveal the wedding date", "cal_keep": "Keep This Date", "cal_menu_aria": "Choose your calendar", "cal_google": "Google Calendar", "cal_apple": "Apple Calendar (.ics)", "cal_yahoo": "Yahoo Calendar", "cal_outlook": "Outlook (.ics)", "pk_seal_aria": "Open the invitation", "pk_open_btn": "Enter the invitation", "pk_card_day": "Saturday", "pk_card_place": "The Glass Conservatory · Carmel-by-the-Sea"},
+    kr: {"doc_title": "클레어 & 토마스 · 2027년 9월 18일", "lang_aria": "언어 선택", "hero_families": "두 사람의 가족이 함께", "hero_invite": "여러분을 정중히 모십니다", "hero_name_a": "Claire", "hero_name_b": "Thomas", "hero_date": "2027년 9월 18일 토요일", "hero_place": "더 글래스 컨서버토리 · 캘리포니아 카멜바이더시", "hero_scroll": "아래로", "img_alt_arch": "둥근 유리 돔과 아치형 창, 정원의 흰 백합이 어우러진 빅토리아 시대 유리 온실의 펜화 일러스트", "img_alt_booth": "웃음짓고, 뺨에 입을 맞추고, 이마를 맞대는 두 사람이 담긴 흑백 포토부스 세 칸", "img_alt_interior": "유리 돔 아래 긴 촛불 식탁이 차려진 유리 온실 내부의 펜화", "img_alt_flatlay": "샹티이 레이스로 가장자리를 두르고 샴페인 새틴 리본을 묶은 펼친 크림색 게이트폴드 카드, 가운데 진주 카메오 브로치와 옆의 화이트 왁스실", "cd_eyebrow": "우리가 서약하는 날까지", "cd_days": "일", "cd_hours": "시간", "cd_min": "분", "cd_sec": "초", "cd_today": "오늘이 그날입니다 — 우리 결혼해요!", "cd_date": "18 · 09 · 2027 — 오후 네 시", "inv_eyebrow": "초대의 글", "inv_lead": "두 사람의 가족이 함께", "inv_name_a": "Claire Marie Laurent", "inv_name_b": "Thomas Edward Whitaker", "inv_and": "그리고", "inv_body": "두 사람의 혼인을 축하하는 자리에 여러분을 정중히 모시고자 합니다", "inv_date": "2027년 9월 18일 토요일", "inv_time": "오후 네 시", "inv_place": "더 글래스 컨서버토리 · 캘리포니아 카멜바이더시", "inv_note": "비 오던 서점 문 앞에서 빌려준 우산 하나로 시작해, 백합 사이의 이 저녁에 이르기까지 — 남은 이야기를 여러분과 함께 시작할 수 있기를 기다립니다.", "inv_sign": "사랑을 담아, Claire & Thomas", "story_eyebrow": "우리 이야기", "story_title_a": "작은 서점의 책장 사이에서", "story_title_b": "시작됐어요.", "story_p": "2020년 가을, 카멜. 클레어와 토마스는 시집 한 권의 마지막 한 부를 동시에 손에 쥐었어요. 커피 두 잔을 마시는 동안에도 결말을 두고 다툼은 끝나지 않았고, 어느 쪽도 끝내고 싶지 않았죠. 6년, 바다를 마주한 세 번의 집, 버릇없이 사랑받는 스패니얼 한 마리를 지나 — 백합이 피기 직전, 토마스는 유리 돔 아래에서 청혼했습니다.", "story_caption": "포토부스, 카멜 — 2026년 여름", "ms1_title": "마지막 한 부", "ms1_line": "2020년 가을 — 같은 책을 동시에 집어 든 두 사람.", "ms2_title": "바다 곁의 일요일", "ms2_line": "그 후 매년, 같은 창가의 커피와 시닉 로드의 산책.", "ms3_title": "그리고, 프로포즈", "ms3_line": "2026년 봄 — 흰 백합이 둘러선 유리 돔 아래에서.", "venue_eyebrow": "오시는 길", "venue_title_a": "더", "venue_title_b": "글래스 컨서버토리", "venue_sub": "바다 곁의 빅토리아 유리 온실 — 철과 유리, 그리고 흰 백합 사이로 캘리포니아의 햇살이 쏟아집니다.", "venue_name": "The Glass Conservatory", "venue_addr": "오션 애비뉴 & 시닉 로드, 카멜바이더시, CA 93921", "venue_btn": "구글 지도에서 열기", "venue_fig_cap": "저녁 식탁을 차린 글래스 컨서버토리", "day_eyebrow": "예식 안내", "day_title_a": "9월 18일,", "day_title_b": "토요일.", "menu_kicker": "오늘의 순서", "t1_time": "오후 4:00", "t1_title": "예식", "t1_desc": "유리 돔 아래에서", "t2_time": "오후 5:00", "t2_title": "샴페인 & 카나페", "t2_desc": "컨서버토리 테라스", "t3_time": "오후 6:30", "t3_title": "촛불 저녁 식사", "t3_desc": "백합 사이의 긴 식탁", "t4_time": "오후 8:30", "t4_title": "댄스 파티", "t4_desc": "마지막 곡까지", "cal_btn": "캘린더에 저장", "cal_toast": "캘린더 파일이 저장되었습니다 (.ics)", "cal_title": "Claire & Thomas 결혼식", "cal_location": "The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "cal_desc": "예식 오후 4시 · 샴페인 & 카나페 · 저녁 식사 · 댄스 파티. 블랙 타이, 아이보리·샴페인·에스프레소.", "dress_eyebrow": "드레스 코드", "dress_title_a": "블랙 타이,", "dress_title_b": "아이보리 & 샴페인", "dress_desc": "아이보리, 펄, 샴페인, 에스프레소 톤의 정장 예복으로 부탁드려요. 순백은 신부의 몫으로 남겨 주세요. 테라스와 정원 산책로는 포장되어 있어 하이힐도 플랫도 편안합니다.", "dress_note": "부드러운 뉴트럴 톤도 환영해요 — 백합빛 세이지 한 점이면 더 좋아요.", "sw_iname": "아이보리 샹티이", "sw_pearl": "앤티크 펄", "sw_champ": "웜 샴페인", "sw_esp": "에스프레소 차콜", "sw_sage": "릴리 세이지", "stay_eyebrow": "숙소 안내", "stay_title_a": "바다 곁의", "stay_title_b": "방.", "stay_sub": "두 곳 모두 소량의 객실을 잡아 두었어요 — 예약 시 Claire & Thomas 이름을 말씀해 주세요.", "stay_h1_name": "The Cypress & Salt Inn", "stay_h1_meta": "컨서버토리에서 도보 4분 · 1박 $385부터", "stay_h1_note": "사이프러스와 자스민에 둘러싸인 12실 코티지 여관. 바다를 마주한 테라스에서 아침을 즐길 수 있어요.", "stay_h1_btn": "지도에서 보기", "stay_h2_name": "Villa Marigold, Carmel", "stay_h2_meta": "차로 6분 · 1박 $420부터", "stay_h2_note": "스위트 7실의 조용한 정원 빌라. 서재 라운지와 벽난로가 있는 셀러에서 여유로운 아침을 보내세요.", "stay_h2_btn": "지도에서 보기", "faq_eyebrow": "알아 두실 것", "faq_title": "자주 묻는 질문", "q1": "동반인을 데려가도 되나요?", "a1": "초대장에는 봉투에 적힌 성함만큼 좌석이 마련되어 있어요. 동반인과 오시고 싶으시면 편하게 연락 주세요. 최대한 배려해 드릴게요.", "q2": "어떤 옷을 입어야 하나요?", "a2": "아이보리, 펄, 샴페인, 에스프레소 톤의 블랙 타이입니다. 순백은 신부의 몫으로 남겨 주세요. 유리 온실에는 하이힐도 플랫도 잘 어울려요.", "q3": "아이도 함께 와도 되나요?", "a3": "아이들을 아주 사랑하지만, 이번 저녁은 직계 가족을 제외하고 성인만을 위한 자리입니다.", "q4": "주차는 어떻게 하나요?", "a4": "오후 3시 15분부터 컨서버토리 정문에서 무료 발렛 주차를 이용하실 수 있어요. 돔까지 이어지는 정원 산책로는 짧고 평탄합니다.", "q5": "참석 여부를 나중에 바꿀 수 있나요?", "a5": "물론이에요. 2027년 8월 18일 전까지 같은 링크로 다시 답변해 주시면 좌석을 업데이트해 드릴게요.", "rsvp_eyebrow": "참석 여부", "rsvp_title": "함께해 주실 건가요?", "rsvp_sub": "2027년 8월 18일까지 답변 부탁드려요.", "lbl_name": "성함", "ph_name": "성함을 적어 주세요", "lbl_attend": "참석하시나요?", "att_yes": "기쁘게 참석합니다", "att_no": "아쉽지만 불참합니다", "lbl_guests": "함께 오시는 인원 (본인 포함)", "lbl_meal": "식사 선택", "meal_1": "사과주 조림 치킨", "meal_2": "허브 크러스트 연어", "meal_3": "컨서버토리 리조토 (채식)", "meal_4": "비건", "lbl_song": "신나게 춤출 노래 한 곡 (선택)", "ph_song": "가수 — 곡명", "lbl_message": "신랑 신부에게 한마디 (선택)", "ph_message": "축하의 한마디를 남겨 주세요…", "btn_submit": "답변 보내기", "err_name": "성함을 적어 주세요.", "err_attend": "참석 여부를 선택해 주세요.", "thanks_title": "{name}님, 감사합니다!", "thanks_yes": "함께 축하할 그날이 기다려져요.", "thanks_no": "아쉽지만, 알려 주셔서 고마워요.", "btn_edit": "답변 수정하기", "party": "일행 {n}명", "toast_rsvp": "답변이 저장되었습니다", "aria_minus": "인원 줄이기", "aria_plus": "인원 늘리기", "footer_inquiries": "문의", "reveal_eyebrow": "오직 여러분을 위해", "reveal_title_a": "진주와 금빛 아래", "reveal_title_b": "감춰진 날", "reveal_hint": "긁어보세요", "reveal_skip": "살며시 들어 올려 보기", "reveal_revealed": "마음에 조용히 새긴 날 — 그날 뵙기를 기다립니다.", "scratch_aria": "레이스 필리그리 테두리의 진주빛 타원 메달리온 — 손가락으로 문질러 결혼 날짜를 확인하세요", "cal_keep": "이 날을 간직하기", "cal_menu_aria": "캘린더 선택", "cal_google": "구글 캘린더", "cal_apple": "애플 캘린더 (.ics)", "cal_yahoo": "야후 캘린더", "cal_outlook": "아웃룩 (.ics)", "pk_seal_aria": "청첩장 열기", "pk_open_btn": "청첩장 들어가기", "pk_card_day": "토요일", "pk_card_place": "더 글래스 컨서버토리 · 캘리포니아 카멜바이더시"},
+    es: {"doc_title": "Claire y Thomas · 18 de septiembre de 2027", "lang_aria": "Elegir idioma", "hero_families": "Junto a sus familias", "hero_invite": "tienen el honor de invitarte", "hero_name_a": "Claire", "hero_name_b": "Thomas", "hero_date": "Sábado · 18 de septiembre de 2027", "hero_place": "The Glass Conservatory · Carmel-by-the-Sea, California", "hero_scroll": "Desliza", "img_alt_arch": "Ilustración a pluma de un gran invernadero victoriano de cristal con cúpula, ventanales en arco y lirios blancos en el jardín", "img_alt_booth": "Tira de fotomatón en blanco y negro con tres fotos: una pareja riendo, besándose en la mejilla y tocando sus frentes", "img_alt_interior": "Dibujo a pluma del interior del invernadero de cristal preparado para una cena de boda, con una larga mesa a la luz de las velas bajo la cúpula", "img_alt_flatlay": "Tarjeta gatefold crema abierta con bordes de encaje Chantilly y lazo de satén champán, un broche de camafeo de perla en el centro y un sello de cera blanco al lado", "cd_eyebrow": "Hasta el sí, quiero", "cd_days": "Días", "cd_hours": "Horas", "cd_min": "Minutos", "cd_sec": "Segundos", "cd_today": "¡Hoy es el día — nos casamos!", "cd_date": "18 · 09 · 2027 — a las cuatro de la tarde", "inv_eyebrow": "La invitación", "inv_lead": "Junto a sus familias", "inv_name_a": "Claire Marie Laurent", "inv_name_b": "Thomas Edward Whitaker", "inv_and": "y", "inv_body": "se complacen en invitarle a la celebración de su matrimonio", "inv_date": "Sábado, 18 de septiembre · dos mil veintisiete", "inv_time": "a las cuatro de la tarde", "inv_place": "The Glass Conservatory · Carmel-by-the-Sea, California", "inv_note": "De un paraguas prestado en la puerta de una librería a esta noche entre los lirios: no podemos esperar para comenzar el resto de nuestra historia a tu lado.", "inv_sign": "Con amor, Claire y Thomas", "story_eyebrow": "Nuestra historia", "story_title_a": "Comenzó entre los estantes de una", "story_title_b": "pequeña librería.", "story_p": "Carmel, otoño de 2020. Claire buscó el último ejemplar de un libro de poesía; Thomas buscó el mismo. Dos cafés después, ninguno había terminado de discutir sobre el final — y ninguno quería. Seis años, tres apartamentos frente al mar y un spaniel muy consentido después, él se arrodilló bajo la cúpula de cristal, justo antes de que florecieran los lirios.", "story_caption": "Fotomatón, Carmel — verano de 2026", "ms1_title": "El último ejemplar", "ms1_line": "Otoño de 2020 — una librería, dos manos sobre el mismo libro.", "ms2_title": "Domingos junto al mar", "ms2_line": "Cada año desde entonces: café en la misma ventana, paseos por Scenic Road.", "ms3_title": "Ella dijo sí", "ms3_line": "Primavera de 2026 — bajo la cúpula de cristal, entre lirios blancos.", "venue_eyebrow": "El lugar", "venue_title_a": "The", "venue_title_b": "Glass Conservatory", "venue_sub": "Un invernadero victoriano junto al mar — hierro, cristal y lirios blancos, con la luz de California entrando por la cúpula.", "venue_name": "The Glass Conservatory", "venue_addr": "Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "venue_btn": "Abrir en Google Maps", "venue_fig_cap": "The Glass Conservatory, dispuesto para la cena", "day_eyebrow": "El gran día", "day_title_a": "Sábado,", "day_title_b": "18 de septiembre.", "menu_kicker": "Orden del día", "t1_time": "4:00 PM", "t1_title": "Ceremonia", "t1_desc": "Bajo la cúpula de cristal", "t2_time": "5:00 PM", "t2_title": "Champán y aperitivos", "t2_desc": "La terraza del invernadero", "t3_time": "6:30 PM", "t3_title": "Cena a la luz de las velas", "t3_desc": "Mesas largas entre los lirios", "t4_time": "8:30 PM", "t4_title": "Baile", "t4_desc": "Hasta la última canción", "cal_btn": "Añadir al calendario", "cal_toast": "Archivo de calendario guardado (.ics)", "cal_title": "Claire y Thomas — Boda", "cal_location": "The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "cal_desc": "Ceremonia 4:00 PM · Champán y aperitivos · Cena · Baile. Etiqueta formal en marfil, champán y espresso.", "dress_eyebrow": "Código de vestimenta", "dress_title_a": "Etiqueta formal en", "dress_title_b": "marfil y champán", "dress_desc": "Traje formal de noche en marfil, perla, champán y espresso. Reserva el blanco puro para la novia. La terraza y el camino del jardín están pavimentados: tacones o pisos elegantes, ambos funcionan.", "dress_note": "Los tonos neutros suaves son bienvenidos — un toque de salvia lirio queda precioso.", "sw_iname": "Marfil Chantilly", "sw_pearl": "Perla Antigua", "sw_champ": "Champán Cálido", "sw_esp": "Carbón Espresso", "sw_sage": "Salvia Lirio", "stay_eyebrow": "Dónde alojarse", "stay_title_a": "Habitaciones junto al", "stay_title_b": "mar.", "stay_sub": "Hemos reservado un pequeño bloque de habitaciones en cada uno — menciona a Claire y Thomas al reservar.", "stay_h1_name": "The Cypress & Salt Inn", "stay_h1_meta": "A 4 minutos a pie del invernadero · desde $385 / noche", "stay_h1_note": "Una posada de doce habitaciones entre cipreses y jazmín silvestre, con una terraza para el desayuno frente al mar.", "stay_h1_btn": "Ver en el mapa", "stay_h2_name": "Villa Marigold, Carmel", "stay_h2_meta": "A 6 minutos en coche · desde $420 / noche", "stay_h2_note": "Una villa tranquila de siete suites con salón-biblioteca y bodega con chimenea para una mañana tranquila después del baile.", "stay_h2_btn": "Ver en el mapa", "faq_eyebrow": "Conviene saber", "faq_title": "Preguntas", "q1": "¿Puedo llevar acompañante?", "a1": "Tu invitación reserva asientos para los nombres de tu sobre. Si deseas venir con alguien, escríbenos y haremos lo posible.", "q2": "¿Qué debo llevar puesto?", "a2": "Etiqueta formal en tonos marfil, perla, champán y espresso. Reserva el blanco puro para la novia; tacones o pisos elegantes van bien con el invernadero.", "q3": "¿Están invitados los niños?", "a3": "Adoramos a los más pequeños, pero esta será una velada solo para adultos, salvo familia directa.", "q4": "¿Dónde puedo aparcar?", "a4": "Hay servicio de aparcacoches gratuito en la puerta del invernadero desde las 3:15 PM, y el camino del jardín hasta la cúpula es corto y llano.", "q5": "¿Puedo cambiar mi respuesta más tarde?", "a5": "Por supuesto. Vuelve a responder desde este mismo enlace antes del 18 de agosto de 2027 y actualizaremos tu asiento.", "rsvp_eyebrow": "Confirmación", "rsvp_title": "¿Nos acompañarás?", "rsvp_sub": "Confirma antes del 18 de agosto de 2027.", "lbl_name": "Nombre completo", "ph_name": "Tu nombre", "lbl_attend": "¿Asistirás?", "att_yes": "Acepta con alegría", "att_no": "Lamenta no poder asistir", "lbl_guests": "Invitados, incluido tú", "lbl_meal": "Preferencia de menú", "meal_1": "Pollo estofado en sidra", "meal_2": "Salmón con costra de hierbas", "meal_3": "Risotto del invernadero (vegetariano)", "meal_4": "Vegano", "lbl_song": "Una canción que te haga bailar (opcional)", "ph_song": "Artista — Canción", "lbl_message": "Una nota para los novios (opcional)", "ph_message": "Envía tu cariño…", "btn_submit": "Enviar confirmación", "err_name": "Por favor, indica tu nombre.", "err_attend": "Dinos si podrás venir.", "thanks_title": "¡Gracias, {name}!", "thanks_yes": "Estamos deseando celebrarlo contigo.", "thanks_no": "Te echaremos de menos — gracias por avisarnos.", "btn_edit": "Editar respuesta", "party": "Grupo de {n}", "toast_rsvp": "Confirmación guardada", "aria_minus": "Quitar un invitado", "aria_plus": "Añadir un invitado", "footer_inquiries": "Consultas", "reveal_eyebrow": "Reservado para ti", "reveal_title_a": "Una fecha guardada bajo", "reveal_title_b": "perla y oro", "reveal_hint": "Raspa", "reveal_skip": "Levantar con suavidad para ver", "reveal_revealed": "Grabado con ternura en la memoria — te esperamos.", "scratch_aria": "Un medallón ovalado con orla de encaje y lámina de perla — frótalo con el dedo para revelar la fecha de la boda", "cal_keep": "Guardar esta fecha", "cal_menu_aria": "Elegir calendario", "cal_google": "Google Calendar", "cal_apple": "Apple Calendar (.ics)", "cal_yahoo": "Yahoo Calendar", "cal_outlook": "Outlook (.ics)", "pk_seal_aria": "Abrir la invitación", "pk_open_btn": "Entrar en la invitación", "pk_card_day": "Sábado", "pk_card_place": "The Glass Conservatory · Carmel-by-the-Sea"},
+    fr: {"doc_title": "Claire & Thomas · 18 septembre 2027", "lang_aria": "Choisir la langue", "hero_families": "Avec leurs familles", "hero_invite": "ont le plaisir de vous convier", "hero_name_a": "Claire", "hero_name_b": "Thomas", "hero_date": "Samedi · 18 septembre 2027", "hero_place": "The Glass Conservatory · Carmel-by-the-Sea, Californie", "hero_scroll": "Défiler", "img_alt_arch": "Illustration à la plume d’une grande serre victorienne en verre, avec coupole, fenêtres en arc et lys blancs dans le jardin", "img_alt_booth": "Bande de photomaton en noir et blanc en trois cases : un couple riant, s’embrassant sur la joue et front contre front", "img_alt_interior": "Dessin à la plume de l’intérieur de la serre de verre dressée pour un dîner de mariage, avec une longue table aux chandelles sous la coupole", "img_alt_flatlay": "Carte pliante crème ouverte bordée de dentelle Chantilly et nouée d’un ruban de satin champagne, un broche camée perle au centre et un sceau de cire blanc à côté", "cd_eyebrow": "Jusqu’au « oui »", "cd_days": "Jours", "cd_hours": "Heures", "cd_min": "Minutes", "cd_sec": "Secondes", "cd_today": "C’est le grand jour — nous nous marions !", "cd_date": "18 · 09 · 2027 — quatre heures de l’après-midi", "inv_eyebrow": "L’invitation", "inv_lead": "Avec leurs familles", "inv_name_a": "Claire Marie Laurent", "inv_name_b": "Thomas Edward Whitaker", "inv_and": "et", "inv_body": "vous prient de leur faire l’honneur d’assister à la célébration de leur mariage", "inv_date": "Samedi 18 septembre · deux mille vingt-sept", "inv_time": "à quatre heures de l’après-midi", "inv_place": "The Glass Conservatory · Carmel-by-the-Sea, Californie", "inv_note": "D’un parapluie prêté devant une librairie à cette soirée parmi les lys — nous avons hâte d’écrire la suite de notre histoire à vos côtés.", "inv_sign": "Avec amour, Claire & Thomas", "story_eyebrow": "Notre histoire", "story_title_a": "Tout a commencé entre les rayons d’une", "story_title_b": "petite librairie.", "story_p": "Carmel, automne 2020. Claire tendit la main vers le dernier exemplaire d’un recueil de poèmes ; Thomas aussi. Deux cafés plus tard, aucun n’avait fini de discuter de la fin — et aucun ne le souhaitait. Six ans, trois appartements face à la mer et un épagneul terriblement gâté plus tard, il lui a demandé sa main sous la coupole de verre, juste avant la floraison des lys.", "story_caption": "Photomaton, Carmel — été 2026", "ms1_title": "Le dernier exemplaire", "ms1_line": "Automne 2020 — une librairie, deux mains sur le même livre.", "ms2_title": "Les dimanches au bord de la mer", "ms2_line": "Chaque année depuis : café à la même fenêtre, promenades sur Scenic Road.", "ms3_title": "Elle a dit oui", "ms3_line": "Printemps 2026 — sous la coupole de verre, entourés de lys blancs.", "venue_eyebrow": "Le lieu", "venue_title_a": "The", "venue_title_b": "Glass Conservatory", "venue_sub": "Une serre victorienne face à la mer — fer, verre et lys blancs, avec la lumière de Californie qui traverse la coupole.", "venue_name": "The Glass Conservatory", "venue_addr": "Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "venue_btn": "Ouvrir dans Google Maps", "venue_fig_cap": "The Glass Conservatory, dressé pour le dîner", "day_eyebrow": "Le jour J", "day_title_a": "Samedi", "day_title_b": "18 septembre.", "menu_kicker": "Ordre du jour", "t1_time": "16 h 00", "t1_title": "Cérémonie", "t1_desc": "Sous la coupole de verre", "t2_time": "17 h 00", "t2_title": "Champagne & canapés", "t2_desc": "La terrasse de la serre", "t3_time": "18 h 30", "t3_title": "Dîner aux chandelles", "t3_desc": "De longues tables parmi les lys", "t4_time": "20 h 30", "t4_title": "Danse", "t4_desc": "Jusqu’à la dernière chanson", "cal_btn": "Ajouter au calendrier", "cal_toast": "Fichier calendrier enregistré (.ics)", "cal_title": "Claire & Thomas — Mariage", "cal_location": "The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "cal_desc": "Cérémonie 16 h · Champagne & canapés · Dîner · Danse. Tenue de soirée ivoire, champagne et espresso.", "dress_eyebrow": "Tenue", "dress_title_a": "Tenue de soirée", "dress_title_b": "ivoire & champagne", "dress_desc": "Tenue formelle de soirée dans les tons ivoire, perle, champagne et espresso. Merci de laisser le blanc pur à la mariée. La terrasse et le chemin du jardin sont pavés : talons ou souliers plats élégants conviendront.", "dress_note": "Les neutres doux sont bienvenus — une touche de sauge lys est ravissante.", "sw_iname": "Ivoire Chantilly", "sw_pearl": "Perle Ancienne", "sw_champ": "Champagne Chaud", "sw_esp": "Charbon Espresso", "sw_sage": "Sauge Lys", "stay_eyebrow": "Où dormir", "stay_title_a": "Des chambres face à la", "stay_title_b": "mer.", "stay_sub": "Un petit bloc de chambres est réservé dans chacun — mentionnez Claire & Thomas à la réservation.", "stay_h1_name": "The Cypress & Salt Inn", "stay_h1_meta": "À 4 minutes à pied de la serre · à partir de 385 $ / nuit", "stay_h1_note": "Une auberge de douze chambres entourée de cyprès et de jasmin sauvage, avec une terrasse petit-déjeuner face à l’eau.", "stay_h1_btn": "Voir sur la carte", "stay_h2_name": "Villa Marigold, Carmel", "stay_h2_meta": "À 6 minutes en voiture · à partir de 420 $ / nuit", "stay_h2_note": "Une villa paisible de sept suites, avec salon-bibliothèque et cave au coin du feu pour un matin tranquille après la danse.", "stay_h2_btn": "Voir sur la carte", "faq_eyebrow": "Bon à savoir", "faq_title": "Questions", "q1": "Puis-je venir avec un accompagnant ?", "a1": "Votre invitation réserve des places pour les noms inscrits sur votre enveloppe. Si vous souhaitez venir accompagné, écrivez-nous et nous ferons au mieux.", "q2": "Que dois-je porter ?", "a2": "Tenue de soirée dans les tons ivoire, perle, champagne et espresso. Merci de laisser le blanc pur à la mariée ; talons ou souliers plats élégants conviennent à la serre.", "q3": "Les enfants sont-ils invités ?", "a3": "Nous adorons les petits, mais cette soirée sera réservée aux adultes, hormis la famille proche.", "q4": "Où se garer ?", "a4": "Un voiturier gratuit vous attend à la grille de la serre à partir de 15 h 15, et le chemin du jardin jusqu’à la coupole est court et plat.", "q5": "Puis-je modifier ma réponse plus tard ?", "a5": "Bien sûr. Répondez à nouveau via ce même lien avant le 18 août 2027 et nous mettrons à jour votre place.", "rsvp_eyebrow": "RSVP", "rsvp_title": "Serez-vous des nôtres ?", "rsvp_sub": "Merci de répondre avant le 18 août 2027.", "lbl_name": "Nom complet", "ph_name": "Votre nom", "lbl_attend": "Serez-vous présent ?", "att_yes": "Avec joie, je serai là", "att_no": "À regret, je ne pourrai pas venir", "lbl_guests": "Invités, vous compris", "lbl_meal": "Choix du menu", "meal_1": "Poulet braisé au cidre", "meal_2": "Saumon en croûte d’herbes", "meal_3": "Risotto de la serre (végétarien)", "meal_4": "Végétalien", "lbl_song": "Une chanson qui vous fera danser (facultatif)", "ph_song": "Artiste — Chanson", "lbl_message": "Un mot pour les mariés (facultatif)", "ph_message": "Envoyez votre affection…", "btn_submit": "Envoyer la réponse", "err_name": "Merci d’indiquer votre nom.", "err_attend": "Merci de nous dire si vous pourrez venir.", "thanks_title": "Merci, {name} !", "thanks_yes": "Nous avons hâte de fêter cela avec vous.", "thanks_no": "Vous allez nous manquer — merci de nous avoir prévenus.", "btn_edit": "Modifier la réponse", "party": "Table de {n}", "toast_rsvp": "Réponse enregistrée", "aria_minus": "Retirer un invité", "aria_plus": "Ajouter un invité", "footer_inquiries": "Renseignements", "reveal_eyebrow": "Réservé pour vous", "reveal_title_a": "Une date gardée sous", "reveal_title_b": "perle & or", "reveal_hint": "Grattez", "reveal_skip": "Soulever doucement pour voir", "reveal_revealed": "Gravé tout en douceur dans la mémoire — nous vous attendons.", "scratch_aria": "Un médaillon ovale festonné, bordé de dentelle et feuille de perle — frottez-le du doigt pour révéler la date du mariage", "cal_keep": "Garder cette date", "cal_menu_aria": "Choisir un calendrier", "cal_google": "Google Calendar", "cal_apple": "Apple Calendar (.ics)", "cal_yahoo": "Yahoo Calendar", "cal_outlook": "Outlook (.ics)", "pk_seal_aria": "Ouvrir l’invitation", "pk_open_btn": "Entrer dans l’invitation", "pk_card_day": "Samedi", "pk_card_place": "The Glass Conservatory · Carmel-by-the-Sea"},
+    jp: {"doc_title": "クレア & トーマス · 2027年9月18日", "lang_aria": "言語を選択", "hero_families": "両家の家族とともに", "hero_invite": "皆さまを心よりご招待申し上げます", "hero_name_a": "Claire", "hero_name_b": "Thomas", "hero_date": "2027年9月18日 土曜日", "hero_place": "ザ・グラス・コンサーバトリー · カリフォルニア州カーメル・バイ・ザ・シー", "hero_scroll": "スクロール", "img_alt_arch": "ドーム屋根とアーチ窓、庭の白いユリを描いたヴィクトリア朝のガラス温室のペン画", "img_alt_booth": "笑い合う、頬にキスをする、額を寄せる二人を収めた白黒のフォトブース3コマ", "img_alt_interior": "ガラスドームの下に長いキャンドルテーブルが整えられた温室の内部を描いたペン画", "img_alt_flatlay": "シャンティレースの縁取りとシャンパンサテンのリボンで留めたクリーム色のゲートフォールドカード、中央にパールカメオのブローチと隣に白いワックスシール", "cd_eyebrow": "「はい」と誓う日まで", "cd_days": "日", "cd_hours": "時間", "cd_min": "分", "cd_sec": "秒", "cd_today": "今日がその日です — 結婚式を挙げます！", "cd_date": "18 · 09 · 2027 — 午後4時", "inv_eyebrow": "ご招待", "inv_lead": "両家の家族とともに", "inv_name_a": "Claire Marie Laurent", "inv_name_b": "Thomas Edward Whitaker", "inv_and": "ならびに", "inv_body": "皆さまを二人の結婚を祝う会に心よりご招待申し上げます", "inv_date": "2027年9月18日（土）", "inv_time": "午後4時より", "inv_place": "ザ・グラス・コンサーバトリー · カリフォルニア州カーメル・バイ・ザ・シー", "inv_note": "雨の書店の軒先で借りた一本の傘から、ユリに囲まれたこの夜まで — これからの物語を皆さまと一緒に始められる日を楽しみにしています。", "inv_sign": "愛を込めて、Claire & Thomas", "story_eyebrow": "私たちの物語", "story_title_a": "小さな書店の棚の間で", "story_title_b": "始まりました。", "story_p": "2020年秋、カーメル。クレアとトーマスは詩集の最後の一冊に同時に手を伸ばしました。コーヒーを二杯飲んでも結末をめぐる言い争いは終わらず、どちらも終わらせたくありませんでした。6年、海を望む3つの住まい、甘やかされたスパニエル1匹を経て — ユリが咲く直前、彼はガラスドームの下でプロポーズしました。", "story_caption": "フォトブース、カーメル — 2026年夏", "ms1_title": "最後の一冊", "ms1_line": "2020年秋 — 一軒の書店、同じ本に触れた二人の手。", "ms2_title": "海辺の日曜日", "ms2_line": "それから毎年、同じ窓辺のコーヒーとシーニック・ロードの散歩。", "ms3_title": "「はい」と答えた日", "ms3_line": "2026年春 — 白いユリに囲まれたガラスドームの下で。", "venue_eyebrow": "会場", "venue_title_a": "ザ・", "venue_title_b": "グラス・コンサーバトリー", "venue_sub": "海辺のヴィクトリア朝ガラス温室 — 鉄とガラス、白いユリ、そしてドームから降り注ぐカリフォルニアの光。", "venue_name": "The Glass Conservatory", "venue_addr": "Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "venue_btn": "Google マップで開く", "venue_fig_cap": "ディナーの準備が整ったグラス・コンサーバトリー", "day_eyebrow": "当日のご案内", "day_title_a": "9月18日、", "day_title_b": "土曜日。", "menu_kicker": "当日の流れ", "t1_time": "16:00", "t1_title": "挙式", "t1_desc": "ガラスドームの下で", "t2_time": "17:00", "t2_title": "シャンパン & カナッペ", "t2_desc": "温室のテラスにて", "t3_time": "18:30", "t3_title": "キャンドルのディナー", "t3_desc": "ユリに囲まれた長いテーブル", "t4_time": "20:30", "t4_title": "ダンス", "t4_desc": "最後の一曲まで", "cal_btn": "カレンダーに追加", "cal_toast": "カレンダーファイルを保存しました（.ics）", "cal_title": "Claire & Thomas 結婚式", "cal_location": "The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "cal_desc": "挙式 16:00 · シャンパン & カナッペ · ディナー · ダンス。ドレスコードはアイボリー・シャンパン・エスプレッソのブラックタイ。", "dress_eyebrow": "ドレスコード", "dress_title_a": "ブラックタイ、", "dress_title_b": "アイボリー & シャンパン", "dress_desc": "アイボリー、パール、シャンパン、エスプレッソの色合いのフォーマルな夜会服でお越しください。純白は花嫁のために残していただけますようお願いいたします。テラスと庭の小道は舗装されているので、ヒールでもフラットでも快適です。", "dress_note": "やわらかなニュートラルカラーも歓迎です — リリーセージを少し添えても素敵です。", "sw_iname": "アイボリー・シャンティ", "sw_pearl": "アンティークパール", "sw_champ": "ウォームシャンパン", "sw_esp": "エスプレッソチャコール", "sw_sage": "リリーセージ", "stay_eyebrow": "宿泊のご案内", "stay_title_a": "海辺の", "stay_title_b": "宿。", "stay_sub": "各宿に少数の部屋を押さえています — ご予約の際は Claire & Thomas とお伝えください。", "stay_h1_name": "The Cypress & Salt Inn", "stay_h1_meta": "温室から徒歩4分 · 1泊 $385〜", "stay_h1_note": "糸杉と野ジャスミンに包まれた12室のコテージ・イン。海を望むテラスで朝食を。", "stay_h1_btn": "地図で見る", "stay_h2_name": "Villa Marigold, Carmel", "stay_h2_meta": "車で6分 · 1泊 $420〜", "stay_h2_note": "7スイートの静かな庭園ヴィラ。ライブラリーラウンジと暖炉のあるセラーで、ダンスの後の朝をゆっくりと。", "stay_h2_btn": "地図で見る", "faq_eyebrow": "ご案内", "faq_title": "よくあるご質問", "q1": "同伴者を連れて行けますか？", "a1": "ご招待状には封筒に記されたお名前分のお席をご用意しています。どなたかとご一緒にいらっしゃりたい場合は、お気軽にご連絡ください。できる限り対応いたします。", "q2": "ドレスコードは？", "a2": "アイボリー、パール、シャンパン、エスプレッソの色合いのブラックタイです。純白は花嫁のために残してください。温室にはヒールでもエレガントなフラットでもお似合いです。", "q3": "子どもは招待されていますか？", "a3": "お子さまもとても大切ですが、今回は近親を除き大人だけの夜会となります。", "q4": "駐車場はありますか？", "a4": "15:15より温室の門で無料のバレットパーキングをご利用いただけます。ドームまでの庭の小道は短く平坦です。", "q5": "後から出欠を変更できますか？", "a5": "もちろんです。2027年8月18日までに同じリンクから再度ご回答いただければ、お席を更新いたします。", "rsvp_eyebrow": "RSVP", "rsvp_title": "ご出席いただけますか？", "rsvp_sub": "2027年8月18日までにご回答ください。", "lbl_name": "お名前", "ph_name": "お名前をご記入ください", "lbl_attend": "ご出席は？", "att_yes": "喜んで出席します", "att_no": "残念ながら欠席します", "lbl_guests": "ご同伴を含む人数", "lbl_meal": "お食事のご希望", "meal_1": "シードル煮込みのチキン", "meal_2": "ハーブクラストのサーモン", "meal_3": "温室のリゾット（ベジタリアン）", "meal_4": "ヴィーガン", "lbl_song": "踊りたくなる一曲（任意）", "ph_song": "アーティスト — 曲名", "lbl_message": "お二人へのメッセージ（任意）", "ph_message": "お祝いの言葉をお寄せください…", "btn_submit": "回答を送る", "err_name": "お名前をご記入ください。", "err_attend": "ご出席の有無をお選びください。", "thanks_title": "{name} さま、ありがとうございます！", "thanks_yes": "一緒にお祝いできる日を楽しみにしています。", "thanks_no": "寂しくなりますが、お知らせいただきありがとうございます。", "btn_edit": "回答を修正", "party": "{n}名さま", "toast_rsvp": "回答を保存しました", "aria_minus": "人数を減らす", "aria_plus": "人数を増やす", "footer_inquiries": "お問い合わせ", "reveal_eyebrow": "あなたのために", "reveal_title_a": "パールと金の下に", "reveal_title_b": "しまわれた日", "reveal_hint": "こする", "reveal_skip": "そっとめくって見る", "reveal_revealed": "記憶にそっと刻んで — お会いできる日を待っています。", "scratch_aria": "レースのフィリグリー縁取りがついた真珠色の楕円メダリオン — 指でなぞって結婚式の日付を現します", "cal_keep": "この日を留める", "cal_menu_aria": "カレンダーを選ぶ", "cal_google": "Google カレンダー", "cal_apple": "Apple カレンダー (.ics)", "cal_yahoo": "Yahoo カレンダー", "cal_outlook": "Outlook (.ics)", "pk_seal_aria": "招待状を開く", "pk_open_btn": "招待状を開く", "pk_card_day": "土曜日", "pk_card_place": "ザ・グラス・コンサーバトリー · カリフォルニア州カーメル・バイ・ザ・シー"},
+    zh: {"doc_title": "Claire & Thomas · 2027年9月18日", "lang_aria": "选择语言", "hero_families": "与双方家人一同", "hero_invite": "诚挚邀请您", "hero_name_a": "Claire", "hero_name_b": "Thomas", "hero_date": "2027年9月18日 星期六", "hero_place": "玻璃温室 · 加州卡梅尔海边小镇", "hero_scroll": "向下滑动", "img_alt_arch": "一幅钢笔插画：宏伟的维多利亚玻璃温室，穹顶与拱形玻璃窗，庭中盛开着白色百合", "img_alt_booth": "黑白拍照亭三格照片：一对情侣大笑、亲吻脸颊、额头相抵", "img_alt_interior": "钢笔插画：玻璃温室内部摆好婚宴长桌，烛光餐桌位于玻璃穹顶之下", "img_alt_flatlay": "打开的奶油色折页卡，边缘饰有尚蒂伊蕾丝并系着香槟色缎带蝴蝶结，中央是珍珠浮雕胸针，旁边是一枚白色火漆印", "cd_eyebrow": "直到我们说“我愿意”", "cd_days": "天", "cd_hours": "时", "cd_min": "分", "cd_sec": "秒", "cd_today": "就是今天——我们结婚啦！", "cd_date": "18 · 09 · 2027 — 下午四点", "inv_eyebrow": "请柬", "inv_lead": "双方家人谨邀", "inv_name_a": "Claire Marie Laurent", "inv_name_b": "Thomas Edward Whitaker", "inv_and": "与", "inv_body": "诚邀您莅临见证他们的婚礼庆典", "inv_date": "二零二七年九月十八日 · 星期六", "inv_time": "下午四点", "inv_place": "玻璃温室 · 加州卡梅尔海边小镇", "inv_note": "从雨天书店门口借出的一把伞，到今晚百合丛中的相聚——我们期盼与您一同书写接下来的故事。", "inv_sign": "爱你们的，Claire 与 Thomas", "story_eyebrow": "我们的故事", "story_title_a": "一切始于一家小小书店的", "story_title_b": "书架之间。", "story_p": "2020年秋，卡梅尔。克莱尔伸手去拿最后一本诗集，托马斯也伸出了手。两杯咖啡之后，两人还没争论完结局——也都不愿就此结束。六年、三间海景公寓和一只被宠坏的猎犬之后，在百合花即将盛开之时，他在玻璃穹顶下向她求婚。", "story_caption": "拍照亭，卡梅尔 — 2026年夏", "ms1_title": "最后一本", "ms1_line": "2020年秋 — 一家书店，两只手同时伸向同一本书。", "ms2_title": "海边的星期天", "ms2_line": "从那以后每年：同一扇窗边的咖啡，沿着海滨路散步。", "ms3_title": "她说“愿意”", "ms3_line": "2026年春 — 在白色百合环绕的玻璃穹顶下。", "venue_eyebrow": "婚礼场地", "venue_title_a": "玻璃", "venue_title_b": "温室", "venue_sub": "海边的维多利亚式玻璃温室——铁艺、玻璃与白色百合，加州阳光从穹顶倾泻而下。", "venue_name": "The Glass Conservatory", "venue_addr": "Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "venue_btn": "在谷歌地图中打开", "venue_fig_cap": "为晚宴布置好的玻璃温室", "day_eyebrow": "婚礼日程", "day_title_a": "九月十八日，", "day_title_b": "星期六。", "menu_kicker": "当日流程", "t1_time": "下午 4:00", "t1_title": "婚礼仪式", "t1_desc": "玻璃穹顶之下", "t2_time": "下午 5:00", "t2_title": "香槟与小点", "t2_desc": "温室露台", "t3_time": "下午 6:30", "t3_title": "烛光晚宴", "t3_desc": "百合丛中的长桌", "t4_time": "下午 8:30", "t4_title": "舞会", "t4_desc": "直到最后一曲", "cal_btn": "添加到日历", "cal_toast": "日历文件已保存（.ics）", "cal_title": "Claire & Thomas 婚礼", "cal_location": "The Glass Conservatory, Ocean Avenue & Scenic Road, Carmel-by-the-Sea, CA 93921", "cal_desc": "仪式 16:00 · 香槟与小点 · 晚宴 · 舞会。正装出席，象牙白、香槟色与浓咖啡色。", "dress_eyebrow": "着装要求", "dress_title_a": "正装：", "dress_title_b": "象牙白与香槟色", "dress_desc": "请着象牙白、珍珠白、香槟色与浓咖啡色调的正式晚礼服。纯白色请留给新娘。露台与花园小径均有铺装，细高跟与优雅平底鞋皆可。", "dress_note": "柔和的中性色同样欢迎——点缀一抹百合鼠尾草绿也很动人。", "sw_iname": "象牙白尚蒂伊", "sw_pearl": "古董珍珠", "sw_champ": "暖香槟", "sw_esp": "浓咖啡炭黑", "sw_sage": "百合鼠尾草", "stay_eyebrow": "住宿推荐", "stay_title_a": "海边的", "stay_title_b": "客房。", "stay_sub": "两家均预留了少量房间——预订时请提及 Claire & Thomas。", "stay_h1_name": "The Cypress & Salt Inn", "stay_h1_meta": "距温室步行4分钟 · 每晚 $385 起", "stay_h1_note": "十二间客房的乡间小栈，被柏树与野茉莉环绕，海景露台供应早餐。", "stay_h1_btn": "在地图上查看", "stay_h2_name": "Villa Marigold, Carmel", "stay_h2_meta": "车程6分钟 · 每晚 $420 起", "stay_h2_note": "七间套房的安静花园别墅，设有图书室休息厅与壁炉酒窖，舞会后可享悠闲清晨。", "stay_h2_btn": "在地图上查看", "faq_eyebrow": "须知", "faq_title": "常见问题", "q1": "可以带一位同伴吗？", "a1": "请柬已按信封上所列姓名预留座位。若您希望携伴出席，请写信告诉我们，我们会尽力安排。", "q2": "应该穿什么？", "a2": "象牙白、珍珠白、香槟色与浓咖啡色调的正装。纯白色请留给新娘；细高跟或优雅平底鞋都很适合温室。", "q3": "孩子可以参加吗？", "a3": "我们很喜欢小朋友，但此次晚宴仅限成人参加，直系亲属除外。", "q4": "在哪里停车？", "a4": "下午 3:15 起温室门口提供免费代客泊车，通往穹顶的花园小径短而平坦。", "q5": "之后可以更改回复吗？", "a5": "当然可以。请在 2027年8月18日前通过同一链接再次回复，我们会为您更新座位。", "rsvp_eyebrow": "出席回复", "rsvp_title": "您会来吗？", "rsvp_sub": "请于 2027年8月18日前回复。", "lbl_name": "姓名", "ph_name": "请填写您的姓名", "lbl_attend": "您会出席吗？", "att_yes": "欣然赴约", "att_no": "遗憾缺席", "lbl_guests": "出席人数（含您本人）", "lbl_meal": "餐点偏好", "meal_1": "苹果酒炖鸡", "meal_2": "香草酥皮三文鱼", "meal_3": "温室烩饭（素食）", "meal_4": "纯素", "lbl_song": "想让您起舞的一首歌（选填）", "ph_song": "歌手 — 歌名", "lbl_message": "给新人的留言（选填）", "ph_message": "请写下您的祝福…", "btn_submit": "发送回复", "err_name": "请填写您的姓名。", "err_attend": "请告知我们您能否出席。", "thanks_title": "{name}，谢谢您！", "thanks_yes": "我们迫不及待与您一同庆祝。", "thanks_no": "我们会想念您——感谢您告知我们。", "btn_edit": "修改回复", "party": "共 {n} 位", "toast_rsvp": "回复已保存", "aria_minus": "减少一位", "aria_plus": "增加一位", "footer_inquiries": "咨询", "reveal_eyebrow": "为你留的席位", "reveal_title_a": "藏在珍珠与金箔下的", "reveal_title_b": "那一天", "reveal_hint": "轻刮", "reveal_skip": "轻轻揭开查看", "reveal_revealed": "已悄然印在心上 — 我们等你。", "scratch_aria": "一枚带蕾丝花边纹样的珍珠色椭圆浮雕章 — 用手指涂抹即可揭晓婚礼日期", "cal_keep": "留住这一天", "cal_menu_aria": "选择日历", "cal_google": "Google 日历", "cal_apple": "Apple 日历 (.ics)", "cal_yahoo": "Yahoo 日历", "cal_outlook": "Outlook (.ics)", "pk_seal_aria": "打开请柬", "pk_open_btn": "进入请柬", "pk_card_day": "星期六", "pk_card_place": "玻璃温室 · 加州卡梅尔海边小镇"}
   };
   var HTML_LANG = { en: 'en', kr: 'ko', es: 'es', fr: 'fr', jp: 'ja', zh: 'zh-Hans' };
 
@@ -1816,9 +1296,10 @@ var CONFIG = {
       var k = el.getAttribute('data-i18n');
       if (d[k] != null) el.textContent = d[k];
     });
-    /* hero place — venue on line 1, region on line 2 on phones (" · " separator hidden while stacked) */
-    var hp = document.querySelector('.hero-place');
-    if (hp) {
+    /* hero / opening-card place — venue on line 1, region on line 2 on phones (" · " separator hidden while stacked) */
+    ['.hero-place', '.vw-place'].forEach(function(sel){
+      var hp = document.querySelector(sel);
+      if (!hp) return;
       var hv = (hp.textContent || '').replace(/\s+/g, ' ').trim(), hi = hv.indexOf(' · ');
       if (hi > 0) {
         var h1 = document.createElement('span'); h1.className = 'hp-a'; h1.textContent = hv.slice(0, hi).trim();
@@ -1826,7 +1307,7 @@ var CONFIG = {
         var h2 = document.createElement('span'); h2.className = 'hp-b'; h2.textContent = hv.slice(hi + 3).trim();
         hp.textContent = ''; hp.appendChild(h1); hp.appendChild(hd); hp.appendChild(h2);
       }
-    }
+    });
     $$('[data-i18n-aria]').forEach(function(el){
       var k = el.getAttribute('data-i18n-aria');
       if (d[k] != null) el.setAttribute('aria-label', d[k]);
@@ -1845,6 +1326,8 @@ var CONFIG = {
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
     document.title = d.doc_title;
+    var langCodeEl = document.getElementById('lang-code'); if (langCodeEl) langCodeEl.textContent = String(lang).toUpperCase();
+    setLangMenu(false);
     if (submitted) renderThanks();
     updateCalendarLinks();
     safeSet(CONFIG.storage.langKey, lang);
@@ -1874,17 +1357,13 @@ var CONFIG = {
     var yEl = document.getElementById('cal-yahoo'); if (yEl) yEl.href = u.yahoo;
   }
 
-  /* ─────────────── Gatefold (pearl cameo clasp) ─────────────── */
-  var gatefold = $('#gatefold');
-  var claspBtn = $('#gf-clasp');
-  var gfOpen   = $('#gf-open');
-  var gfSkip   = $('#gf-skip');
-  var replayBtn = $('#replay');
-  var mainEl   = $('#main');
+  /* ─────────────── CH 00 · Opening — the 4-flap sculpted diamond lacefold ─────────────── */
+  var pocket = $('#pocket');
+  var sealBtn = $('#pk-seal');
+  var pkOpen = $('#pk-open');
+  var mainEl = $('#main');
   var isOpen = false;
-  var openTimers = [];
-
-  function clearOpenTimers(){ openTimers.forEach(clearTimeout); openTimers = []; }
+  var openTimer = null;
 
   function lockScroll(lock){
     document.documentElement.classList.toggle('is-locked', !!lock);
@@ -1908,55 +1387,53 @@ var CONFIG = {
     els.forEach(function(e){ if (!e.classList.contains('in')) revealObserver.observe(e); });
   }
 
-  function finishOpen(){
+  function openLacefold(){
+    if (!pocket || isOpen) return;
+    isOpen = true;
+    pocket.classList.add('is-opening');
+    clearTimeout(openTimer);
+    openTimer = setTimeout(function(){ if (pocket && !pocket.classList.contains('is-gone')) pocket.classList.add('is-open'); }, 1320);
+  }
+
+  function finishEnter(){
+    pocket.setAttribute('aria-hidden', 'true');
     lockScroll(false);
     document.body.classList.add('is-ready');
-    gatefold.setAttribute('aria-hidden', 'true');
-    gatefold.hidden = true;                       // removed from layout once faded (no stray scroll overflow)
-    if (mainEl) mainEl.focus({ preventScroll: true });
+    if (mainEl){ try { mainEl.focus({ preventScroll: true }); } catch(e){ try { mainEl.focus(); } catch(e2){} } }
     initReveal();
   }
 
-  function peekOn(){ if (isOpen) return; gatefold.classList.add('is-peek'); }
-  function peekOff(){ gatefold.classList.remove('is-peek'); }
-
-  function openGatefold(){
-    if (isOpen) return;
-    peekOff();
-    isOpen = true;
-    clearOpenTimers();
-    gatefold.classList.add('is-opening');
-    openTimers.push(setTimeout(function(){ gatefold.classList.add('is-gone'); }, 1520));
-    openTimers.push(setTimeout(finishOpen, 2280));
+  function enterSite(){
+    if (!pocket || pocket.classList.contains('is-gone')) return;
+    clearTimeout(openTimer);
+    pocket.classList.add('is-gone');
+    finishEnter();
   }
 
   function skipIntro(){
-    if (isOpen) return;
-    peekOff();
+    if (!pocket || pocket.classList.contains('is-gone')) return;
+    clearTimeout(openTimer);
     isOpen = true;
-    clearOpenTimers();
-    gatefold.classList.add('is-quick', 'is-gone');
-    openTimers.push(setTimeout(finishOpen, 360));
+    pocket.classList.add('is-opening', 'is-open', 'is-gone');
+    finishEnter();
   }
 
-  function replayGatefold(){
+  function replayPocket(){
+    if (!pocket) return;
     isOpen = false;
-    clearOpenTimers();
-    gatefold.hidden = false;
-    gatefold.classList.add('is-quiet');
-    gatefold.classList.remove('is-gone', 'is-opening', 'is-quick');
-    gatefold.removeAttribute('aria-hidden');
-    void gatefold.offsetWidth;
-    requestAnimationFrame(function(){ gatefold.classList.remove('is-quiet'); });
+    clearTimeout(openTimer);
+    pocket.classList.add('is-quiet');
+    pocket.classList.remove('is-gone', 'is-open', 'is-opening');
+    pocket.removeAttribute('aria-hidden');
+    void pocket.offsetWidth;
+    requestAnimationFrame(function(){ pocket.classList.remove('is-quiet'); });
     lockScroll(true);
     window.scrollTo(0, 0);
-    try { claspBtn.focus({ preventScroll: true }); } catch(e){}
+    try { sealBtn.focus({ preventScroll: true }); } catch(e){}
   }
 
-  claspBtn.addEventListener('click', openGatefold);
-  gfOpen.addEventListener('click', openGatefold);
-  gfSkip.addEventListener('click', skipIntro);
-  replayBtn.addEventListener('click', replayGatefold);
+  if (sealBtn) sealBtn.addEventListener('click', openLacefold);
+  if (pkOpen) pkOpen.addEventListener('click', enterSite);
 
   /* ─────────────── Countdown ─────────────── */
   var TARGET = Date.parse(CONFIG.when.dateLocal);
@@ -2341,7 +1818,25 @@ var CONFIG = {
     })();
   }
 
-  /* ─────────────── Language buttons ─────────────── */
+  /* ─────────────── Language buttons + floating EN ▾ trigger ─────────────── */
+  var langTrigger = $('#lang-trigger'), langMenu = $('#lang-menu'), langCode = $('#lang-code');
+  function setLangMenu(open){
+    if (!langTrigger || !langMenu) return;
+    langMenu.hidden = !open;
+    langTrigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    langTrigger.classList.toggle('is-open', !!open);
+  }
+  if (langTrigger && langMenu){
+    langTrigger.addEventListener('click', function(e){ e.stopPropagation(); setLangMenu(langMenu.hidden); });
+    document.addEventListener('click', function(e){
+      if (langMenu.hidden) return;
+      if (e.target.closest && (e.target.closest('#lang-menu') || e.target.closest('#lang-trigger'))) return;
+      setLangMenu(false);
+    });
+    document.addEventListener('keydown', function(e){
+      if (e.key === 'Escape' && !langMenu.hidden){ setLangMenu(false); try { langTrigger.focus(); } catch(er){} }
+    });
+  }
   $$('.lang-btn').forEach(function(b){
     b.addEventListener('click', function(){ applyLang(b.getAttribute('data-lang')); });
   });
@@ -2365,9 +1860,6 @@ var CONFIG = {
 
   /* ─────────────── Init ─────────────── */
   applyLang(detectLang());
-  var peekT1 = setTimeout(peekOn, 1100);
-  var peekT2 = setTimeout(peekOff, 2500);
-  function noPeek(){ clearTimeout(peekT1); clearTimeout(peekT2); peekOff(); }
 
   // tiny debug surface for QA scripts (read-only helpers)
   window.__invitation = {
@@ -2375,12 +1867,13 @@ var CONFIG = {
     setLang: applyLang,
     getLang: function(){ return current; },
     setTone: applyTone,
-    open: openGatefold,
+    open: openLacefold,
     skip: skipIntro,
-    replay: replayGatefold,
-    peek: peekOn,
-    unpeek: peekOff,
-    noPeek: noPeek,
+    replay: replayPocket,
+    peek: function(){},
+    unpeek: function(){},
+    noPeek: function(){},
+    state: function(){ return { wrapOpen: !!(pocket && pocket.classList.contains('is-open')), wrapGone: !!(pocket && pocket.classList.contains('is-gone')), opening: !!(pocket && pocket.classList.contains('is-opening')) }; },
     addCalendar: downloadCalendar,
     ics: buildIcs,
     calendarUrls: buildCalendarUrls,

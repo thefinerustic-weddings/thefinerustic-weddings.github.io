@@ -224,11 +224,6 @@ html[data-lang="ko"] .vr-enter,html[data-lang="ja"] .vr-enter,html[data-lang="zh
 .tone-natural img{filter:saturate(.95) contrast(1.03) sepia(.05) brightness(1.01);}
 .tone-warm img{filter:sepia(.24) saturate(1.05) brightness(1.04) contrast(1.01);}
 .tone-bw img{filter:grayscale(1) contrast(1.08) brightness(1.03);}
-.ed-cap{margin:10px 0 0;font-family:var(--f-ui);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);line-height:1.7;}
-.tone-bar{display:flex;justify-content:center;gap:6px;margin-top:10px;flex-wrap:wrap;}
-.tone-bar button{appearance:none;border:1px solid var(--line);background:transparent;color:var(--ink-2);font-family:var(--f-ui);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;padding:7px 11px;border-radius:999px;cursor:pointer;transition:background .25s,border-color .25s,color .25s;line-height:1.3;}
-.tone-bar button.on{background:var(--blush);border-color:var(--blush);color:#fff;}
-.tone-bar button:focus-visible{outline:2px solid var(--champagne);outline-offset:2px;}
 .ed-wild{position:absolute;left:-14px;top:-24px;width:27%;height:auto;transform:rotate(-10deg);filter:drop-shadow(0 6px 8px rgba(61,43,43,.16));pointer-events:none;}
 .scroll-cue{display:inline-flex;flex-direction:column;align-items:center;gap:8px;margin-top:36px;text-decoration:none;color:var(--rose);font-family:var(--f-ui);font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;}
 .scroll-line{width:1px;height:38px;background:linear-gradient(180deg,rgba(154,107,105,0),var(--rose));animation:dropLine 2.4s ease-in-out infinite;}
@@ -402,7 +397,6 @@ html[data-lang="ko"] .vr-enter,html[data-lang="ja"] .vr-enter,html[data-lang="zh
 .rs-taptext{display:inline-block;margin-top:14px;font-family:var(--f-ui);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose-deep);}
 .rs-form{margin:28px auto 0;max-width:480px;text-align:left;padding:clamp(22px,5.5vw,34px);background:rgba(255,250,248,.95);border:1px solid var(--line-gold);border-radius:6px;box-shadow:var(--shadow);animation:fadeUp .5s ease;}
 .rs-form[hidden]{display:none;}
-.rs-demo{margin:0 0 16px;font-family:var(--f-ui);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);text-align:center;line-height:1.7;}
 .f{margin:0 0 16px;display:block;border:0;padding:0;min-inline-size:0;}
 .f-lbl{display:block;margin-bottom:6px;font-family:var(--f-ui);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-deep);line-height:1.6;}
 .f-in{width:100%;padding:12px 14px;font-family:var(--f-body);font-size:17px;color:var(--ink);background:#FFFDFC;border:1px solid var(--line);border-radius:6px;outline:none;transition:border-color .2s,box-shadow .2s;}
@@ -439,12 +433,7 @@ textarea.f-in{resize:vertical;min-height:88px;}
 .closing-names em{font-family:var(--f-display);font-style:normal;color:var(--rose);font-size:.6em;margin:0 .12em;}
 .closing-date{margin:0;font-family:var(--f-display);font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);}
 .closing-thanks{margin:16px auto 0;max-width:26em;font-family:var(--f-body);font-style:italic;font-size:17px;color:var(--ink-2);line-height:1.6;}
-.btn-replay{margin-top:6px;}
-.ft-brand{margin:34px 0 2px;font-family:var(--f-display);font-size:12.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--ink);}
-.ft-meta{margin:0;font-family:var(--f-ui);font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);line-height:1.9;}
-.ft-meta .dot{margin:0 5px;color:var(--champagne);}
 .ft-mail{display:inline-block;margin-top:12px;font-family:var(--f-ui);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--rose);text-decoration:underline;text-underline-offset:4px;text-decoration-color:rgba(154,107,105,.45);}
-.ft-copy{margin:18px 0 0;font-family:var(--f-ui);font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);}
 
 /* ── toast, confetti layer, demo watermark ───────────────────────────── */
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);z-index:98;max-width:calc(100vw - 32px);padding:11px 18px;border-radius:999px;background:rgba(61,43,43,.93);color:#FFF6F2;font-family:var(--f-ui);font-size:10.5px;letter-spacing:.08em;text-align:center;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;box-shadow:0 14px 28px -12px rgba(0,0,0,.5);line-height:1.5;}
@@ -507,9 +496,6 @@ textarea.f-in{resize:vertical;min-height:88px;}
 .hero-place .hp-dot{margin:0 .55em;color:var(--champagne-deep)}
 @media (max-width:640px){.hero-place .hp-a,.hero-place .hp-b{display:block}.hero-place .hp-dot{display:none}}
 .hero-invite{font-family:var(--f-ui);font-style:normal;font-weight:400;font-size:clamp(15.5px,4.15vw,17px);line-height:var(--lh-body);letter-spacing:.005em;color:var(--ink-2);text-wrap:balance}
-.ed-cap{font-size:12px;letter-spacing:.015em;text-transform:none;color:var(--label);line-height:1.4;text-wrap:balance}
-.tone-bar button{font-size:12px;letter-spacing:.02em;text-transform:none;font-weight:500;padding:9px 14px;color:var(--ink-2)}
-.tone-bar button.on{background:var(--rose);border-color:var(--rose);color:#FFF7F4}
 .scroll-cue{font-size:12px;letter-spacing:.12em;font-weight:500;color:var(--label)}
 
 /* Chapter 02 · The morning (rose-gold medallion) */
@@ -576,7 +562,6 @@ textarea.f-in{resize:vertical;min-height:88px;}
 
 /* Chapter 11 · RSVP */
 .rs-taptext{font-size:12.5px;letter-spacing:.02em;text-transform:none;font-weight:500;color:var(--label)}
-.rs-demo{font-size:11.5px;letter-spacing:.015em;text-transform:none;font-weight:500;color:var(--label);line-height:1.4}
 .f-lbl{font-size:12px;letter-spacing:.02em;text-transform:none;font-weight:500;color:var(--ink-2);line-height:1.35}
 .f-in{font-family:var(--f-ui);font-size:15.5px;font-weight:400;color:var(--ink);letter-spacing:.005em}
 .f-in::placeholder{color:var(--label);opacity:.9}
@@ -591,10 +576,7 @@ textarea.f-in{resize:vertical;min-height:88px;}
 .closing-script{font-weight:500;font-size:clamp(18px,4.8vw,21px);color:var(--ink-2)}
 .closing-date{font-family:var(--f-ui);font-size:13px;font-weight:500;letter-spacing:.025em;text-transform:none;color:var(--ink-2)}
 .closing-thanks{font-family:var(--f-ui);font-style:normal;font-size:clamp(15px,3.95vw,16px);line-height:var(--lh-body);letter-spacing:.004em;color:var(--ink-2);text-wrap:balance}
-.ft-brand{font-size:12.5px;letter-spacing:.16em}
-.ft-meta{font-size:11.5px;letter-spacing:.015em;text-transform:none;color:var(--label);line-height:1.5;text-wrap:balance}
 .ft-mail{font-size:12px;letter-spacing:.1em;font-weight:500;color:var(--label)}
-.ft-copy{font-size:11.5px;letter-spacing:.02em;text-transform:none;color:var(--label);line-height:1.5}
 .toast{font-size:12px;letter-spacing:.01em}
 
 /* ═══════════════════════════════════════════════════════════════════════════
@@ -618,8 +600,6 @@ html[data-lang="zh"] p,html[data-lang="zh"] li{ line-height:var(--lh-body); }
 .stay-sub{margin:20px 0 6px;}
 .faq-a{padding-bottom:22px;}
 .reg-body{margin-bottom:20px;}
-.ft-brand{margin-top:40px;}
-.ft-copy{margin-top:20px;}
 .closing-thanks{margin-top:18px;}
 
 /* menu card — padding scales with the card itself (desktop fix), course hierarchy */
@@ -966,7 +946,7 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
 
       <div class="venue-card">
         <h3 class="venue-name" data-i18n="vn_title">The Rosehill Conservatory</h3>
-        <p class="venue-addr" id="venue-addr" data-i18n="vn_addr">118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572 — sample address</p>
+        <p class="venue-addr" id="venue-addr" data-i18n="vn_addr">118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572</p>
         <ul class="venue-notes">
           <li data-i18n="vn_parking">Complimentary valet opens at 10:15 AM at the pergola gate.</li>
           <li data-i18n="vn_shuttle">A vintage shuttle leaves both partner hotels at 10:15 AM.</li>
@@ -1008,7 +988,7 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
         <article class="stay" data-reveal>
           <span class="stay-no" aria-hidden="true">01</span>
           <h3 class="stay-name" data-i18n="tr_air_title">Getting here</h3>
-          <p class="stay-note" data-i18n="tr_air_body">Stewart International (SWF) is 40 minutes by car; Amtrak from New York Penn stops at Rhinecliff, 15 minutes from the conservatory. Sample travel notes for this demo.</p>
+          <p class="stay-note" data-i18n="tr_air_body">Stewart International (SWF) is 40 minutes by car; Amtrak from New York Penn stops at Rhinecliff, 15 minutes from the conservatory.</p>
           <h4 class="stay-sub" data-i18n="tr_shuttle">Shuttle</h4>
           <p class="stay-note" data-i18n="tr_shuttle_body">A vintage shuttle loops between both hotels and the conservatory from 10:15 AM and returns after the send-off.</p>
         </article>
@@ -1016,7 +996,7 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
         <article class="stay" data-reveal>
           <span class="stay-no" aria-hidden="true">02</span>
           <h3 class="stay-name" data-i18n="tr_h1_name">The Rosewood Inn · Rhinebeck</h3>
-          <p class="stay-meta" data-i18n="tr_h1_meta">6-minute drive · from $295 / night · sample</p>
+          <p class="stay-meta" data-i18n="tr_h1_meta">6-minute drive · from $295 / night</p>
           <p class="stay-note" data-i18n="tr_h1_note">A twenty-room garden inn with a rose courtyard and breakfast on the porch.</p>
           <a class="btn btn-sm" id="hotel1-map" href="#" target="_blank" rel="noopener" data-i18n="tr_h1_btn">View on map</a>
         </article>
@@ -1024,12 +1004,12 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
         <article class="stay" data-reveal>
           <span class="stay-no" aria-hidden="true">03</span>
           <h3 class="stay-name" data-i18n="tr_h2_name">Pergola House · Hudson</h3>
-          <p class="stay-meta" data-i18n="tr_h2_meta">15-minute drive · from $340 / night · sample</p>
+          <p class="stay-meta" data-i18n="tr_h2_meta">15-minute drive · from $340 / night</p>
           <p class="stay-note" data-i18n="tr_h2_note">A restored 1830s townhouse of nine suites, a library lounge and a fireside tea room.</p>
           <a class="btn btn-sm" id="hotel2-map" href="#" target="_blank" rel="noopener" data-i18n="tr_h2_btn">View on map</a>
         </article>
       </div>
-      <p class="travel-foot" data-i18n="tr_block">A small room block is held at each hotel — mention Hannah &amp; Julian when booking (code HJ2027). Sample listings.</p>
+      <p class="travel-foot" data-i18n="tr_block">A small room block is held at each hotel — mention Hannah &amp; Julian when booking (code HJ2027).</p>
     </div>
   </section>
 
@@ -1065,7 +1045,7 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
       <div class="registry" data-reveal>
         <p class="eyebrow" data-i18n="reg_eyebrow">Registry</p>
         <h3 class="reg-title" data-i18n="reg_title">Registry &amp; Honeymoon Tea Fund</h3>
-        <p class="reg-body" data-i18n="reg_body">Your presence is our present. For those who wish, a small home registry and a honeymoon tea fund are available — the link is shared with the invitation. (Sample registry card for this demo.)</p>
+        <p class="reg-body" data-i18n="reg_body">Your presence is our present. For those who wish, a small home registry and a honeymoon tea fund are available — the link is shared with the invitation.</p>
         <button type="button" class="btn" id="reg-btn" data-i18n="reg_btn">Registry details</button>
       </div>
     </div>
@@ -1181,14 +1161,14 @@ var I18N = {
   en: {
     doc_title: 'Hannah & Julian · September 18, 2027',
     skip_to_invite: 'Skip to the invitation', lang_aria: 'Choose language',
-    op_brand: 'The Fine Rustic', op_collection: 'Weddings · N° 02 Blush Pearl',
-    op_invited: 'You are invited', op_date: '18 · 09 · 2027 · Hudson Valley',
-    op_hint: 'Tap the blush seal to unroll', op_seal_aria: 'Untie the silk ribbon and unroll the invitation',
-    op_skip: 'Skip intro', op_dialog_aria: 'Opening scroll of the invitation',
+
+
+
+op_dialog_aria: 'Opening scroll of the invitation',
     op_card_day: 'Saturday', op_card_place: 'The Rosehill Conservatory', op_card_place2: 'Hudson Valley',
     op_enter: 'Enter the invitation', op_tassel_aria: 'Tap or pull the gold tassel to unroll the invitation',
     name_a: 'Hannah', name_b: 'Julian',
-    alt_scroll: 'An heirloom cotton scroll tied with a champagne silk ribbon, closed by a dusty blush wax seal with a rose',
+
     hero_eyebrow: 'Together with our families', hero_date: 'Saturday · September 18, 2027',
     hero_place: 'The Rosehill Conservatory · Hudson Valley, New York',
     hero_invite: 'are delighted to invite you to celebrate their marriage', hero_scroll: 'Scroll',
@@ -1197,8 +1177,8 @@ var I18N = {
     alt_couple: 'Editorial engagement portrait of a smiling couple — a blush-ivory gown and a plum-espresso suit — among blush roses in a sunlit glass conservatory',
     alt_sprig: 'Hand-painted sprig of pressed blush garden roses and baby’s breath',
     alt_wild: 'Pressed dried wildflowers, chamomile and an olive sprig',
-    hero_photo_eyebrow: 'A glimpse of us', hero_photo_cap: 'Sample couple photo — swap for your own in the kit',
-    tone_label: 'Photo tone', tone_natural: 'Natural', tone_warm: 'Warm', tone_bw: 'Classic B&W',
+    hero_photo_eyebrow: 'A glimpse of us',
+
     sc_eyebrow: 'Chapter 02 · The morning', sc_title: 'The Morning, Gilded in Rose',
     sc_hint: 'Brush the rose gold leaf to unveil our morning', sc_a11y: 'Lift gently to view',
     sc_aria: 'A rose gold leaf medallion — brush it away to reveal the wedding date',
@@ -1244,7 +1224,7 @@ var I18N = {
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: 'Chapter 07 · The venue', vn_title: 'The Rosehill Conservatory',
     vn_sub: 'A heritage glasshouse in the Hudson Valley — iron arches, climbing blush roses and morning light pouring through the dome.',
-    vn_badge: 'Sample venue · Demo', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
+vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
     vn_parking: 'Complimentary valet opens at 10:15 AM at the pergola gate.',
     vn_shuttle: 'A vintage shuttle leaves both partner hotels at 10:15 AM.',
     vn_arrive: 'Please arrive by 10:45 AM; the ceremony begins promptly at eleven.',
@@ -1259,7 +1239,7 @@ var I18N = {
     tr_air_body: 'Stewart International (SWF) is 40 minutes by car; Amtrak from New York Penn stops at Rhinecliff, 15 minutes from the conservatory.',
     tr_shuttle: 'Shuttle',
     tr_shuttle_body: 'A vintage shuttle loops between both hotels and the conservatory from 10:15 AM and returns after the send-off.',
-    stay_badge: 'Sample listing · Demo',
+
     tr_h1_name: 'The Rosewood Inn · Rhinebeck', tr_h1_meta: '6-minute drive · from $295 / night',
     tr_h1_note: 'A twenty-room garden inn with a rose courtyard and breakfast on the porch.', tr_h1_btn: 'View on map',
     tr_h2_name: 'Pergola House · Hudson', tr_h2_meta: '15-minute drive · from $340 / night',
@@ -1276,7 +1256,7 @@ var I18N = {
     reg_btn: 'Registry details', reg_toast: 'Our registry link is shared with your invitation.',
     rs_eyebrow: 'Chapter 11 · The second scroll', rs_title: 'Will You Join Us?', rs_sub: 'Kindly reply by August 18, 2027.',
     rs_taptext: 'Tap the seal to reply', rs_scroll_aria: 'Untie the reply scroll and open the RSVP form',
-    rs_demo: 'Demo mode — nothing leaves this page.',
+
     lbl_name: 'Full name', ph_name: 'Your name', lbl_attend: 'Will you attend?',
     att_yes: 'Joyfully accepts', att_no: 'Regretfully declines',
     lbl_guests: 'Guests, including you', lbl_meal: 'Menu preference',
@@ -1289,22 +1269,22 @@ var I18N = {
     rs_done_no: 'Thank you for letting us know — you will be missed.', rs_done_names: 'Hannah & Julian', rs_edit: 'Edit my reply',
     sum_attend: 'Reply', sum_guests: 'Guests', sum_meal: 'Menu', sum_allergy: 'Allergies', sum_song: 'Song', sum_msg: 'Message',
     cl_title: 'With all our love,', cl_date: '18 · 09 · 2027 · Rhinebeck, New York',
-    cl_thanks: 'Thank you for being part of our story.', ft_replay: 'Unroll the scroll again',
-    ft_brand: 'The Fine Rustic · Weddings', ft_collection: 'N° 02 · Blush Pearl',
-    ft_demo: 'Demo invitation · sample couple & venue', ft_copy: '© 2027 The Fine Rustic · Weddings', ft_inquiries: 'Inquiries'
+    cl_thanks: 'Thank you for being part of our story.',
+
+ft_inquiries: 'Inquiries'
   },
 
   ko: {
     doc_title: '한나 & 줄리안 · 2027년 9월 18일',
     skip_to_invite: '초대장으로 바로 가기', lang_aria: '언어 선택',
-    op_brand: 'The Fine Rustic', op_collection: '웨딩 · N° 02 블러시 펄',
-    op_invited: '초대합니다', op_date: '18 · 09 · 2027 · 허드슨 밸리',
-    op_hint: '블러시 왁스 씰을 눌러 두루마리를 펼쳐 주세요', op_seal_aria: '실크 리본을 풀고 초대장 두루마리를 펼칩니다',
-    op_skip: '인트로 건너뛰기', op_dialog_aria: '초대장 입장 두루마리',
+
+
+
+op_dialog_aria: '초대장 입장 두루마리',
     op_card_day: '토요일', op_card_place: '로즈힐 컨서버토리', op_card_place2: '허드슨 밸리',
     op_enter: '초대장 들어가기', op_tassel_aria: '금실 태슬을 탭하거나 아래로 당겨 초대장 두루마리를 펼칩니다',
     name_a: '한나', name_b: '줄리안',
-    alt_scroll: '샴페인 실크 리본으로 묶고 장미가 찍힌 더스티 블러시 왁스 씰로 봉한 코튼 두루마리',
+
     hero_eyebrow: '두 가족이 함께', hero_date: '2027년 9월 18일 · 토요일',
     hero_place: '로즈힐 컨서버토리 · 뉴욕 허드슨 밸리',
     hero_invite: '두 사람의 결혼식을 함께 축복해 주시기 바랍니다', hero_scroll: '스크롤',
@@ -1313,8 +1293,8 @@ var I18N = {
     alt_couple: '햇살 드는 유리 온실에서 핑크 장미 사이에 서서 미소 짓는 커플의 에디토리얼 약혼 화보',
     alt_sprig: '수채로 그린 블러시 정원 장미와 안개꽃 한 가지',
     alt_wild: '눌러 말린 들꽃과 카모마일, 올리브 가지',
-    hero_photo_eyebrow: '우리의 한 장면', hero_photo_cap: '샘플 커플 사진 — 키트에서 실제 사진으로 교체하세요',
-    tone_label: '사진 톤', tone_natural: '내추럴', tone_warm: '웜', tone_bw: '클래식 흑백',
+    hero_photo_eyebrow: '우리의 한 장면',
+
     sc_eyebrow: '02장 · 아침', sc_title: '장미빛으로 물든 아침',
     sc_hint: '로즈 골드 잎을 쓸어내려 우리의 아침을 확인해 주세요', sc_a11y: '살며시 들춰 보기',
     sc_aria: '웨딩 날짜를 드러내는 로즈 골드 잎 메달 — 문질러 지워 주세요',
@@ -1359,7 +1339,7 @@ var I18N = {
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: '07장 · 장소', vn_title: '로즈힐 컨서버토리',
     vn_sub: '허드슨 밸리의 유서 깊은 유리 온실 — 철제 아치와 피어오르는 블러시 장미, 돔을 가득 채우는 아침 햇살.',
-    vn_badge: '샘플 장소 · 데모', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
+vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
     vn_parking: '퍼골라 정문에서 오전 10:15부터 무료 발렛을 이용할 수 있습니다.',
     vn_shuttle: '빈티지 셔틀이 두 호텔에서 오전 10:15에 출발합니다.',
     vn_arrive: '오전 10:45까지 도착해 주세요. 예식은 11시 정각에 시작합니다.',
@@ -1374,7 +1354,7 @@ var I18N = {
     tr_air_body: '스튜어트 국제공항(SWF)에서 차로 40분, 뉴욕 펜스테이션발 암트랙은 라인클리프역에 정차하며 온실까지 15분입니다.',
     tr_shuttle: '셔틀',
     tr_shuttle_body: '빈티지 셔틀이 오전 10:15부터 두 호텔과 온실을 오가며, 배웅 후에도 운행합니다.',
-    stay_badge: '샘플 숙소 · 데모',
+
     tr_h1_name: '더 로즈우드 인 · 라인벡', tr_h1_meta: '차로 6분 · 1박 $295부터',
     tr_h1_note: '장미 정원과 베란다 조식이 있는 20실 규모의 가든 인.', tr_h1_btn: '지도에서 보기',
     tr_h2_name: '퍼골라 하우스 · 허드슨', tr_h2_meta: '차로 15분 · 1박 $340부터',
@@ -1391,7 +1371,7 @@ var I18N = {
     reg_btn: '선물 안내 보기', reg_toast: '레지스트리 링크는 초대장과 함께 안내드립니다.',
     rs_eyebrow: '11장 · 두 번째 두루마리', rs_title: '함께해 주시겠어요?', rs_sub: '2027년 8월 18일까지 회신해 주세요.',
     rs_taptext: '왁스 씰을 눌러 회신하기', rs_scroll_aria: '회신 두루마리를 풀어 RSVP 양식을 엽니다',
-    rs_demo: '데모 모드 — 이 페이지 밖으로 아무것도 전송되지 않습니다.',
+
     lbl_name: '성함', ph_name: '성함을 적어 주세요', lbl_attend: '참석하시나요?',
     att_yes: '기쁘게 참석합니다', att_no: '아쉽게 불참합니다',
     lbl_guests: '본인 포함 인원', lbl_meal: '메뉴 선택',
@@ -1404,22 +1384,22 @@ var I18N = {
     rs_done_no: '알려 주셔서 감사합니다 — 함께하지 못해 아쉽습니다.', rs_done_names: '한나 & 줄리안', rs_edit: '회신 수정하기',
     sum_attend: '회신', sum_guests: '인원', sum_meal: '메뉴', sum_allergy: '알레르기', sum_song: '신청곡', sum_msg: '메시지',
     cl_title: '사랑을 담아,', cl_date: '18 · 09 · 2027 · 라인벡, 뉴욕',
-    cl_thanks: '우리 이야기의 일부가 되어 주셔서 감사합니다.', ft_replay: '두루마리 다시 펼치기',
-    ft_brand: 'The Fine Rustic · Weddings', ft_collection: 'N° 02 · 블러시 펄',
-    ft_demo: '데모 초대장 · 샘플 커플 & 장소', ft_copy: '© 2027 The Fine Rustic · Weddings', ft_inquiries: '문의'
+    cl_thanks: '우리 이야기의 일부가 되어 주셔서 감사합니다.',
+
+ft_inquiries: '문의'
   },
 
   es: {
     doc_title: 'Hannah y Julian · 18 de septiembre de 2027',
     skip_to_invite: 'Saltar a la invitación', lang_aria: 'Elegir idioma',
-    op_brand: 'The Fine Rustic', op_collection: 'Bodas · N° 02 Blush Pearl',
-    op_invited: 'Estás invitado', op_date: '18 · 09 · 2027 · Hudson Valley',
-    op_hint: 'Toca el sello blush para desenrollar', op_seal_aria: 'Desata la cinta de seda y desenrolla la invitación',
-    op_skip: 'Saltar introducción', op_dialog_aria: 'Pergamino de apertura de la invitación',
+
+
+
+op_dialog_aria: 'Pergamino de apertura de la invitación',
     op_card_day: 'Sábado', op_card_place: 'The Rosehill Conservatory', op_card_place2: 'Hudson Valley',
     op_enter: 'Entrar en la invitación', op_tassel_aria: 'Toca o tira del borlón dorado para desenrollar la invitación',
     name_a: 'Hannah', name_b: 'Julian',
-    alt_scroll: 'Un pergamino de algodón atado con una cinta de seda champán y cerrado con un sello de cera blush y una rosa',
+
     hero_eyebrow: 'Junto a nuestras familias', hero_date: 'Sábado · 18 de septiembre de 2027',
     hero_place: 'The Rosehill Conservatory · Hudson Valley, Nueva York',
     hero_invite: 'se complacen en invitarte a celebrar su boda', hero_scroll: 'Desliza',
@@ -1428,8 +1408,8 @@ var I18N = {
     alt_couple: 'Retrato editorial de compromiso: una pareja sonriente, con vestido blush marfil y traje ciruela espresso, entre rosas en un invernadero iluminado',
     alt_sprig: 'Ramillete pintado a mano de rosas blush y aliento de bebé',
     alt_wild: 'Flores silvestres prensadas, manzanilla y una rama de olivo',
-    hero_photo_eyebrow: 'Un vistazo de nosotros', hero_photo_cap: 'Foto de pareja de muestra — cámbiala por la tuya en el kit',
-    tone_label: 'Tono de la foto', tone_natural: 'Natural', tone_warm: 'Cálido', tone_bw: 'B/N clásico',
+    hero_photo_eyebrow: 'Un vistazo de nosotros',
+
     sc_eyebrow: 'Capítulo 02 · La mañana', sc_title: 'La mañana, dorada en rosa',
     sc_hint: 'Desliza el oro rosa sobre las hojas para revelar nuestra mañana', sc_a11y: 'Levanta con suavidad para ver',
     sc_aria: 'Medallón de hojas de oro rosa: deslízalo para revelar la fecha de la boda',
@@ -1474,7 +1454,7 @@ var I18N = {
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: 'Capítulo 07 · El lugar', vn_title: 'The Rosehill Conservatory',
     vn_sub: 'Un invernadero histórico del Hudson Valley — arcos de hierro, rosas blush trepadoras y luz de mañana a través de la cúpula.',
-    vn_badge: 'Lugar de muestra · Demo', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, Nueva York 12572',
+vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, Nueva York 12572',
     vn_parking: 'El valet gratuito abre a las 10:15 en la reja de la pérgola.',
     vn_shuttle: 'Un autobús vintage sale de ambos hoteles a las 10:15.',
     vn_arrive: 'Llega antes de las 10:45; la ceremonia comienza puntual a las once.',
@@ -1489,7 +1469,7 @@ var I18N = {
     tr_air_body: 'Stewart International (SWF) está a 40 minutos en coche; Amtrak desde Nueva York Penn para en Rhinecliff, a 15 minutos del invernadero.',
     tr_shuttle: 'Autobús',
     tr_shuttle_body: 'Un autobús vintage recorre ambos hoteles y el invernadero desde las 10:15 y regresa tras la despedida.',
-    stay_badge: 'Alojamiento de muestra · Demo',
+
     tr_h1_name: 'The Rosewood Inn · Rhinebeck', tr_h1_meta: '6 min en coche · desde $295 / noche',
     tr_h1_note: 'Una posada de jardín de veinte habitaciones con patio de rosas y desayuno en el porche.', tr_h1_btn: 'Ver en el mapa',
     tr_h2_name: 'Pergola House · Hudson', tr_h2_meta: '15 min en coche · desde $340 / noche',
@@ -1506,7 +1486,7 @@ var I18N = {
     reg_btn: 'Ver detalles de regalos', reg_toast: 'El enlace de la mesa de regalos se comparte con tu invitación.',
     rs_eyebrow: 'Capítulo 11 · El segundo pergamino', rs_title: '¿Nos acompañarás?', rs_sub: 'Responde antes del 18 de agosto de 2027.',
     rs_taptext: 'Toca el sello para responder', rs_scroll_aria: 'Desata el pergamino de respuesta y abre el formulario',
-    rs_demo: 'Modo demo — nada sale de esta página.',
+
     lbl_name: 'Nombre completo', ph_name: 'Tu nombre', lbl_attend: '¿Asistirás?',
     att_yes: 'Acepto con alegría', att_no: 'Lamento declinar',
     lbl_guests: 'Personas, incluido tú', lbl_meal: 'Preferencia de menú',
@@ -1519,22 +1499,22 @@ var I18N = {
     rs_done_no: 'Gracias por avisarnos — te echaremos de menos.', rs_done_names: 'Hannah y Julian', rs_edit: 'Editar mi respuesta',
     sum_attend: 'Respuesta', sum_guests: 'Personas', sum_meal: 'Menú', sum_allergy: 'Alergias', sum_song: 'Canción', sum_msg: 'Mensaje',
     cl_title: 'Con todo nuestro amor,', cl_date: '18 · 09 · 2027 · Rhinebeck, Nueva York',
-    cl_thanks: 'Gracias por ser parte de nuestra historia.', ft_replay: 'Desenrollar el pergamino otra vez',
-    ft_brand: 'The Fine Rustic · Weddings', ft_collection: 'N° 02 · Blush Pearl',
-    ft_demo: 'Invitación demo · pareja y lugar de muestra', ft_copy: '© 2027 The Fine Rustic · Weddings', ft_inquiries: 'Consultas'
+    cl_thanks: 'Gracias por ser parte de nuestra historia.',
+
+ft_inquiries: 'Consultas'
   },
 
   fr: {
     doc_title: 'Hannah & Julian · 18 septembre 2027',
     skip_to_invite: 'Aller au faire-part', lang_aria: 'Choisir la langue',
-    op_brand: 'The Fine Rustic', op_collection: 'Mariages · N° 02 Blush Pearl',
-    op_invited: 'Vous êtes invité·e', op_date: '18 · 09 · 2027 · Hudson Valley',
-    op_hint: 'Touchez le sceau blush pour dérouler', op_seal_aria: 'Dénouer le ruban de soie et dérouler l’invitation',
-    op_skip: 'Passer l’introduction', op_dialog_aria: 'Parchemin d’ouverture de l’invitation',
+
+
+
+op_dialog_aria: 'Parchemin d’ouverture de l’invitation',
     op_card_day: 'Samedi', op_card_place: 'The Rosehill Conservatory', op_card_place2: 'Hudson Valley',
     op_enter: 'Entrer dans l’invitation', op_tassel_aria: 'Touchez ou tirez le pompon doré pour dérouler l’invitation',
     name_a: 'Hannah', name_b: 'Julian',
-    alt_scroll: 'Un parchemin en coton noué d’un ruban de soie champagne, fermé d’un sceau de cire blush à la rose',
+
     hero_eyebrow: 'Aux côtés de nos familles', hero_date: 'Samedi · 18 septembre 2027',
     hero_place: 'The Rosehill Conservatory · Hudson Valley, New York',
     hero_invite: 'ont la joie de vous inviter à célébrer leur mariage', hero_scroll: 'Défiler',
@@ -1543,8 +1523,8 @@ var I18N = {
     alt_couple: 'Portrait éditorial de fiançailles : un couple souriant, robe blush ivoire et costume prune espresso, parmi les roses dans une serre ensoleillée',
     alt_sprig: 'Brin peint à la main de roses blush et de gypsophile',
     alt_wild: 'Fleurs sauvages séchées, camomille et brin d’olivier',
-    hero_photo_eyebrow: 'Un aperçu de nous', hero_photo_cap: 'Photo de couple d’exemple — remplacez la vôtre dans le kit',
-    tone_label: 'Tonalité de la photo', tone_natural: 'Naturel', tone_warm: 'Chaleureux', tone_bw: 'N&B classique',
+    hero_photo_eyebrow: 'Un aperçu de nous',
+
     sc_eyebrow: 'Chapitre 02 · Le matin', sc_title: 'Le Matin, doré de rose',
     sc_hint: 'Balayez l’or rose pour dévoiler notre matin', sc_a11y: 'Soulever doucement pour voir',
     sc_aria: 'Médaillon de feuilles d’or rose — balayez-le pour révéler la date du mariage',
@@ -1589,7 +1569,7 @@ var I18N = {
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: 'Chapitre 07 · Le lieu', vn_title: 'The Rosehill Conservatory',
     vn_sub: 'Une serre historique de l’Hudson Valley — arches de fer, roses blush grimpantes et lumière du matin à travers la coupole.',
-    vn_badge: 'Lieu d’exemple · Démo', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
+vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
     vn_parking: 'Le voiturier gratuit ouvre à 10h15 à la grille de la pergola.',
     vn_shuttle: 'Une navette vintage part des deux hôtels à 10h15.',
     vn_arrive: 'Merci d’arriver avant 10h45 ; la cérémonie commence à onze heures précises.',
@@ -1604,7 +1584,7 @@ var I18N = {
     tr_air_body: 'Stewart International (SWF) est à 40 minutes en voiture ; Amtrak depuis New York Penn s’arrête à Rhinecliff, à 15 minutes de la serre.',
     tr_shuttle: 'Navette',
     tr_shuttle_body: 'Une navette vintage relie les deux hôtels et la serre dès 10h15, et revient après le départ.',
-    stay_badge: 'Hébergement d’exemple · Démo',
+
     tr_h1_name: 'The Rosewood Inn · Rhinebeck', tr_h1_meta: '6 min en voiture · à partir de 295 $ / nuit',
     tr_h1_note: 'Une auberge-jardin de vingt chambres avec sa cour aux roses et son petit-déjeuner sur la véranda.', tr_h1_btn: 'Voir sur la carte',
     tr_h2_name: 'Pergola House · Hudson', tr_h2_meta: '15 min en voiture · à partir de 340 $ / nuit',
@@ -1621,7 +1601,7 @@ var I18N = {
     reg_btn: 'Voir la liste', reg_toast: 'Le lien de la liste est partagé avec votre invitation.',
     rs_eyebrow: 'Chapitre 11 · Le second parchemin', rs_title: 'Serez-vous des nôtres ?', rs_sub: 'Merci de répondre avant le 18 août 2027.',
     rs_taptext: 'Touchez le sceau pour répondre', rs_scroll_aria: 'Dénouer le parchemin de réponse et ouvrir le formulaire',
-    rs_demo: 'Mode démo — rien ne quitte cette page.',
+
     lbl_name: 'Nom complet', ph_name: 'Votre nom', lbl_attend: 'Serez-vous présent·e ?',
     att_yes: 'J’accepte avec joie', att_no: 'Je décline à regret',
     lbl_guests: 'Personnes, vous compris·e', lbl_meal: 'Choix du menu',
@@ -1634,22 +1614,22 @@ var I18N = {
     rs_done_no: 'Merci de nous l’avoir dit — vous nous manquerez.', rs_done_names: 'Hannah & Julian', rs_edit: 'Modifier ma réponse',
     sum_attend: 'Réponse', sum_guests: 'Personnes', sum_meal: 'Menu', sum_allergy: 'Allergies', sum_song: 'Chanson', sum_msg: 'Message',
     cl_title: 'Avec tout notre amour,', cl_date: '18 · 09 · 2027 · Rhinebeck, New York',
-    cl_thanks: 'Merci de faire partie de notre histoire.', ft_replay: 'Dérouler à nouveau le parchemin',
-    ft_brand: 'The Fine Rustic · Weddings', ft_collection: 'N° 02 · Blush Pearl',
-    ft_demo: 'Invitation démo · couple et lieu d’exemple', ft_copy: '© 2027 The Fine Rustic · Weddings', ft_inquiries: 'Renseignements'
+    cl_thanks: 'Merci de faire partie de notre histoire.',
+
+ft_inquiries: 'Renseignements'
   },
 
   ja: {
     doc_title: 'ハンナ & ジュリアン · 2027年9月18日',
     skip_to_invite: '招待状へ移動', lang_aria: '言語を選択',
-    op_brand: 'The Fine Rustic', op_collection: 'ウェディング · N° 02 ブラッシュパール',
-    op_invited: 'ご招待', op_date: '18 · 09 · 2027 · ハドソンバレー',
-    op_hint: 'ブラッシュの封蝋をタップして巻物を広げる', op_seal_aria: 'シルクリボンを解き、招待状の巻物を広げます',
-    op_skip: 'イントロをスキップ', op_dialog_aria: '招待状の開きの巻物',
+
+
+
+op_dialog_aria: '招待状の開きの巻物',
     op_card_day: '土曜日', op_card_place: 'ローズヒル・コンサバトリー', op_card_place2: 'ハドソンバレー',
     op_enter: '招待状を開く', op_tassel_aria: '金色のタッセルをタップまたは引いて招待状の巻物を広げます',
     name_a: 'ハンナ', name_b: 'ジュリアン',
-    alt_scroll: 'シャンパンのシルクリボンで結び、バラの刻まれたダスティブラッシュの封蝋で留めたコットンの巻物',
+
     hero_eyebrow: '両家の想いを込めて', hero_date: '2027年9月18日 土曜日',
     hero_place: 'ローズヒル・コンサバトリー · ニューヨーク州ハドソンバレー',
     hero_invite: '二人の結婚式にお招きいたします', hero_scroll: 'スクロール',
@@ -1658,8 +1638,8 @@ var I18N = {
     alt_couple: '陽の差すガラスの温室で、ブラッシュ色のドレスとプラムのスーツをまとった二人がバラに囲まれ微笑むエディトリアルな婚約写真',
     alt_sprig: '水彩で描かれたブラッシュの庭バラとカスミソウ',
     alt_wild: '押し花にした野の花、カモミール、オリーブの小枝',
-    hero_photo_eyebrow: '私たちのひととき', hero_photo_cap: 'サンプルのカップル写真 — キットでご自身の写真に替えられます',
-    tone_label: '写真のトーン', tone_natural: 'ナチュラル', tone_warm: 'ウォーム', tone_bw: 'クラシック白黒',
+    hero_photo_eyebrow: '私たちのひととき',
+
     sc_eyebrow: '第02章 · 朝', sc_title: 'バラ色に輝く朝',
     sc_hint: 'ローズゴールドをなぞって、私たちの朝を開いてください', sc_a11y: 'そっと持ち上げて見る',
     sc_aria: 'ローズゴールドの葉のメダル — なぞって結婚式の日付を開けます',
@@ -1704,7 +1684,7 @@ var I18N = {
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: '第07章 · 会場', vn_title: 'ローズヒル・コンサバトリー',
     vn_sub: 'ハドソンバレーの歴史あるガラスの温室 — 鉄のアーチ、伸びゆくブラッシュのバラ、ドームに差し込む朝の光。',
-    vn_badge: 'サンプル会場 · デモ', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
+vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
     vn_parking: 'パーゴラの門で午前10:15から無料バレーをご利用いただけます。',
     vn_shuttle: 'ヴィンテージのシャトルが両ホテルを午前10:15に出発します。',
     vn_arrive: '午前10:45までにお越しください。式は11時ちょうどに始まります。',
@@ -1719,7 +1699,7 @@ var I18N = {
     tr_air_body: 'スチュワート国際空港（SWF）から車で40分、ニューヨーク・ペン駅からのアムトラックはラインクリフ駅に停まり、温室まで15分です。',
     tr_shuttle: 'シャトル',
     tr_shuttle_body: 'ヴィンテージのシャトルが午前10:15から両ホテルと温室を結び、お見送りのあとも運行します。',
-    stay_badge: 'サンプル宿 · デモ',
+
     tr_h1_name: 'ザ・ローズウッド・イン · ラインクリフ', tr_h1_meta: '車で6分 · 1泊 $295〜',
     tr_h1_note: 'バラの中庭とポーチでの朝食が楽しめる、全20室のガーデン・イン。', tr_h1_btn: '地図で見る',
     tr_h2_name: 'パーゴラ・ハウス · ハドソン', tr_h2_meta: '車で15分 · 1泊 $340〜',
@@ -1736,7 +1716,7 @@ var I18N = {
     reg_btn: 'ギフト詳細へ', reg_toast: 'レジストリのリンクは招待状とあわせてご案内します。',
     rs_eyebrow: '第11章 · 二つ目の巻物', rs_title: 'ご一緒いただけますか？', rs_sub: '2027年8月18日までにご返信ください。',
     rs_taptext: '封蝋をタップして返信', rs_scroll_aria: '返信の巻物を解き、RSVPフォームを開きます',
-    rs_demo: 'デモモード — このページから何も送信されません。',
+
     lbl_name: 'お名前', ph_name: 'お名前をご記入ください', lbl_attend: 'ご出席は？',
     att_yes: '喜んで出席します', att_no: '残念ながら欠席します',
     lbl_guests: 'ご本人を含む人数', lbl_meal: 'メニューの選択',
@@ -1749,22 +1729,22 @@ var I18N = {
     rs_done_no: 'お知らせいただきありがとうございます — ご一緒できず残念です。', rs_done_names: 'ハンナ & ジュリアン', rs_edit: '返信を修正する',
     sum_attend: '返信', sum_guests: '人数', sum_meal: 'メニュー', sum_allergy: 'アレルギー', sum_song: 'リクエスト曲', sum_msg: 'メッセージ',
     cl_title: '心を込めて、', cl_date: '18 · 09 · 2027 · ラインベック、ニューヨーク',
-    cl_thanks: '私たちの物語の一部になっていただき、ありがとうございます。', ft_replay: 'もう一度巻物を広げる',
-    ft_brand: 'The Fine Rustic · Weddings', ft_collection: 'N° 02 · ブラッシュパール',
-    ft_demo: 'デモ招待状 · サンプルのカップルと会場', ft_copy: '© 2027 The Fine Rustic · Weddings', ft_inquiries: 'お問い合わせ'
+    cl_thanks: '私たちの物語の一部になっていただき、ありがとうございます。',
+
+ft_inquiries: 'お問い合わせ'
   },
 
   zh: {
     doc_title: '汉娜 & 朱利安 · 2027年9月18日',
     skip_to_invite: '跳至请柬', lang_aria: '选择语言',
-    op_brand: 'The Fine Rustic', op_collection: '婚礼 · N° 02 腮红珍珠',
-    op_invited: '诚邀您', op_date: '18 · 09 · 2027 · 哈德逊河谷',
-    op_hint: '轻点腮红火漆印，展开卷轴', op_seal_aria: '解开丝带并展开请柬卷轴',
-    op_skip: '跳过片头', op_dialog_aria: '请柬开篇卷轴',
+
+
+
+op_dialog_aria: '请柬开篇卷轴',
     op_card_day: '星期六', op_card_place: '玫瑰山温室', op_card_place2: '哈德逊河谷',
     op_enter: '进入请柬', op_tassel_aria: '轻点或拉动金色丝带结，展开请柬卷轴',
     name_a: '汉娜', name_b: '朱利安',
-    alt_scroll: '用香槟色丝带系住、以玫瑰腮红火漆印封口的传家棉纸卷轴',
+
     hero_eyebrow: '携双方家人', hero_date: '2027年9月18日 · 星期六',
     hero_place: '玫瑰山温室 · 纽约哈德逊河谷',
     hero_invite: '诚邀您共证我们的婚礼', hero_scroll: '向下滑动',
@@ -1773,8 +1753,8 @@ var I18N = {
     alt_couple: '在阳光洒落的玻璃温室里，身着腮红象牙礼服与梅子色西装的两人在玫瑰间微笑的订婚写真',
     alt_sprig: '手绘水彩的腮红花园玫瑰与满天星',
     alt_wild: '压制的干野花、洋甘菊与橄榄枝',
-    hero_photo_eyebrow: '我们的一瞥', hero_photo_cap: '示例情侣照片 — 可在模板中换成您的照片',
-    tone_label: '照片色调', tone_natural: '自然', tone_warm: '暖调', tone_bw: '经典黑白',
+    hero_photo_eyebrow: '我们的一瞥',
+
     sc_eyebrow: '第02章 · 清晨', sc_title: '玫瑰金染就的清晨',
     sc_hint: '轻扫玫瑰金箔，揭开我们的清晨', sc_a11y: '轻轻揭开查看',
     sc_aria: '玫瑰金叶圆章 — 扫开即可揭晓婚礼日期',
@@ -1819,7 +1799,7 @@ var I18N = {
     cal_location: 'The Rosehill Conservatory, 118 Blush Hill Road, Rhinebeck, NY 12572',
     vn_eyebrow: '第07章 · 场地', vn_title: '玫瑰山温室',
     vn_sub: '哈德逊河谷的历史玻璃花房 — 铁艺拱架、攀援的腮红玫瑰，以及自穹顶倾泻而下的晨光。',
-    vn_badge: '示例场地 · 演示', vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
+vn_addr: '118 Blush Hill Road, Rhinebeck, Hudson Valley, New York 12572',
     vn_parking: '藤架门口上午10:15起提供免费代客泊车。',
     vn_shuttle: '复古接驳车于上午10:15从两家合作酒店发车。',
     vn_arrive: '请于上午10:45前抵达；仪式将于十一时准时开始。',
@@ -1834,7 +1814,7 @@ var I18N = {
     tr_air_body: '斯图尔特国际机场（SWF）车程40分钟；从纽约宾州车站乘美铁在莱恩克利夫站下车，距温室15分钟。',
     tr_shuttle: '接驳车',
     tr_shuttle_body: '复古接驳车自上午10:15起往返于两家酒店与温室之间，送别后仍会返回。',
-    stay_badge: '示例住宿 · 演示',
+
     tr_h1_name: '玫瑰木客栈 · 莱恩贝克', tr_h1_meta: '车程6分钟 · 每晚 $295 起',
     tr_h1_note: '拥有玫瑰庭院与门廊早餐的二十间客房花园客栈。', tr_h1_btn: '在地图中查看',
     tr_h2_name: '藤架之家 · 哈德逊', tr_h2_meta: '车程15分钟 · 每晚 $340 起',
@@ -1851,7 +1831,7 @@ var I18N = {
     reg_btn: '查看礼单详情', reg_toast: '礼单链接将随请柬一同分享。',
     rs_eyebrow: '第11章 · 第二卷轴', rs_title: '您会与我们同来吗？', rs_sub: '请于2027年8月18日前回复。',
     rs_taptext: '轻点火漆印回复', rs_scroll_aria: '解开回复卷轴并打开回执表单',
-    rs_demo: '演示模式 — 任何内容都不会离开此页面。',
+
     lbl_name: '姓名', ph_name: '请输入您的姓名', lbl_attend: '您是否出席？',
     att_yes: '欣然出席', att_no: '遗憾无法出席',
     lbl_guests: '人数（含您本人）', lbl_meal: '菜单选择',
@@ -1864,9 +1844,9 @@ var I18N = {
     rs_done_no: '感谢告知 — 我们会想念您。', rs_done_names: '汉娜 & 朱利安', rs_edit: '修改我的回复',
     sum_attend: '出席', sum_guests: '人数', sum_meal: '菜单', sum_allergy: '过敏', sum_song: '歌曲', sum_msg: '留言',
     cl_title: '满怀爱意，', cl_date: '18 · 09 · 2027 · 纽约莱恩贝克',
-    cl_thanks: '感谢您成为我们故事的一部分。', ft_replay: '再次展开卷轴',
-    ft_brand: 'The Fine Rustic · Weddings', ft_collection: 'N° 02 · 腮红珍珠',
-    ft_demo: '演示请柬 · 示例情侣与场地', ft_copy: '© 2027 The Fine Rustic · Weddings', ft_inquiries: '咨询'
+    cl_thanks: '感谢您成为我们故事的一部分。',
+
+ft_inquiries: '咨询'
   }
 };
 

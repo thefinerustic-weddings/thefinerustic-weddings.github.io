@@ -17,9 +17,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23A9A396'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23F5EFE3' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='25' fill='%23FBF6EC'%3EC%26amp;E%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/PinyonScript-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/n07-envelope-silver-hd.jpg" as="image">
+<link rel="preload" href="images/n07-keydoor-clean.jpg" as="image">
 <link rel="preload" href="images/n07-frame-clean.png" as="image">
-<link rel="preload" href="images/n07-cameo-couple.jpg" as="image">
+<link rel="preload" href="images/n07-keydoor-ornament.png" as="image">
 <style>
 /* ───────────────────────── Fonts (self-hosted, OFL) ───────────────────────── */
 @font-face{font-family:'Pinyon Script';font-style:normal;font-weight:400;font-display:swap;src:url('assets/fonts/PinyonScript-subset.woff2') format('woff2');}
@@ -63,7 +63,7 @@ html[lang="zh-Hans"] .pp-kicker,html[lang="zh-Hans"] .pp-reveal,html[lang="zh-Ha
 
 /* ───────────────────────── Stage 2 / 3 · Ivory silk & engraved plaque ───────────────────────── */
 .scene{position:absolute;inset:0;z-index:10;overflow:hidden;background:#E9E2D5;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility 0s linear .25s;}
-.experience.is-opening .scene,.experience.is-plaque .scene{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .55s ease .28s,visibility 0s linear 0s;}
+.experience.is-opening .scene,.experience.is-plaque .scene{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .46s ease 0s,visibility 0s linear 0s;}
 .scene-bg{position:absolute;inset:0;background:#E6DDCE url('images/n07-ivory-silk-bg-hd.jpg') center/cover no-repeat;transform:scale(1.05);transform-origin:50% 46%;transition:transform 1.45s var(--ease) .1s;will-change:transform;}
 .experience.is-opening .scene-bg,.experience.is-plaque .scene-bg{transform:scale(1);}
 .scene-bg::after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(100% 64% at 50% 36%,rgba(255,252,246,.20),rgba(255,252,246,0) 68%),linear-gradient(180deg,rgba(45,38,30,.12) 0%,rgba(45,38,30,0) 16%,rgba(45,38,30,0) 78%,rgba(45,38,30,.16) 100%);}
@@ -145,63 +145,61 @@ html[lang="ko"] .cal-btn,html[lang="ja"] .cal-btn,html[lang="zh-Hans"] .cal-btn{
 .inquiries:focus-visible{outline:2px solid rgba(52,44,35,.9);outline-offset:4px;}
 html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inquiries{letter-spacing:.07em;}
 
-/* ───────────────────────── Stage 1 · Brushed platinum V-flap envelope ─────────────────────────
-   Closed: four triangular paper panels fold to a diagonal V; a silver-bezel oval cameo sits at the
-   centre of the top flap with a shallow embossed C & E beneath it. ZERO visible text.
-   Tap → the top flap turns upward on its hinge (-165°, 0.96 s), the cameo goes with it, the left /
-   right / bottom panels slip down and outward, and the ivory-silk plaque scene shows through. */
-.stage1{position:absolute;inset:0;z-index:60;overflow:hidden;background:#C2BCAE;opacity:1;visibility:visible;pointer-events:auto;will-change:opacity,transform;
-  transition:opacity .56s ease .5s,transform .96s var(--ease) .34s,visibility 0s linear 1.05s;}
-.experience.is-opening .stage1{opacity:0;transform:translateY(3.2%) scale(1.014);visibility:hidden;pointer-events:none;transition:opacity .56s ease .5s,transform .96s var(--ease) .34s,visibility 0s linear 1.05s;}
+/* ───────────────────────── Stage 1 · Arched ivory damask double doors + antique silver keyhole ─────────────────────────
+   Confirmed asset: n07-keydoor-opt-b-damask.jpg (756×1344). Full-bleed on a phone (cover), centred 9:16
+   frame on desktop. The doors are split on the measured seam (x = 377–378 px → 50.0 %):
+     · .kd-door--l / .kd-door--r  — the left / right leaf, painted from n07-keydoor-clean.jpg (the same
+       doors with the silver ornament plate + key tassel re-filled with damask so no half-key is torn).
+     · .kd-orn — the ornament cut-out (n07-keydoor-ornament.png, original pixels), sitting over the seam.
+   ZERO visible text while closed.
+   Tap → ① the ornament glints and sways like a turning key (.46 s, unlock; fades out by .46 s) ② both
+   leaves swing open on their outer hinges rotateY(∓102°) over 1.15 s after a .38 s delay
+   (perspective 1400 px, cubic-bezier(.22,1,.36,1))
+   and the ivory-silk plaque scene shows through. */
+.stage1{position:absolute;inset:0;z-index:60;overflow:hidden;background:#E7E1D4;opacity:1;visibility:visible;pointer-events:auto;}
+.experience.is-opening .stage1{background:transparent;}
 .experience.is-plaque .stage1{display:none;}
-.env{position:absolute;inset:0;overflow:hidden;perspective:1600px;perspective-origin:50% 37%;background-color:#BEB8AB;
-  background-image:radial-gradient(95% 64% at 28% 8%,rgba(255,255,255,.46),rgba(255,255,255,0) 52%),radial-gradient(112% 78% at 50% 102%,rgba(57,52,44,.30),rgba(57,52,44,0) 62%),url('images/n07-envelope-silver-hd.jpg');background-size:cover;background-position:center;}
-.env::after{content:'';position:absolute;inset:0;z-index:9;pointer-events:none;background:radial-gradient(78% 50% at 50% 51%,rgba(255,255,255,.13),rgba(255,255,255,0) 70%),linear-gradient(180deg,rgba(255,255,255,.18) 0%,rgba(255,255,255,0) 15%,rgba(255,255,255,0) 82%,rgba(45,40,33,.20) 100%);mix-blend-mode:soft-light;}
-.env-shell{position:absolute;inset:0;z-index:2;}
-.env-base{position:absolute;inset:0;background:#B8B2A5 url('images/n07-envelope-silver-hd.jpg') center/cover no-repeat;filter:brightness(.86) contrast(.99) saturate(.92);}
-.env-panel{position:absolute;inset:0;background-size:cover;background-position:center;pointer-events:none;}
-.env-panel.flap-left{clip-path:polygon(0 0,49.8% 53.2%,0 100%);z-index:2;background-image:linear-gradient(116deg,rgba(255,255,255,.26) 0%,rgba(255,255,255,0) 25%,rgba(44,39,32,.19) 100%),url('images/n07-envelope-silver-hd.jpg');filter:drop-shadow(0 1px 0 rgba(255,255,255,.28)) drop-shadow(0 3px 3px rgba(45,40,33,.30));}
-.env-panel.flap-right{clip-path:polygon(100% 0,100% 100%,50.2% 53.2%);z-index:3;background-image:linear-gradient(244deg,rgba(255,255,255,.30) 0%,rgba(255,255,255,0) 26%,rgba(44,39,32,.20) 100%),url('images/n07-envelope-silver-hd.jpg');filter:drop-shadow(0 -1px 0 rgba(255,255,255,.24)) drop-shadow(0 3px 3px rgba(45,40,33,.32));}
-.env-panel.flap-bottom{clip-path:polygon(0 100%,50% 50.5%,100% 100%);z-index:4;background-image:linear-gradient(0deg,rgba(45,40,33,.24) 0%,rgba(255,255,255,.17) 25%,rgba(255,255,255,0) 55%),url('images/n07-envelope-silver-hd.jpg');filter:drop-shadow(0 -2px 0 rgba(255,255,255,.18)) drop-shadow(0 -4px 4px rgba(45,40,33,.32));}
-.env-mono{position:absolute;left:50%;top:59.95%;z-index:5;transform:translate(-50%,-50%);white-space:nowrap;pointer-events:none;
-  font-family:'Cormorant Garamond',serif;font-weight:600;font-style:italic;font-size:clamp(19px,5.7vw,25px);line-height:1;letter-spacing:.09em;color:rgba(250,247,240,.33);
-  text-shadow:0 1px 0 rgba(38,34,28,.62),0 -1px 0 rgba(255,255,255,.28);}
-.env-mono i{font-style:normal;font-size:.76em;opacity:.86;margin:0 .08em;}
+.kd{position:absolute;top:0;left:50%;height:100%;aspect-ratio:756/1344;min-width:100%;transform:translateX(-50%);perspective:1400px;perspective-origin:50% 48%;}
+.kd-door{position:absolute;top:0;height:100%;width:50%;background-image:url('images/n07-keydoor-clean.jpg');background-repeat:no-repeat;background-size:200% 100%;-webkit-backface-visibility:hidden;backface-visibility:hidden;will-change:transform;
+  transition:transform 1.15s cubic-bezier(.22,1,.36,1) .38s,filter .5s ease .38s;}
+.kd-door--l{left:0;background-position:0% 50%;transform-origin:0% 50%;}
+.kd-door--r{right:0;background-position:100% 50%;transform-origin:100% 50%;}
+.kd-door::after{content:'';position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .85s cubic-bezier(.42,.05,.18,1) .38s;}
+.kd-door--l::after{background:linear-gradient(90deg,rgba(46,38,28,0) 40%,rgba(46,38,28,.14) 76%,rgba(38,31,22,.44) 100%);}
+.kd-door--r::after{background:linear-gradient(270deg,rgba(46,38,28,0) 40%,rgba(46,38,28,.14) 76%,rgba(38,31,22,.44) 100%);}
+.experience.is-opening .kd-door::after{opacity:1;}
+.experience.is-opening .kd-door--l{transform:rotateY(-102deg);}
+.experience.is-opening .kd-door--r{transform:rotateY(102deg);}
+.experience.is-opening .kd-door{filter:drop-shadow(10px 16px 20px rgba(43,37,30,.30));}
 
-/* the top flap — hinged at the very top edge, carrying the oval cameo */
-.flap-top{position:absolute;left:0;top:0;width:100%;height:56%;z-index:6;transform-origin:50% 0%;transform-style:preserve-3d;will-change:transform;}
-.experience.is-opening .flap-top{transform:rotateX(-165deg);transition:transform .96s cubic-bezier(.42,.05,.18,1);}
-.flap-face{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,51.25% 100%,48.75% 100%);-webkit-backface-visibility:hidden;backface-visibility:hidden;}
-.flap-front{background-image:linear-gradient(180deg,rgba(255,255,255,.25) 0%,rgba(255,255,255,0) 26%,rgba(60,54,46,.16) 100%),url('images/n07-envelope-silver-hd.jpg');background-size:cover;background-position:center;
-  filter:drop-shadow(0 1px 0 rgba(255,255,255,.36)) drop-shadow(0 4px 3px rgba(54,48,41,.36)) drop-shadow(0 13px 15px rgba(55,49,41,.20));}
-.flap-back{transform:rotateX(180deg);background-image:linear-gradient(180deg,rgba(249,245,237,.86) 0%,rgba(226,219,206,.77) 46%,rgba(184,175,158,.80) 100%),url('images/n07-envelope-silver-hd.jpg');background-size:cover;background-position:center;
-  box-shadow:inset 0 0 60px rgba(57,49,39,.22);}
-.experience.is-opening .flap-back{animation:flapBackLight .96s linear both;}
-@keyframes flapBackLight{0%,49%{filter:brightness(.82);}55%,100%{filter:brightness(1);}}
+/* the antique silver oval keyhole plate + key tassel — cut-out over the seam (34.66 % left, 39.21 % top, 35.19 % wide) */
+.kd-orn{position:absolute;left:34.6561%;top:39.2113%;width:35.1852%;height:auto;z-index:5;pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;transform-origin:35% 19%;
+  filter:drop-shadow(0 5px 7px rgba(43,36,27,.26));will-change:transform,opacity,filter;}
+.experience.is-opening .kd-orn{animation:kdUnlock .46s cubic-bezier(.4,0,.2,1) both;}
+@keyframes kdUnlock{
+  0%{transform:rotate(0deg) scale(1);opacity:1;}
+  12%{transform:rotate(-.9deg) scale(1.004);opacity:1;}
+  26%{transform:rotate(.7deg) scale(1);opacity:1;}
+  40%{transform:rotate(-.6deg) scale(1.004);opacity:1;}
+  54%{transform:rotate(.4deg) scale(1);opacity:1;}
+  65%{transform:rotate(0deg) scale(1.004);opacity:1;}
+  100%{transform:rotate(0deg) scale(1.05);opacity:0;}
+}
+/* pearl glint sweeping across the silver ornament only (masked by the ornament cut-out) */
+.kd-glint{position:absolute;left:34.6561%;top:39.2113%;width:35.1852%;height:54.6131%;z-index:6;pointer-events:none;opacity:0;
+  -webkit-mask:url('images/n07-keydoor-ornament.png') center/100% 100% no-repeat;mask:url('images/n07-keydoor-ornament.png') center/100% 100% no-repeat;
+  background:linear-gradient(112deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.92) 50%,rgba(255,255,255,0) 60%) 140% 0/300% 100% no-repeat;mix-blend-mode:screen;}
+.experience.is-opening .kd-glint{animation:kdGlint .44s ease-out both;}
+@keyframes kdGlint{0%{background-position:140% 0;opacity:0;}14%{opacity:.95;}100%{background-position:-40% 0;opacity:0;}}
+/* soft light bloom behind the keyhole as the lock releases */
+.kd-flash{position:absolute;left:47%;top:49.5%;width:56%;aspect-ratio:1;z-index:4;pointer-events:none;border-radius:50%;opacity:0;transform:translate(-50%,-50%) scale(.5);
+  background:radial-gradient(closest-side,rgba(255,252,244,.62),rgba(255,250,240,0) 72%);mix-blend-mode:screen;}
+.experience.is-opening .kd-flash{animation:kdFlash .82s ease-out both;}
+@keyframes kdFlash{0%{opacity:0;transform:translate(-50%,-50%) scale(.5);}22%{opacity:.8;transform:translate(-50%,-50%) scale(1);}100%{opacity:0;transform:translate(-50%,-50%) scale(1.4);}}
 
-.cameo{position:absolute;left:50%;top:88.2%;width:31.7%;aspect-ratio:3/4;z-index:4;transform:translate(-50%,-50%);border-radius:50%;padding:3.4%;-webkit-backface-visibility:hidden;backface-visibility:hidden;
-  background:conic-gradient(from 205deg at 50% 50%,#625E57 0%,#DAD5CC 12%,#868178 25%,#F3EFE8 38%,#A19C92 52%,#DDD8CF 65%,#6C675F 80%,#C9C3B9 92%,#625E57 100%);
-  box-shadow:inset 0 0 0 1px rgba(255,255,255,.56),inset 0 0 7px rgba(33,29,24,.48),0 12px 18px -9px rgba(36,31,24,.62),0 2px 3px rgba(36,31,24,.42);
-  filter:drop-shadow(0 4px 4px rgba(38,33,27,.28));}
-.cameo::before{content:'';position:absolute;inset:3.1%;z-index:2;border-radius:50%;border:1px solid rgba(255,255,255,.64);box-shadow:inset 0 0 0 1.4px rgba(47,42,36,.62),inset 0 1px 3px rgba(255,255,255,.63);pointer-events:none;}
-.cameo::after{content:'';position:absolute;inset:-2.2%;border-radius:50%;border:1px solid rgba(70,64,56,.56);box-shadow:0 1px 0 rgba(255,255,255,.45);pointer-events:none;}
-.cameo img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 40%;filter:grayscale(1) contrast(1.04) brightness(1.01);pointer-events:none;-webkit-user-drag:none;}
-
-/* opening choreography for the four panels */
-.experience.is-opening .env-panel.flap-left{animation:envLeft .78s cubic-bezier(.4,.05,.2,1) .23s both;}
-.experience.is-opening .env-panel.flap-right{animation:envRight .78s cubic-bezier(.4,.05,.2,1) .23s both;}
-.experience.is-opening .env-panel.flap-bottom{animation:envBottom .82s cubic-bezier(.4,.05,.2,1) .24s both;}
-.experience.is-opening .env-base{animation:envBase .7s ease .36s both;}
-.experience.is-opening .env-mono{animation:envMono .34s ease .06s both;}
-@keyframes envLeft{0%{transform:none;opacity:1;}100%{transform:translate(-34%,13%) rotate(-3.6deg);opacity:0;}}
-@keyframes envRight{0%{transform:none;opacity:1;}100%{transform:translate(34%,13%) rotate(3.6deg);opacity:0;}}
-@keyframes envBottom{0%{transform:none;opacity:1;}100%{transform:translateY(31%) scale(1.035) rotate(1.2deg);opacity:0;}}
-@keyframes envBase{to{opacity:.18;}}
-@keyframes envMono{to{opacity:0;transform:translate(-50%,-38%) scale(.96);}}
-
-.env-hit{position:absolute;inset:0;z-index:20;padding:0;border:0;background:transparent;cursor:pointer;}
-.env-hit:focus-visible{outline:2px solid rgba(255,255,255,.9);outline-offset:-11px;border-radius:2px;}
-.experience.is-opening .env-hit{pointer-events:none;}
+.kd-hit{position:absolute;inset:0;z-index:20;padding:0;border:0;background:transparent;cursor:pointer;}
+.kd-hit:focus-visible{outline:2px solid rgba(90,80,66,.85);outline-offset:-11px;border-radius:2px;}
+.experience.is-opening .kd-hit{pointer-events:none;}
 
 /* ───────────────────────── Floating language trigger (top-right, only from Stage 2 on) ───────────────────────── */
 .lang-fab{position:absolute;top:calc(13px + env(safe-area-inset-top,0px));right:12px;z-index:55;display:flex;flex-direction:column;align-items:flex-end;gap:6px;font-family:'Jost',var(--cjk);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .3s ease,visibility 0s linear .3s;}
@@ -238,8 +236,7 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
   body{background:radial-gradient(120% 100% at 50% 34%,#DAD4C9 0%,#B9B2A6 43%,#847C6F 100%);}
   .experience{left:50%;transform:translateX(-50%);width:calc(100dvh * 9 / 16);height:100vh;height:100dvh;max-width:100vw;
     box-shadow:0 42px 92px -36px rgba(24,20,15,.80),0 0 0 1px rgba(255,255,255,.10);}
-  .env-mono{font-size:29px;}
-  .cameo{filter:drop-shadow(0 6px 7px rgba(38,33,27,.32));}
+  .kd{min-width:0;width:100%;}
 }
 @media (min-width:760px) and (max-height:760px){
   .scene-inner{padding-top:5dvh;}
@@ -251,7 +248,7 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
 
 /* ───────────────────────── Reduced motion ───────────────────────── */
 @media (prefers-reduced-motion: reduce){
-  .scene,.scene-bg,.scene-inner,.plaque-copy,.print-btn,.after,.lang-fab,.stage1,.flap-top,.env-panel,.env-base,.env-mono,.zoom img{animation-duration:.01ms !important;animation-delay:0s !important;transition-duration:.01ms !important;transition-delay:0s !important;}
+  .scene,.scene-bg,.scene-inner,.plaque-copy,.print-btn,.after,.lang-fab,.kd-door,.kd-orn,.kd-glint,.kd-flash,.kd-door::after,.zoom img{animation-duration:.01ms !important;animation-delay:0s !important;transition-duration:.01ms !important;transition-delay:0s !important;}
 }
 </style>
 </head>
@@ -299,25 +296,16 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     </div>
   </section>
 
-  <!-- Stage 1 · brushed platinum envelope, closed with zero visible text -->
-  <section class="stage1" id="stage1" role="dialog" aria-modal="true" aria-label="Silver envelope with an oval portrait of Claire and Etienne" data-i18n-aria="env_aria">
-    <div class="env" id="env">
-      <div class="env-shell" aria-hidden="true">
-        <div class="env-base"></div>
-        <div class="env-panel flap-left"></div>
-        <div class="env-panel flap-right"></div>
-        <div class="env-panel flap-bottom"></div>
-        <div class="env-mono">C <i>&amp;</i> E</div>
-      </div>
-      <div class="flap-top" id="flap-top" aria-hidden="true">
-        <div class="flap-face flap-front"></div>
-        <div class="flap-face flap-back"></div>
-        <div class="cameo">
-          <img src="images/n07-cameo-couple.jpg" alt="Black-and-white portrait of Claire and Etienne, foreheads touching in a Paris garden" data-i18n-alt="cameo_alt" width="864" height="1152" fetchpriority="high">
-        </div>
-      </div>
+  <!-- Stage 1 · arched ivory damask double doors + antique silver keyhole plate & tassel key, closed with zero visible text -->
+  <section class="stage1" id="stage1" role="dialog" aria-modal="true" aria-label="Arched ivory damask double doors with an antique silver keyhole and tassel key" data-i18n-aria="env_aria">
+    <div class="kd" id="kd">
+      <div class="kd-door kd-door--l" aria-hidden="true"></div>
+      <div class="kd-door kd-door--r" aria-hidden="true"></div>
+      <div class="kd-flash" aria-hidden="true"></div>
+      <img class="kd-orn" id="kd-orn" src="images/n07-keydoor-ornament.png" alt="" aria-hidden="true" width="266" height="734" fetchpriority="high" draggable="false">
+      <div class="kd-glint" aria-hidden="true"></div>
     </div>
-    <button class="env-hit" id="env-trigger" type="button" aria-label="Open the invitation" data-i18n-aria="env_btn"></button>
+    <button class="kd-hit" id="env-trigger" type="button" aria-label="Open the invitation" data-i18n-aria="env_btn"></button>
   </section>
 
   <!-- tiny translucent language dropdown · appears from Stage 2 onward -->
@@ -352,9 +340,8 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     "en": {
       "doc_title": "Claire & Etienne · September 18, 2027",
       "meta_desc": "Claire and Etienne invite you to celebrate their wedding on 18 September 2027 in Paris.",
-      "env_aria": "Silver envelope with an oval portrait of Claire and Etienne",
+      "env_aria": "Arched ivory damask double doors with an antique silver keyhole and tassel key",
       "env_btn": "Open the invitation",
-      "cameo_alt": "Black-and-white portrait of Claire and Etienne, foreheads touching in a Paris garden",
       "strip_alt": "Black-and-white photo booth strip of three frames: Claire and Etienne laughing in a Paris garden",
       "kicker_1": "WE ARE",
       "kicker_2": "GETTING MARRIED",
@@ -375,9 +362,8 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     "kr": {
       "doc_title": "클레어 & 에티엔 · 2027년 9월 18일",
       "meta_desc": "클레어와 에티엔이 2027년 9월 18일 파리에서 열리는 결혼식에 여러분을 초대합니다.",
-      "env_aria": "클레어와 에티엔의 타원형 인물 사진이 담긴 실버 봉투",
+      "env_aria": "앤틱 실버 열쇠구멍과 태슬 열쇠가 달린 아이보리 다마스크 아치 양문",
       "env_btn": "청첩장 열기",
-      "cameo_alt": "파리의 정원에서 이마를 맞댄 클레어와 에티엔의 흑백 인물 사진",
       "strip_alt": "파리의 정원에서 웃고 있는 클레어와 에티엔이 담긴 흑백 포토부스 세 컷",
       "kicker_1": "우리의",
       "kicker_2": "결혼을 알립니다",
@@ -398,9 +384,8 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     "es": {
       "doc_title": "Claire y Etienne · 18 de septiembre de 2027",
       "meta_desc": "Claire y Etienne te invitan a celebrar su boda el 18 de septiembre de 2027 en París.",
-      "env_aria": "Sobre plateado con un retrato ovalado de Claire y Etienne",
+      "env_aria": "Puertas dobles arqueadas de damasco marfil con ojo de cerradura plateado antiguo y llave con borla",
       "env_btn": "Abrir la invitación",
-      "cameo_alt": "Retrato en blanco y negro de Claire y Etienne, frente con frente en un jardín de París",
       "strip_alt": "Tira de fotomatón en blanco y negro con tres imágenes: Claire y Etienne riendo en un jardín de París",
       "kicker_1": "NOS",
       "kicker_2": "CASAMOS",
@@ -421,9 +406,8 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     "fr": {
       "doc_title": "Claire & Etienne · 18 septembre 2027",
       "meta_desc": "Claire et Etienne vous invitent à célébrer leur mariage le 18 septembre 2027 à Paris.",
-      "env_aria": "Enveloppe argentée avec un portrait ovale de Claire et Etienne",
+      "env_aria": "Portes doubles arquées en damas ivoire, avec serrure ovale en argent ancien et clé à pompon",
       "env_btn": "Ouvrir l’invitation",
-      "cameo_alt": "Portrait en noir et blanc de Claire et Etienne, fronts contre fronts dans un jardin parisien",
       "strip_alt": "Bande de photomaton en noir et blanc de trois clichés : Claire et Etienne riant dans un jardin parisien",
       "kicker_1": "NOUS",
       "kicker_2": "NOUS MARIONS",
@@ -444,9 +428,8 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     "jp": {
       "doc_title": "クレール & エティエンヌ · 2027年9月18日",
       "meta_desc": "クレールとエティエンヌは、2027年9月18日にパリで開催される結婚式に皆さまをご招待します。",
-      "env_aria": "クレールとエティエンヌの楕円の肖像が入ったシルバーの封筒",
+      "env_aria": "アイボリーのダマスク柄のアーチ型両開き扉 — アンティークシルバーの鍵穴とタッセル付きの鍵",
       "env_btn": "招待状を開く",
-      "cameo_alt": "パリの庭で額を寄せ合うクレールとエティエンヌのモノクロ肖像",
       "strip_alt": "パリの庭で笑うクレールとエティエンヌを収めた三コマのモノクロ写真ストリップ",
       "kicker_1": "私たちは",
       "kicker_2": "結婚します",
@@ -467,9 +450,8 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     "zh": {
       "doc_title": "克莱尔 & 艾蒂安 · 2027年9月18日",
       "meta_desc": "克莱尔与艾蒂安诚邀您参加他们于2027年9月18日在巴黎举行的婚礼。",
-      "env_aria": "印有克莱尔与艾蒂安椭圆肖像的银色信封",
+      "env_aria": "象牙色大马士革纹拱形双开门，配有复古银色椭圆形锁孔与流苏钥匙",
       "env_btn": "打开请柬",
-      "cameo_alt": "在巴黎花园中额头相抵的克莱尔与艾蒂安黑白肖像",
       "strip_alt": "克莱尔与艾蒂安在巴黎花园中欢笑的三格黑白照相亭相纸",
       "kicker_1": "我们",
       "kicker_2": "要结婚了",
@@ -586,13 +568,15 @@ html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inqu
     if (!langMenu.hidden && !langFab.contains(e.target)) setLangMenu(false);
   });
 
-  /* ─────────────── Stage 1 → Stage 2 : the silver V-flap envelope ─────────────── */
+  /* ─────────────── Stage 1 → Stage 2 : the arched damask doors + silver keyhole ───────────────
+     Tap → ornament glints/sways (unlock, .46 s) → both leaves swing on their outer hinges
+     (rotateY ∓102°, 1.15 s, .38 s delay → ends 1.53 s) → Stage 1 is removed, plaque scene stays. */
   function openEnvelope() {
     if (busy || step !== 'envelope') return;
     busy = true;
     step = 'opening';
     exp.classList.add('is-opening');
-    var wait = reduced ? 30 : 1100;
+    var wait = reduced ? 30 : 1560;
     window.setTimeout(function () {
       exp.classList.add('is-plaque');
       stage1.setAttribute('aria-hidden', 'true');

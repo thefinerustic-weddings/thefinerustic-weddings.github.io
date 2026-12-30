@@ -59,7 +59,7 @@ button{font:inherit;color:inherit;}
 [hidden]{display:none !important;}
 button{ -webkit-tap-highlight-color:transparent; }
 ::selection{background:#DCD2BF;color:#2F2922;}
-html[lang="ko"] [data-i18n],html[lang="ko"] .pp-kicker,html[lang="ko"] .pp-reveal,html[lang="ko"] .cal-btn,html[lang="ko"] .cap,html[lang="ko"] .inquiries,html[lang="ko"] .toast{word-break:keep-all;}
+html[lang="ko"] [data-i18n],html[lang="ko"] .pp-kicker,html[lang="ko"] .pp-reveal,html[lang="ko"] .cal-btn,html[lang="ko"] .cap,html[lang="ko"] .toast{word-break:keep-all;}
 html[lang="ja"] .pp-kicker,html[lang="ja"] .pp-reveal,html[lang="ja"] .cal-btn,html[lang="ja"] .cap{letter-spacing:.08em;}
 html[lang="zh-Hans"] .pp-kicker,html[lang="zh-Hans"] .pp-reveal,html[lang="zh-Hans"] .cal-btn,html[lang="zh-Hans"] .cap{letter-spacing:.1em;}
 
@@ -138,7 +138,7 @@ html[lang="ko"] .pp-reveal,html[lang="ja"] .pp-reveal,html[lang="zh-Hans"] .pp-r
 .experience.is-printing .slot-shadow{opacity:1;}
 .experience.is-out .slot-shadow{opacity:.58;}
 
-/* Stage 3 — calendar, caption, inquiries (revealed only after the print settles) */
+/* Stage 3 — calendar, caption (revealed only after the print settles) */
 .after{display:flex;flex-direction:column;align-items:center;margin-top:clamp(12px,2.05dvh,20px);opacity:0;transform:translateY(10px);pointer-events:none;transition:opacity .45s ease,transform .7s var(--ease);}
 .experience.is-out .after{opacity:1;transform:none;pointer-events:auto;transition:opacity .58s ease .18s,transform .82s var(--ease) .18s;}
 .cal-btn{appearance:none;-webkit-appearance:none;min-height:46px;padding:0 28px;display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;border:1px solid rgba(255,255,255,.74);
@@ -150,11 +150,6 @@ html[lang="ko"] .pp-reveal,html[lang="ja"] .pp-reveal,html[lang="zh-Hans"] .pp-r
 .cal-btn:focus-visible{outline:2px solid rgba(52,44,35,.9);outline-offset:4px;}
 html[lang="ko"] .cal-btn,html[lang="ja"] .cal-btn,html[lang="zh-Hans"] .cal-btn{letter-spacing:.07em;padding:0 24px;}
 .cap{margin:13px 0 0;font-family:'Jost',var(--cjk);font-weight:600;font-size:10.5px;letter-spacing:.25em;text-transform:uppercase;line-height:1.4;color:#473E33;text-shadow:0 1px 0 rgba(255,255,255,.56);text-align:center;}
-.inquiries{margin-top:10px;min-height:44px;padding:0 23px;display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:999px;border:1px solid rgba(66,57,46,.42);background:rgba(250,246,238,.66);color:#332D26;font-family:'Jost',var(--cjk);font-weight:600;font-size:11.5px;letter-spacing:.15em;text-transform:uppercase;line-height:1;text-decoration:none;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.84),0 8px 18px -14px rgba(56,46,34,.58);-webkit-backdrop-filter:blur(12px) saturate(1.05);backdrop-filter:blur(12px) saturate(1.05);transition:background .24s ease,border-color .24s ease,transform .24s ease;}
-.inquiries:hover{background:rgba(255,252,245,.9);border-color:rgba(66,57,46,.6);transform:translateY(-1px);}
-.inquiries:focus-visible{outline:2px solid rgba(52,44,35,.9);outline-offset:4px;}
-html[lang="ko"] .inquiries,html[lang="ja"] .inquiries,html[lang="zh-Hans"] .inquiries{letter-spacing:.07em;}
 
 /* ───────────────────────── Stage 1 · Arched ivory damask double doors + antique silver keyhole ─────────────────────────
    v3: the CLOSED state is the pristine source plate n07-keydoor-opt-b-damask.jpg (100 % original pixels,
@@ -427,7 +422,6 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
   .scene-inner{padding-top:9dvh;}
   .after{margin-top:12px;}
   .cap{margin-top:10px;}
-  .inquiries{margin-top:8px;min-height:42px;}
   .cal-btn{min-height:44px;}
 }
 
@@ -479,7 +473,6 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
           <span data-i18n="cal_btn">ADD TO CALENDAR</span>
         </button>
         <p class="cap" data-i18n="caption">PROVENCE · SEPTEMBER 2027</p>
-        <a class="inquiries" id="inquiries" href="mailto:thefinerustic@gmail.com?subject=Claire%20%26%20Etienne%20Wedding%20Invitation"><span data-i18n="inquiries">INQUIRIES ↗</span></a>
       </div>
 
     </div>
@@ -700,7 +693,7 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
     <footer class="foot" id="closing">
       <p class="foot-mono">C &amp; E · 18 · 09 · 2027</p>
       <div class="hair hair--sm" aria-hidden="true"><i></i></div>
-      <a class="foot-inq" id="foot-inquiries" href="mailto:thefinerustic@gmail.com?subject=Claire%20%26%20Etienne%20Wedding%20Invitation"><span data-i18n="inquiries">INQUIRIES ↗</span></a>
+      <a class="foot-inq" id="foot-inquiries" href="mailto:thefinerustic@gmail.com?subject=Claire%20%26%20Etienne%20Wedding%20Invitation"><span data-i18n="inquiries">INQUIRIES</span></a>
     </footer>
 
   </div>
@@ -730,7 +723,7 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
     "cal_btn": "ADD TO CALENDAR",
     "cal_toast": "Calendar file saved (.ics)",
     "caption": "PROVENCE · SEPTEMBER 2027",
-    "inquiries": "INQUIRIES ↗",
+    "inquiries": "INQUIRIES",
     "print_aria": "Enlarge the three-frame photo strip",
     "zoom_aria": "Enlarged photo strip",
     "zoom_close_aria": "Close the enlarged photo",
@@ -834,7 +827,7 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
     "cal_btn": "캘린더에 추가",
     "cal_toast": "캘린더 파일을 저장했습니다 (.ics)",
     "caption": "프로방스 · 2027년 9월",
-    "inquiries": "문의 ↗",
+    "inquiries": "문의",
     "print_aria": "세 컷 포토 스트립 크게 보기",
     "zoom_aria": "확대한 포토 스트립",
     "zoom_close_aria": "확대한 사진 닫기",
@@ -938,7 +931,7 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
     "cal_btn": "AÑADIR AL CALENDARIO",
     "cal_toast": "Archivo de calendario guardado (.ics)",
     "caption": "PROVENZA · SEPTIEMBRE 2027",
-    "inquiries": "CONSULTAS ↗",
+    "inquiries": "CONSULTAS",
     "print_aria": "Ampliar la tira de tres fotos",
     "zoom_aria": "Tira de fotos ampliada",
     "zoom_close_aria": "Cerrar la foto ampliada",
@@ -1042,7 +1035,7 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
     "cal_btn": "AJOUTER AU CALENDRIER",
     "cal_toast": "Fichier calendrier enregistré (.ics)",
     "caption": "PROVENCE · SEPTEMBRE 2027",
-    "inquiries": "RENSEIGNEMENTS ↗",
+    "inquiries": "RENSEIGNEMENTS",
     "print_aria": "Agrandir la bande de trois photos",
     "zoom_aria": "Bande de photos agrandie",
     "zoom_close_aria": "Fermer la photo agrandie",
@@ -1146,7 +1139,7 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
     "cal_btn": "カレンダーに追加",
     "cal_toast": "カレンダーファイルを保存しました（.ics）",
     "caption": "プロヴァンス · 2027年9月",
-    "inquiries": "お問い合わせ ↗",
+    "inquiries": "お問い合わせ",
     "print_aria": "三コマの写真ストリップを拡大する",
     "zoom_aria": "拡大した写真ストリップ",
     "zoom_close_aria": "拡大した写真を閉じる",
@@ -1250,7 +1243,7 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
     "cal_btn": "添加到日历",
     "cal_toast": "日历文件已保存（.ics）",
     "caption": "普罗旺斯 · 2027年9月",
-    "inquiries": "咨询 ↗",
+    "inquiries": "咨询",
     "print_aria": "放大三格相纸",
     "zoom_aria": "放大的三格相纸",
     "zoom_close_aria": "关闭放大的照片",

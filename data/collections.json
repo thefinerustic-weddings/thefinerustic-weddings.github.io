@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "site": {
     "brand": "The Fine Rustic · Weddings",
     "email": "thefinerustic@gmail.com",
@@ -173,14 +173,14 @@
         "footNo": "N° 03 · SAGE GARDEN",
         "swatchBg": "linear-gradient(160deg,#EDF1EE,#D6E0D9 60%,#C4D2C9)",
         "deck": {
-          "dx": 0,
-          "dy": 2,
-          "fy": 6,
-          "r": 0.5,
-          "md": 1.1,
-          "mr": 0,
-          "fr": 0.5,
-          "z": 3
+          "dx": -445,
+          "dy": -3,
+          "fy": -20,
+          "r": -10.5,
+          "md": 1.4,
+          "mr": 4,
+          "fr": -3.2,
+          "z": 1
         },
         "couture": {
           "theme": "n03",
@@ -297,14 +297,14 @@
         "footNo": "N° 01 · IVORY CHANTILLY",
         "swatchBg": "linear-gradient(160deg,#FFFDF8,#F4E9D4 60%,#E8D8BA)",
         "deck": {
-          "dx": -340,
-          "dy": 0,
-          "fy": -16,
-          "r": -8.5,
-          "md": 1.4,
-          "mr": 4,
-          "fr": -3.0,
-          "z": 5
+          "dx": -85,
+          "dy": -5,
+          "fy": -3,
+          "r": -2.5,
+          "md": 1.1,
+          "mr": 0.8,
+          "fr": -1.0,
+          "z": 3
         },
         "couture": {
           "theme": "n01",
@@ -421,14 +421,14 @@
         "footNo": "N° 02 · BLUSH PEARL",
         "swatchBg": "linear-gradient(160deg,#FBF0EE,#F2D6D2 60%,#E7C6C2)",
         "deck": {
-          "dx": -170,
-          "dy": -4,
-          "fy": -2,
-          "r": -4.0,
+          "dx": -255,
+          "dy": -5,
+          "fy": -12,
+          "r": -6.5,
           "md": 1.0,
-          "mr": 2.5,
-          "fr": -1.5,
-          "z": 4
+          "mr": 2.6,
+          "fr": -2.2,
+          "z": 2
         },
         "couture": {
           "theme": "n02",
@@ -545,14 +545,14 @@
         "footNo": "N° 04 · DUSTY BLUE LACE",
         "swatchBg": "linear-gradient(160deg,#F1F5F8,#D8E2EA 60%,#BFD0DD)",
         "deck": {
-          "dx": 170,
-          "dy": 0,
-          "fy": 14,
-          "r": 4.5,
-          "md": 1.3,
-          "mr": -2.5,
-          "fr": 2.5,
-          "z": 2
+          "dx": 86,
+          "dy": -2,
+          "fy": 3,
+          "r": 2.0,
+          "md": 1.2,
+          "mr": -0.8,
+          "fr": 1.0,
+          "z": 4
         },
         "couture": {
           "theme": "n04",
@@ -669,14 +669,14 @@
         "footNo": "N° 05 · VELVET BURGUNDY",
         "swatchBg": "linear-gradient(160deg,#4A1421,#3B0F1A 60%,#2B0A13)",
         "deck": {
-          "dx": 362,
-          "dy": 4,
-          "fy": 22,
-          "r": 9.0,
-          "md": 1.6,
-          "mr": -4,
-          "fr": 4,
-          "z": 1
+          "dx": 268,
+          "dy": 2,
+          "fy": 13,
+          "r": 6.0,
+          "md": 1.45,
+          "mr": -2.6,
+          "fr": 2.8,
+          "z": 5
         },
         "couture": {
           "theme": "n05",
@@ -722,6 +722,131 @@
       "payhipTemplateUrl": "https://payhip.com/b/0EMXq",
       "payhipFullSuiteUrl": "https://payhip.com/b/lSOe6",
       "orderMeta": "Live — kits & studio",
+      "statusNote": null,
+      "orderHint": null
+    },
+    {
+      "id": "porcelain",
+      "num": "N° 07",
+      "number": 7,
+      "slug": "champagne-porcelain",
+      "name": "Champagne Porcelain",
+      "status": "live",
+      "statusLabel": "Live",
+      "index": "06 / 06",
+      "tagline": "Ivory damask doors, unlocked by a silver tassel key.",
+      "description": "Two arched ivory damask doors part on a turn of the antique silver key, opening onto a porcelain-silver frame that prints a three-frame monochrome photobooth strip. A live, scrollable invitation follows — countdown, cameo story, order of the day, venue and RSVP.",
+      "palette": [
+        {
+          "name": "Porcelain",
+          "hex": "#F2EFE6"
+        },
+        {
+          "name": "Damask Ivory",
+          "hex": "#E1DED3"
+        },
+        {
+          "name": "Antique Silver",
+          "hex": "#A39D93"
+        },
+        {
+          "name": "Pewter",
+          "hex": "#535047"
+        }
+      ],
+      "textures": [
+        "Embossed ivory damask",
+        "antique silver escutcheon",
+        "silver tassel key",
+        "porcelain-silver photobooth frame"
+      ],
+      "languages": [
+        "EN",
+        "KR",
+        "ES",
+        "FR",
+        "JP",
+        "ZH"
+      ],
+      "prices": {
+        "template": 29,
+        "fullSuite": 49,
+        "standard": 79,
+        "concierge": 129
+      },
+      "fromPrice": "$29",
+      "priceAlt": "Template $29 · Full Suite $49 · Custom from $79",
+      "coverCard": {
+        "theme": "porcelain",
+        "wash": "assets/img/n07-paper-linen.jpg",
+        "washOpacity": 0.7,
+        "lace": null,
+        "lacePos": null,
+        "motif": "porcelain",
+        "motifImage": "assets/img/n07-cameo-couple.jpg",
+        "motifAlt": "Black-and-white cameo of the couple in a rose garden",
+        "bottomImage": null,
+        "namesHtml": "Claire <em>&amp;</em> Etienne",
+        "names": "Claire & Etienne",
+        "mono": "C & E",
+        "date": "18 · 09 · 2027",
+        "foot": "THE FINE RUSTIC",
+        "footNo": "N° 07 · CHAMPAGNE PORCELAIN",
+        "swatchBg": "linear-gradient(160deg,#F9F6EF,#E8E3D8 60%,#D2CCBF)",
+        "deck": {
+          "dx": 462,
+          "dy": 5,
+          "fy": 23,
+          "r": 10.0,
+          "md": 1.7,
+          "mr": -4,
+          "fr": 4.2,
+          "z": 6
+        },
+        "couture": {
+          "theme": "n07",
+          "img": "assets/img/couture/n07-champagne-porcelain.png",
+          "eyebrow": "N° 07 · CHAMPAGNE PORCELAIN",
+          "names": [
+            "Claire",
+            "& Etienne"
+          ],
+          "date": "18 · 09 · 2027",
+          "collabel": "",
+          "foot": ""
+        }
+      },
+      "waxSeal": "assets/img/n07-escutcheon-seal.png",
+      "phone": {
+        "bg": "#FAF7F1",
+        "ink": "#3F3B36",
+        "accent": "#7C7F88",
+        "muted": "#8B8578",
+        "washOpacity": 0.55,
+        "dates": {
+          "en": "Saturday · September 18, 2027",
+          "kr": "2027년 9월 18일 · 토요일",
+          "es": "Sábado · 18 de septiembre de 2027",
+          "fr": "Samedi · 18 septembre 2027",
+          "jp": "2027年9月18日 · 土曜日",
+          "zh": "2027年9月18日 · 星期六"
+        },
+        "places": {
+          "en": "Château de Saint-Rémy · Provence, France",
+          "kr": "샤토 드 생레미 · 프로방스, 프랑스",
+          "es": "Château de Saint-Rémy · Provenza, Francia",
+          "fr": "Château de Saint-Rémy · Provence, France",
+          "jp": "シャトー・ド・サン＝レミ · プロヴァンス、フランス",
+          "zh": "圣雷米庄园 · 法国普罗旺斯"
+        }
+      },
+      "demoUrl": "https://invites.thefinerustic.com/n07/",
+      "demoLabel": "N° 07 Champagne Porcelain — Live keydoor demo",
+      "saveTheDateUrl": null,
+      "saveTheDateLabel": null,
+      "payhipTemplateUrl": null,
+      "payhipFullSuiteUrl": null,
+      "orderMeta": "Live — demo live · kit checkout soon",
       "statusNote": null,
       "orderHint": null
     }

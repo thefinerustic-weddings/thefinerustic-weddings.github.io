@@ -24,9 +24,9 @@
 <link rel="preload" href="assets/fonts/PinyonScript-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/n02-blush-velvet-bg-hd.jpg" as="image">
-<link rel="preload" href="images/n02-scroll-rod-h-clean.png" as="image">
-<link rel="preload" href="images/n02-gold-tassel-v3-clean.png" as="image">
+<link rel="preload" href="images/n02-v4-cover.jpg" as="image">
+<link rel="preload" href="images/n02-v4-bow.png" as="image">
+<link rel="preload" href="images/n02-v4-rod.png" as="image">
 <style>
 /* ═══════════════════════════════════════════════════════════════════════════
    THE FINE RUSTIC · WEDDINGS — Invitation N° 02 · Blush Pearl
@@ -114,110 +114,115 @@ section{position:relative;padding:clamp(64px,12.5vw,116px) var(--gutter);}
 .story-card[data-reveal]{opacity:0;transform:translateY(22px) rotate(var(--rot,-1deg));}
 .story-card[data-reveal].in{opacity:1;transform:rotate(var(--rot,-1deg));}
 
-/* ───────────────────────── Chapter 00 · Opening — Blush Velvet Twin-Rod Scroll + Gold Tassel (v3 · top/bottom unroll) ─────────────────────────
+/* ───────────────────────── Chapter 00 · Opening — White Velvet Scroll (N° 02 · v4 · P49–P52) ─────────────────────────
    FULL-BLEED 100vw × 100dvh on phones (centred 9:16 frame on desktop ≥760px), ZERO text while closed.
-   · closed : two blush-velvet horizontal rollers with antique-gold finials (n02-scroll-rod-h-clean.png, the v2
-              roller pre-rotated 90°) meet seam-to-seam at the centre over the HD blush velvet ground
-              (n02-blush-velvet-bg-hd.jpg); the braided gold cord wrap + bow knot + tassel
-              (n02-gold-tassel-v3-clean.png, v2 crop re-composed for a vertical wrap) ties the bundle.
-   · pull   : dragging the tassel down / up / sideways draws the cord and parts the rollers a touch.
-   · open   : ① cord slips down & fades (0 → .52 s)  ② the TOP roller rolls up to the top and the BOTTOM roller
-              rolls down to the bottom (.28 → 1.65 s, cubic-bezier(.22,1,.36,1)) casting rolling shadows while the
-              letter clip-path opens from the seam upward & downward → white cotton letter whose left/right edges
-              sit exactly on the gold collars (velvet cylinder length), double gold hairline frame ·
-              Hannah & Julian · 18 · 09 · 2027 */
+   · closed : P49 extended to the 390:844 phone ratio (n02-v4-cover.jpg): the white velvet scroll tied with a sheer pink
+              organza bow + gold tassel rests on espresso linen, its roll centreline on the 46 % seam. No text.
+   · pull   : dragging the tassel (grab / tug) draws the scroll a touch (scale + light lift); below threshold it settles.
+   · open   : ① the P49 photograph peels back from the seam to the top / bottom like an unrolling scroll (0 → .55 s)
+              ② the pink sheer organza bow + gold tassel (n02-v4-bow.png, P51 chroma cutout) slips down & fades (.32 → .82 s)
+              ③ the two ornate gold rods
+              (n02-v4-rod.png, P52 chroma cutout) roll apart from the seam (.5 → 1.75 s, cubic-bezier(.22,1,.36,1)) casting rolling shadows while the letter clip-path opens from the seam outward → P50 cotton card
+              (n02-v4-letter-paper.jpg, gold double border + corner florals) whose left / right edges sit exactly on
+              the rod shafts · Hannah & Julian · 18 · 09 · 2027 */
 .opening{position:fixed;inset:0;z-index:100;overflow:hidden;
-  background:radial-gradient(95% 70% at 50% 42%, #6B3A44 0%, #4A2530 58%, #2C141C 100%);
+  background:radial-gradient(95% 70% at 50% 42%, #4A2C1F 0%, #2E1B12 58%, #170D08 100%);
   opacity:1;transition:opacity .7s ease,transform .9s cubic-bezier(.22,1,.36,1),visibility 0s linear 0s;will-change:opacity,transform;}
 .opening.is-gone{opacity:0;transform:scale(1.03);visibility:hidden;pointer-events:none;transition:opacity .7s ease,transform .9s cubic-bezier(.22,1,.36,1),visibility 0s linear .7s;}
 .opening.is-quiet,.opening.is-quiet *{transition:none !important;animation:none !important;}
 .opening.is-dragging,.opening.is-dragging *{transition:none !important;}
-.vr-frame{--fh:100dvh;--fw:100vw;--rl:var(--fw);
-  --rpad:calc(var(--rl) * 0.008467);   /* rod PNG transparent margin (9/1063) */
-  --rdi:calc(var(--rl) * 0.131702);    /* velvet cylinder diameter (140/1063) */
-  --rvl:calc(var(--rl) * 0.737535);    /* cylinder length between the gold collars (784/1063) = letter width */
-  --seam:calc(var(--fh) * 0.46);       /* closed seam line = bundle centre */
-  --rtop0:calc(var(--seam) - var(--rdi) - var(--rpad));   /* closed top roller box top */
-  --rbot0:calc(var(--seam) - var(--rpad));                /* closed bottom roller box top */
-  --letTop:calc(var(--fh) * 0.16);     /* letter top = inner edge of the opened top roller */
-  --letBot:calc(var(--fh) * 0.871);    /* letter bottom = inner edge of the opened bottom roller */
-  --letH:calc(var(--letBot) - var(--letTop));
-  --cTop:calc(var(--seam) - var(--letTop));   /* closed clip: seam ↑ letter top */
-  --cBot:calc(var(--letBot) - var(--seam));   /* closed clip: seam ↓ letter bottom */
-  --tasselTop:calc(var(--seam) - var(--rdi));
-  position:absolute;inset:0;overflow:hidden;background:#7A4650 url('images/n02-blush-velvet-bg-hd.jpg') center/cover no-repeat;}
-/* the white cotton letter — exactly as wide as the velvet cylinder between the gold finials */
-.vr-letter{position:absolute;left:calc(50% - var(--rvl) / 2);width:var(--rvl);top:var(--letTop);height:var(--letH);z-index:1;background-color:#FCFAF7;
-  background-image:radial-gradient(120% 86% at 50% 40%, rgba(255,255,255,.86) 0%, rgba(255,253,250,.80) 58%, rgba(236,223,211,.58) 100%), url('images/paper-cotton-bg.jpg');
-  background-size:cover,cover;background-position:center,center;
+.vr-frame{--fh:100dvh;--fw:100vw;
+  --rl:min(var(--fw),calc(var(--fh) * 0.5));   /* rod image width: full width on phones, ≤ ½ height on desktop */
+  --rh:calc(var(--rl) * 147 / 976);            /* rod box height (976×147 PNG) */
+  --stp:calc(var(--rl) * 28.8 / 976);          /* box top → shaft top (gold collar halo above the shaft) */
+  --sbtm:calc(var(--rl) * 118.4 / 976);        /* box top → shaft bottom */
+  --rvl:calc(var(--rl) * 609.6 / 976);         /* shaft length (collar to collar) = letter width */
+  --rvx:calc(var(--rl) * 183.2 / 976);         /* box left → shaft left */
+  --seam:calc(var(--fh) * 0.46);               /* closed seam line = bundle centre = P49 roll centreline */
+  --letH:calc(var(--rvl) * 2200 / 936);        /* P50 letter paper aspect 936×2200 */
+  --letTop:calc(var(--seam) - var(--letH) * 0.44);   /* letter top = inner (shaft) edge of the opened top rod */
+  --letBot:calc(var(--seam) + var(--letH) * 0.56);   /* letter bottom = inner (shaft) edge of the opened bottom rod */
+  --cTop:calc(var(--seam) - var(--letTop));          /* closed clip: seam ↑ letter top */
+  --cBot:calc(var(--letBot) - var(--seam));          /* closed clip: seam ↓ letter bottom */
+  --rtop0:calc(var(--seam) - var(--sbtm));     /* closed top rod box top (shaft bottom on the seam) */
+  --rbot0:calc(var(--seam) - var(--stp));      /* closed bottom rod box top (shaft top on the seam) */
+  position:absolute;inset:0;overflow:hidden;background:#24150E url('images/n02-v4-linen.jpg') 50% 46%/cover no-repeat;}
+/* the P50 cotton card letter — exactly as wide as the rod shafts (collar to collar) */
+.vr-letter{position:absolute;left:calc(50% - var(--rvl) / 2);width:var(--rvl);top:var(--letTop);height:var(--letH);z-index:1;
+  background:#FAF2E8 url('images/n02-v4-letter-paper.jpg') center/100% 100% no-repeat;
   clip-path:inset(calc(var(--cTop) * (1 - var(--pull,0) * .032)) 0 calc(var(--cBot) * (1 - var(--pull,0) * .032)) 0);
   transition:clip-path .42s cubic-bezier(.22,1,.36,1);will-change:clip-path;}
-/* double gold hairline — the outer line sits on the letter's left / right edge (finial collar to finial collar) */
-.vr-letter-frame{position:absolute;left:0;right:0;top:12px;bottom:12px;
-  border:1px solid rgba(184,148,90,.92);border-image:linear-gradient(180deg,#C6A46A 0%,#EBD9B0 16%,#B3894F 36%,#E6D3A2 54%,#AE854B 74%,#E5D1A0 88%,#C4A066 100%) 1;
-  pointer-events:none;opacity:0;transition:opacity .9s ease .85s;}
-.vr-letter-frame::before{content:'';position:absolute;inset:4px;border:1px solid rgba(199,166,112,.62);}
-.opening.is-opening .vr-letter-frame,.opening.is-open .vr-letter-frame{opacity:1;}
-.vr-letter-body{position:absolute;left:0;right:0;top:12px;bottom:76px;
-  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px;}
+.vr-letter-body{position:absolute;left:0;right:0;top:calc(var(--rvl) * 0.2);bottom:calc(var(--rvl) * 0.32);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 calc(var(--rvl) * 0.07);}
 .vr-letter-body > *{opacity:0;transform:translateY(10px);transition:opacity .8s ease 1.05s,transform .95s cubic-bezier(.22,1,.36,1) 1.05s;}
 .opening.is-opening .vr-letter-body > *,.opening.is-open .vr-letter-body > *{opacity:1;transform:none;}
-.vr-kicker{margin:0;font-family:var(--f-ui);font-weight:500;font-size:10.5px;letter-spacing:.17em;text-transform:uppercase;color:#8A5C5A;line-height:1.42;}
-html[data-lang="ko"] .vr-kicker,html[data-lang="ja"] .vr-kicker,html[data-lang="zh"] .vr-kicker{letter-spacing:.1em;}
-.vr-names{margin:11px 0 0;font-family:var(--f-script);font-weight:400;font-size:clamp(42px,12.2vw,74px);line-height:.95;color:var(--ink);}
+.vr-kicker{margin:0;font-family:var(--f-ui);font-weight:500;font-size:calc(var(--rvl) * 0.0352);letter-spacing:.14em;text-transform:uppercase;color:#8A5C5A;line-height:1.45;text-wrap:balance;}
+html[data-lang="ko"] .vr-kicker,html[data-lang="ja"] .vr-kicker,html[data-lang="zh"] .vr-kicker{letter-spacing:.08em;}
+.vr-names{margin:calc(var(--rvl) * 0.046) 0 0;font-family:var(--f-script);font-weight:400;font-size:calc(var(--rvl) * 0.168);line-height:.95;color:var(--ink);}
 .vr-names span,.vr-names em{display:block;}
-.vr-names em{font-style:normal;font-family:var(--f-display);font-size:.34em;line-height:1;color:#A98757;margin:.12em 0 .04em;}
-.vr-rule{display:flex;align-items:center;justify-content:center;gap:10px;margin:13px 0 11px;}
-.vr-rule::before,.vr-rule::after{content:"";width:42px;height:1px;background:#B49763;opacity:.75;}
-.vr-rule i{width:6px;height:6px;background:#B49763;transform:rotate(45deg);display:block;}
-.vr-date{margin:0;font-family:var(--f-display);font-size:clamp(16px,4.4vw,22px);font-weight:400;letter-spacing:.1em;color:var(--ink);}
-.vr-day{margin:5px 0 0;font-family:var(--f-ui);font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);}
+.vr-names em{font-style:normal;font-family:var(--f-display);font-size:.36em;line-height:1;color:#A98757;margin:.12em 0 .04em;}
+.vr-rule{display:flex;align-items:center;justify-content:center;gap:calc(var(--rvl) * 0.038);margin:calc(var(--rvl) * 0.05) 0 calc(var(--rvl) * 0.042);}
+.vr-rule::before,.vr-rule::after{content:"";width:calc(var(--rvl) * 0.15);height:1px;background:#B49763;opacity:.8;}
+.vr-rule i{width:calc(var(--rvl) * 0.024);height:calc(var(--rvl) * 0.024);background:#B49763;transform:rotate(45deg);display:block;}
+.vr-date{margin:0;font-family:var(--f-display);font-size:calc(var(--rvl) * 0.0745);font-weight:400;letter-spacing:.1em;color:var(--ink);line-height:1.25;}
+.vr-day{margin:calc(var(--rvl) * 0.022) 0 0;font-family:var(--f-ui);font-size:calc(var(--rvl) * 0.0365);font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);line-height:1.4;}
 html[data-lang="ko"] .vr-day,html[data-lang="ja"] .vr-day,html[data-lang="zh"] .vr-day{letter-spacing:.1em;}
-.vr-place{margin:9px 0 0;font-family:var(--f-ui);font-size:13px;font-weight:500;line-height:1.45;letter-spacing:.01em;color:var(--ink-2);}
+.vr-place{margin:calc(var(--rvl) * 0.034) 0 0;font-family:var(--f-ui);font-size:calc(var(--rvl) * 0.0475);font-weight:500;line-height:1.45;letter-spacing:.01em;color:var(--ink-2);}
 .vr-place span{display:block;text-wrap:balance;}
 .vr-place .vr-pdot{display:none;}
-.vr-enter{position:absolute;left:0;right:0;bottom:20px;margin:0 auto;width:max-content;max-width:calc(100% - 24px);
-  min-height:48px;padding:0 22px;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid rgba(233,214,174,.92);
-  background:linear-gradient(135deg,#EBDAB4,#C9AE82 55%,#B2925F);color:#2A1D12;font-family:var(--f-ui);font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;line-height:1.3;cursor:pointer;
-  box-shadow:0 16px 26px -16px rgba(60,30,26,.7),inset 0 1px 0 rgba(255,255,255,.5);
+.vr-enter{position:absolute;left:0;right:0;bottom:calc(var(--rvl) * 0.32);margin:0 auto;width:max-content;max-width:calc(100% - 24px);
+  min-height:max(44px,calc(var(--rvl) * 0.19));padding:0 calc(var(--rvl) * 0.085);display:inline-flex;align-items:center;justify-content:center;border-radius:999px;border:1px solid rgba(168,132,80,.9);
+  background:linear-gradient(135deg,#EBDAB4,#C9AE82 55%,#B2925F);color:#2A1D12;font-family:var(--f-ui);font-weight:600;font-size:calc(var(--rvl) * 0.041);letter-spacing:.09em;text-transform:uppercase;line-height:1.3;cursor:pointer;
+  box-shadow:0 12px 20px -12px rgba(74,46,22,.6),inset 0 1px 0 rgba(255,255,255,.55);
   opacity:0;transform:translateY(8px);pointer-events:none;transition:opacity .55s ease .12s,transform .55s cubic-bezier(.22,1,.36,1) .12s,filter .25s ease;}
 .vr-enter:hover{filter:brightness(1.05);}
-.vr-enter:focus-visible{outline:2px solid #EBDAB4;outline-offset:3px;}
+.vr-enter:focus-visible{outline:2px solid #8A5C5A;outline-offset:3px;}
 .opening.is-open .vr-enter{opacity:1;transform:none;pointer-events:auto;}
-html[data-lang="ko"] .vr-enter,html[data-lang="ja"] .vr-enter,html[data-lang="zh"] .vr-enter{letter-spacing:.06em;}
-/* the two horizontal velvet rollers — seam-to-seam (velvet edges touching) when closed */
-.vr-rod{position:absolute;left:0;width:var(--rl);z-index:5;pointer-events:none;will-change:transform;transition:transform .42s cubic-bezier(.22,1,.36,1);}
-.vr-rod img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;pointer-events:none;filter:drop-shadow(0 16px 18px rgba(38,16,22,.36)) drop-shadow(2px 4px 6px rgba(38,16,22,.28));}
-.vr-rod--top{top:var(--rtop0);transform:translateY(calc(var(--pull,0) * -8px));}
-.vr-rod--bot{top:var(--rbot0);transform:translateY(calc(var(--pull,0) * 8px));}
-/* rolling shadow each roller casts on the letter inside it (soft horizontal ends) */
-.vr-rod::after{content:'';position:absolute;left:calc(var(--rl) * 0.131702);width:var(--rvl);height:calc(var(--rdi) * .5);pointer-events:none;
-  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 5%,#000 95%,rgba(0,0,0,0) 100%);
-  mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 5%,#000 95%,rgba(0,0,0,0) 100%);}
-.vr-rod--top::after{top:calc(var(--rpad) + var(--rdi) - 1px);background:linear-gradient(180deg,rgba(58,28,32,.36) 0%,rgba(58,28,32,.17) 38%,rgba(58,28,32,0) 100%);}
-.vr-rod--bot::after{bottom:calc(100% - var(--rpad) + 1px);background:linear-gradient(0deg,rgba(58,28,32,.36) 0%,rgba(58,28,32,.17) 38%,rgba(58,28,32,0) 100%);}
-/* the gold braided cord wrap + bow knot + tassel (tap or drag it) */
-.vr-tassel{position:absolute;left:50%;top:var(--tasselTop);width:calc(var(--rl) * 0.242614);margin:0;padding:0;border:0;background:none;cursor:grab;touch-action:none;-webkit-tap-highlight-color:transparent;z-index:8;
-  transform:translateX(-50%) translateY(calc(var(--pull,0) * 18px)) scale(calc(1 + var(--pull,0) * .05));transform-origin:50% 0;transition:transform .42s cubic-bezier(.22,1,.36,1);}
+html[data-lang="ko"] .vr-enter,html[data-lang="ja"] .vr-enter,html[data-lang="zh"] .vr-enter{letter-spacing:.04em;}
+/* the two ornate gold rods (P52 cutout) — shafts flush at the seam when closed */
+.vr-rod{position:absolute;left:calc(50% - var(--rl) / 2);width:var(--rl);z-index:5;pointer-events:none;will-change:transform;transition:transform .42s cubic-bezier(.22,1,.36,1);}
+.vr-rod img{display:block;width:100%;height:auto;user-select:none;-webkit-user-drag:none;pointer-events:none;filter:drop-shadow(0 12px 10px rgba(6,3,1,.5)) drop-shadow(0 2px 3px rgba(6,3,1,.42));}
+.vr-rod--top{top:var(--rtop0);transform:translateY(calc(var(--pull,0) * -6px));}
+.vr-rod--bot{top:var(--rbot0);transform:translateY(calc(var(--pull,0) * 6px));}
+/* rolling shadow each rod casts on the letter inside it (soft horizontal ends) */
+.vr-rod::after{content:'';position:absolute;left:var(--rvx);width:var(--rvl);height:calc(var(--rl) * 0.048);pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 6%,#000 94%,rgba(0,0,0,0) 100%);
+  mask-image:linear-gradient(90deg,rgba(0,0,0,0) 0%,#000 6%,#000 94%,rgba(0,0,0,0) 100%);}
+.vr-rod--top::after{top:calc(var(--sbtm) - 1px);background:linear-gradient(180deg,rgba(40,22,12,.46) 0%,rgba(40,22,12,.2) 42%,rgba(40,22,12,0) 100%);}
+.vr-rod--bot::after{bottom:calc(100% - var(--stp) + 1px);background:linear-gradient(0deg,rgba(40,22,12,.46) 0%,rgba(40,22,12,.2) 42%,rgba(40,22,12,0) 100%);}
+/* the sheer pink organza bow + gold tassel (P51 cutout) tied around the bundle — knot centre on the seam */
+.vr-bow{position:absolute;left:calc(50% - var(--rl) * 0.2496);top:calc(var(--seam) - var(--rl) * 0.1468);width:calc(var(--rl) * 0.5);height:auto;z-index:6;pointer-events:none;user-select:none;-webkit-user-drag:none;will-change:transform,opacity;
+  filter:drop-shadow(0 8px 9px rgba(6,3,1,.46)) drop-shadow(0 2px 3px rgba(6,3,1,.34));}
+.opening.is-opening .vr-bow{animation:vrBowOff .5s cubic-bezier(.33,0,.4,1) .32s both;}
+@keyframes vrBowOff{0%{transform:translateY(0) scale(1);opacity:1;}26%{transform:translateY(2.4%) scale(.992) rotate(-.6deg);opacity:.94;}62%{transform:translateY(8.5%) scale(.972) rotate(-1.4deg);opacity:.46;}100%{transform:translateY(19%) scale(.955) rotate(-2deg);opacity:0;}}
+/* the closed photograph (P49 white velvet scroll on espresso linen, extended to 390:844) — split at the seam line
+   into an upper & a lower sheet: on open they peel back to the top / bottom like a scroll unrolling */
+.vr-cover{position:absolute;inset:0;z-index:7;background:#24150E url('images/n02-v4-cover.jpg') 50% 46%/cover no-repeat;pointer-events:none;
+  transform-origin:50% 46%;transform:translateY(calc(var(--pull,0) * 3px)) scale(calc(1 + var(--pull,0) * .02));
+  transition:transform .42s cubic-bezier(.22,1,.36,1);will-change:transform,clip-path;}
+.vr-cover--top{clip-path:inset(0 0 calc(100% - var(--seam)) 0);}
+.vr-cover--bot{clip-path:inset(var(--seam) 0 0 0);}
+.opening.is-dragging .vr-cover{filter:brightness(calc(1 + var(--pull,0) * .07));}
+.opening.is-opening .vr-cover--top{animation:vrCoverTop .55s cubic-bezier(.22,1,.36,1) both;}
+.opening.is-opening .vr-cover--bot{animation:vrCoverBot .55s cubic-bezier(.22,1,.36,1) both;}
+@keyframes vrCoverTop{from{clip-path:inset(0 0 calc(100% - var(--seam)) 0);}to{clip-path:inset(0 0 100% 0);}}
+@keyframes vrCoverBot{from{clip-path:inset(var(--seam) 0 0 0);}to{clip-path:inset(100% 0 0 0);}}
+/* the tassel grab zone over the photograph (transparent button — cursor + focus ring only) */
+.vr-tassel{position:absolute;left:50%;top:calc(var(--seam) - var(--rl) * 0.19);width:calc(var(--rl) * 0.56);height:calc(var(--rl) * 0.64);margin:0;padding:0;border:0;background:none;cursor:grab;touch-action:none;-webkit-tap-highlight-color:transparent;z-index:8;
+  transform:translateX(-50%);transition:transform .42s cubic-bezier(.22,1,.36,1);}
 .vr-tassel:active{cursor:grabbing;}
-.vr-tassel img{display:block;width:100%;height:auto;pointer-events:none;user-select:none;-webkit-user-drag:none;filter:drop-shadow(0 10px 12px rgba(38,16,22,.30)) drop-shadow(0 2px 3px rgba(38,16,22,.22));}
-.vr-tassel:focus-visible{outline:2px solid #EBDAB4;outline-offset:4px;border-radius:14px;}
-.opening.is-opening .vr-tassel{animation:vrTasselOff .52s cubic-bezier(.33,0,.4,1) both;pointer-events:none;}
-@keyframes vrTasselOff{0%{transform:translateX(-50%) translateY(0) scale(1);opacity:1;}28%{transform:translateX(-50%) translateY(3%) scale(.99);opacity:.92;}62%{transform:translateX(-50%) translateY(8%) scale(.97);opacity:.46;}100%{transform:translateX(-50%) translateY(17%) scale(.95);opacity:0;}}
-.opening.is-opening .vr-rod--top{animation:vrRodTop 1.37s cubic-bezier(.22,1,.36,1) .28s both;}
-.opening.is-opening .vr-rod--bot{animation:vrRodBot 1.37s cubic-bezier(.22,1,.36,1) .28s both;}
-.opening.is-opening .vr-letter{animation:vrClip 1.37s cubic-bezier(.22,1,.36,1) .28s both;}
+.vr-tassel:focus-visible{outline:2px solid #EBDAB4;outline-offset:4px;border-radius:18px;}
+.opening.is-opening .vr-tassel{pointer-events:none;}
+.opening.is-opening .vr-rod--top{animation:vrRodTop 1.25s cubic-bezier(.22,1,.36,1) .5s both;}
+.opening.is-opening .vr-rod--bot{animation:vrRodBot 1.25s cubic-bezier(.22,1,.36,1) .5s both;}
+.opening.is-opening .vr-letter{animation:vrClip 1.25s cubic-bezier(.22,1,.36,1) .5s both;}
 @keyframes vrRodTop{from{transform:translateY(0);}to{transform:translateY(calc(var(--letTop) - var(--seam)));}}
 @keyframes vrRodBot{from{transform:translateY(0);}to{transform:translateY(calc(var(--letBot) - var(--seam)));}}
 @keyframes vrClip{from{clip-path:inset(var(--cTop) 0 var(--cBot) 0);}to{clip-path:inset(0 0 0 0);}}
 /* desktop ≥760px — a centred 9:16 showroom card */
 @media (min-width:760px){
   .vr-frame{inset:auto;left:50%;top:0;right:auto;bottom:auto;transform:translateX(-50%);width:calc(100dvh * 9 / 16);height:100dvh;max-width:100vw;
-    --fw:min(100vw,calc(100dvh * 9 / 16));box-shadow:0 30px 80px -30px rgba(20,6,10,.78);}
-  .vr-kicker{font-size:11.5px;letter-spacing:.2em;}
-  .vr-names{font-size:clamp(42px,5.6vw,72px);}
-  .vr-date{font-size:16px;}
-  .vr-place{font-size:13.5px;}
+    --fw:min(100vw,calc(100dvh * 9 / 16));box-shadow:0 30px 80px -30px rgba(10,5,2,.82);}
 }
 
 /* ── Chapter 01 · Hero ───────────────────────────────────────────────── */
@@ -713,7 +718,7 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
 }
 
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.001s !important;animation-iteration-count:1 !important;transition-duration:.001s !important;}
+  *,*::before,*::after{animation-duration:.001s !important;animation-iteration-count:1 !important;animation-delay:0s !important;transition-duration:.001s !important;transition-delay:0s !important;}
   [data-reveal]{opacity:1;transform:none;}
   .story-card[data-reveal]{opacity:1;transform:rotate(var(--rot,-1deg));}
   html{scroll-behavior:auto;}
@@ -723,11 +728,10 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
 <body>
 <a class="skip-link" href="#hero" data-i18n="skip_to_invite">Skip to the invitation</a>
 
-<!-- ════════ Chapter 00 · Opening — blush velvet twin-rod scroll + gold tassel ════════ -->
+<!-- ════════ Chapter 00 · Opening — white velvet scroll + sheer pink organza bow + gold tassel + twin gold rods (P49–P52) ════════ -->
 <div class="opening" id="opening" role="dialog" aria-modal="true" aria-label="Wedding invitation" data-i18n-aria="op_dialog_aria">
   <div class="vr-frame" id="vr-frame">
     <div class="vr-letter" id="vr-letter">
-      <span class="vr-letter-frame" aria-hidden="true"></span>
       <div class="vr-letter-body">
         <p class="vr-kicker" data-i18n="hero_eyebrow">Together with our families</p>
         <p class="vr-names"><span data-i18n="name_a">Hannah</span><em aria-hidden="true">&amp;</em><span data-i18n="name_b">Julian</span></p>
@@ -738,11 +742,12 @@ html[data-lang="ko"] .ft-mail,html[data-lang="ja"] .ft-mail,html[data-lang="zh"]
       </div>
       <button class="vr-enter" id="vr-enter" type="button" data-i18n="op_enter">Enter the invitation</button>
     </div>
-    <div class="vr-rod vr-rod--top" aria-hidden="true"><img src="images/n02-scroll-rod-h-clean.png" alt="" width="1063" height="158" draggable="false"></div>
-    <div class="vr-rod vr-rod--bot" aria-hidden="true"><img src="images/n02-scroll-rod-h-clean.png" alt="" width="1063" height="158" draggable="false"></div>
-    <button class="vr-tassel" id="vr-tassel" type="button" aria-label="Tap or pull the gold tassel to unroll the invitation" data-i18n-aria="op_tassel_aria">
-      <img src="images/n02-gold-tassel-v3-clean.png" alt="" width="210" height="770" draggable="false">
-    </button>
+    <div class="vr-rod vr-rod--top" aria-hidden="true"><img src="images/n02-v4-rod.png" alt="" width="976" height="147" draggable="false"></div>
+    <div class="vr-rod vr-rod--bot" aria-hidden="true"><img src="images/n02-v4-rod.png" alt="" width="976" height="147" draggable="false"></div>
+    <img class="vr-bow" id="vr-bow" src="images/n02-v4-bow.png" alt="" width="600" height="558" draggable="false" aria-hidden="true">
+    <div class="vr-cover vr-cover--top" aria-hidden="true"></div>
+    <div class="vr-cover vr-cover--bot" aria-hidden="true"></div>
+    <button class="vr-tassel" id="vr-tassel" type="button" aria-label="Tap or pull the gold tassel to unroll the invitation" data-i18n-aria="op_tassel_aria"></button>
   </div>
 </div>
 
@@ -2057,10 +2062,10 @@ ft_inquiries: '咨询'
     if (calWrap) calWrap.classList.toggle('is-open', !!open);
   }
 
-  /* ── opening · blush velvet twin-rod scroll + gold tassel (v3 · top/bottom unroll) ──────────
-     Tap the tassel (or drag it down / up / sideways) → ① the gold cord slips down & fades (0 → .52 s)
-     → ② the top velvet roller rolls up to the top and the bottom roller rolls down (.28 → 1.65 s)
-     while the letter clip-path opens from the seam upward & downward → white cotton letter + double gold frame. */
+  /* ── opening · white velvet scroll + sheer pink organza bow + gold tassel + twin gold rods (v4 · P49–P52) ──────────
+     Tap the tassel (or drag it down / up / sideways) → ① the P49 photograph dissolves & pushes in (0 → .28 s)
+     → ② the P51 organza bow + gold tassel slips down & fades (.3 → .8 s) → ③ the two P52 gold rods roll apart
+     from the seam (.5 → 1.75 s) while the P50 cotton letter clip-path opens from the seam upward & downward. */
   var openingOpen = false, openingTimer = null;
   var dragOn = false, suppressClick = false, pullVal = 0, startX = 0, startY = 0, moved = 0;
 
@@ -2091,9 +2096,10 @@ ft_inquiries: '咨询'
     opening.classList.add('is-opening');
     state.opening = 'unrolling';
     clearTimeout(openingTimer);
+    var reduce = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
     openingTimer = setTimeout(function () {
       if (opening && !opening.classList.contains('is-gone')) opening.classList.add('is-open');
-    }, 1500);
+    }, reduce ? 220 : 1820);
   }
   function enterSite() {
     if (!opening || opening.classList.contains('is-gone')) return;

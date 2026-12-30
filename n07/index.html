@@ -17,7 +17,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23A9A396'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23F5EFE3' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='25' fill='%23FBF6EC'%3EC%26amp;E%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/PinyonScript-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/n07-keydoor-opt-b-damask.jpg" as="image">
+<link rel="preload" href="images/n07-keydoor-doorplate.jpg" as="image">
+<link rel="preload" href="images/n07-keydoor-pendant.png" as="image">
+<link rel="preload" href="images/n07-keydoor-escutcheon-mask.png" as="image">
 <link rel="preload" href="images/n07-keydoor-clean.jpg" as="image">
 <link rel="preload" href="images/n07-frame-clean.png" as="image">
 <style>
@@ -152,19 +154,25 @@ html[lang="ko"] .cal-btn,html[lang="ja"] .cal-btn,html[lang="zh-Hans"] .cal-btn{
 .cap{margin:13px 0 0;font-family:'Jost',var(--cjk);font-weight:600;font-size:10.5px;letter-spacing:.25em;text-transform:uppercase;line-height:1.4;color:#473E33;text-shadow:0 1px 0 rgba(255,255,255,.56);text-align:center;}
 
 /* ───────────────────────── Stage 1 · Arched ivory damask double doors + antique silver keyhole ─────────────────────────
-   v3: the CLOSED state is the pristine source plate n07-keydoor-opt-b-damask.jpg (100 % original pixels,
-   no cut-out overlay, no halo). On tap: pearl glint + light bloom release the lock, the plate cross-fades
-   (.20→.40 s) onto the rebuilt clean leaves (n07-keydoor-clean.jpg — ornament + cast shadows refilled from
-   the damask's own repeat), then both leaves swing open on their outer hinges rotateY(∓102°) over 1.15 s. */
+   v5: the closed door is split into two layers so the key pendant can live:
+     · .kd-plate   images/n07-keydoor-doorplate.jpg — the doors with the fixed oval escutcheon (original pixels +
+                   its natural cast shadow) and the pendant removed (rebuilt damask from the v3 clean fill);
+     · .kd-pendant images/n07-keydoor-pendant.png — RGBA cut-out of braided cord + knot + key + chain + tassel
+                   (hand-measured silhouette, 1 px feather, edge-colour extended — zero halo, zero baked shadow),
+                   swaying ±2.2° around the escutcheon's bottom ring while the keyhole breathes.
+   Tap or pull the key down ≥ 18 px: the pendant draws down 16 px (scale .96) and dissolves (.36 s) while the
+   keyhole releases a champagne-pearl bloom + fine ray flare and a thin seam light leak runs up & down the door
+   gap; the plate cross-fades (.20→.42 s) onto the clean leaves, which swing on their outer hinges
+   rotateY(∓102°) (.32→1.48 s). */
 .stage1{position:absolute;inset:0;z-index:60;overflow:hidden;background:#E7E1D4;opacity:1;visibility:visible;pointer-events:auto;}
 .experience.is-opening .stage1{background:transparent;}
 .experience.is-plaque .stage1{display:none;}
-.kd{position:absolute;top:0;left:50%;height:100%;aspect-ratio:756/1344;min-width:100%;transform:translateX(-50%);perspective:1400px;perspective-origin:50% 48%;}
+.kd{position:absolute;top:0;left:50%;height:100%;aspect-ratio:756/1344;min-width:100%;transform:translateX(-50%);perspective:1400px;perspective-origin:50% 48%;--kd-pull:0px;}
 .kd-door{position:absolute;top:0;height:100%;width:50%;background-image:url('images/n07-keydoor-clean.jpg');background-repeat:no-repeat;background-size:200% 100%;-webkit-backface-visibility:hidden;backface-visibility:hidden;will-change:transform;
-  transition:transform 1.15s cubic-bezier(.22,1,.36,1) .40s,filter .5s ease .40s;}
+  transition:transform 1.16s cubic-bezier(.22,1,.36,1) .32s,filter .5s ease .32s;}
 .kd-door--l{left:0;background-position:0% 50%;transform-origin:0% 50%;}
 .kd-door--r{right:0;background-position:100% 50%;transform-origin:100% 50%;}
-.kd-door::after{content:'';position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .85s cubic-bezier(.42,.05,.18,1) .40s;}
+.kd-door::after{content:'';position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .85s cubic-bezier(.42,.05,.18,1) .32s;}
 .kd-door--l::after{background:linear-gradient(90deg,rgba(46,38,28,0) 40%,rgba(46,38,28,.14) 76%,rgba(38,31,22,.44) 100%);}
 .kd-door--r::after{background:linear-gradient(270deg,rgba(46,38,28,0) 40%,rgba(46,38,28,.14) 76%,rgba(38,31,22,.44) 100%);}
 .experience.is-opening .kd-door::after{opacity:1;}
@@ -172,24 +180,83 @@ html[lang="ko"] .cal-btn,html[lang="ja"] .cal-btn,html[lang="zh-Hans"] .cal-btn{
 .experience.is-opening .kd-door--r{transform:rotateY(102deg);}
 .experience.is-opening .kd-door{filter:drop-shadow(10px 16px 20px rgba(43,37,30,.30));}
 
-/* pristine closed plate — the untouched source image, seen only while the doors are shut */
+/* door surface with the fixed oval escutcheon (pendant removed) — seen only while the doors are shut */
 .kd-plate{position:absolute;inset:0;z-index:5;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-user-select:none;user-select:none;-webkit-user-drag:none;
-  opacity:1;transition:opacity .20s ease .20s;will-change:opacity;}
+  opacity:1;transition:opacity .20s ease .26s;will-change:opacity;}
 .experience.is-opening .kd-plate{opacity:0;}
 
-/* soft light bloom behind the keyhole as the lock releases (centred on the keyhole: 50.5 % / 50 %) */
-.kd-flash{position:absolute;left:50.5%;top:50%;width:66%;aspect-ratio:1;z-index:6;pointer-events:none;border-radius:50%;opacity:0;transform:translate(-50%,-50%) scale(.5);
-  background:radial-gradient(closest-side,rgba(255,252,244,.70),rgba(255,250,240,0) 72%);mix-blend-mode:screen;}
-.experience.is-opening .kd-flash{animation:kdFlash .50s ease-out both;}
-@keyframes kdFlash{0%{opacity:0;transform:translate(-50%,-50%) scale(.5);}24%{opacity:.85;transform:translate(-50%,-50%) scale(1);}100%{opacity:0;transform:translate(-50%,-50%) scale(1.35);}}
+/* idle · pearl breathing glow on the keyhole (49.93 % / 49.85 % of the plate) */
+.kd-halo{position:absolute;left:49.934%;top:49.851%;width:16%;aspect-ratio:1;z-index:9;pointer-events:none;border-radius:50%;
+  transform:translate(-50%,-50%) scale(.92);opacity:.25;mix-blend-mode:screen;
+  background:radial-gradient(closest-side,rgba(255,247,228,.62) 0%,rgba(255,240,208,.34) 24%,rgba(255,238,204,.12) 48%,rgba(255,238,204,0) 72%);
+  animation:kdHalo 4.2s ease-in-out infinite;will-change:transform,opacity;}
+@keyframes kdHalo{0%,100%{opacity:.20;transform:translate(-50%,-50%) scale(.90);}50%{opacity:.62;transform:translate(-50%,-50%) scale(1.08);}}
+.experience.is-opening .kd-halo{animation:kdHaloOut .26s ease-out both;}
+@keyframes kdHaloOut{0%{opacity:.6;}100%{opacity:0;}}
+
+/* pull · champagne-pearl bloom at the keyhole */
+.kd-bloom{position:absolute;left:49.934%;top:49.851%;width:56%;aspect-ratio:1;z-index:11;pointer-events:none;border-radius:50%;opacity:0;
+  transform:translate(-50%,-50%) scale(.34);mix-blend-mode:screen;
+  background:radial-gradient(closest-side,rgba(255,255,251,1) 0%,rgba(255,251,235,.92) 5%,rgba(255,243,214,.66) 13%,rgba(255,233,192,.34) 28%,rgba(255,226,180,.12) 48%,rgba(255,226,180,0) 70%);}
+.experience.is-opening .kd-bloom{animation:kdBloom .62s cubic-bezier(.2,.7,.3,1) both;}
+@keyframes kdBloom{0%{opacity:0;transform:translate(-50%,-50%) scale(.30);}18%{opacity:.92;transform:translate(-50%,-50%) scale(.96);}52%{opacity:.72;transform:translate(-50%,-50%) scale(1.10);}100%{opacity:0;transform:translate(-50%,-50%) scale(1.42);}}
+
+/* pull · fine champagne ray flare (8 tapered rays masked to a soft radius) */
+.kd-ray{position:absolute;left:49.934%;top:49.851%;width:86%;aspect-ratio:1;z-index:11;pointer-events:none;opacity:0;
+  transform:translate(-50%,-50%) scale(.42) rotate(-4deg);mix-blend-mode:screen;
+  background:conic-gradient(from 0deg at 50% 50%,
+    rgba(255,247,224,0) 0deg, rgba(255,248,226,.66) 1.6deg, rgba(255,247,224,0) 3.4deg,
+    rgba(255,247,224,0) 43.2deg, rgba(255,247,224,.42) 45deg, rgba(255,247,224,0) 46.6deg,
+    rgba(255,247,224,0) 86.6deg, rgba(255,248,226,.56) 88.6deg, rgba(255,247,224,0) 90.9deg,
+    rgba(255,247,224,0) 133.4deg, rgba(255,247,224,.42) 135deg, rgba(255,247,224,0) 136.6deg,
+    rgba(255,247,224,0) 176.6deg, rgba(255,248,226,.62) 178.6deg, rgba(255,247,224,0) 180.9deg,
+    rgba(255,247,224,0) 223.2deg, rgba(255,247,224,.42) 225deg, rgba(255,247,224,0) 226.8deg,
+    rgba(255,247,224,0) 266.6deg, rgba(255,248,226,.56) 268.6deg, rgba(255,247,224,0) 270.9deg,
+    rgba(255,247,224,0) 313.4deg, rgba(255,247,224,.42) 315deg, rgba(255,247,224,0) 316.6deg);
+  -webkit-mask-image:radial-gradient(closest-side,rgba(0,0,0,1) 0%,rgba(0,0,0,.9) 12%,rgba(0,0,0,.34) 40%,rgba(0,0,0,0) 68%);
+  mask-image:radial-gradient(closest-side,rgba(0,0,0,1) 0%,rgba(0,0,0,.9) 12%,rgba(0,0,0,.34) 40%,rgba(0,0,0,0) 68%);}
+.experience.is-opening .kd-ray{animation:kdRay .58s cubic-bezier(.2,.68,.3,1) both;}
+@keyframes kdRay{0%{opacity:0;transform:translate(-50%,-50%) scale(.42) rotate(-4deg);}16%{opacity:.9;transform:translate(-50%,-50%) scale(.86) rotate(0deg);}55%{opacity:.55;transform:translate(-50%,-50%) scale(1.02) rotate(1.2deg);}100%{opacity:0;transform:translate(-50%,-50%) scale(1.18) rotate(2deg);}}
+
+/* pull · thin seam light leak running up & down the door gap (x = 49.93 %), behind the dissolving key */
+.kd-seam{position:absolute;left:49.934%;top:0;width:4.4%;height:100%;z-index:6;pointer-events:none;opacity:0;
+  transform:translateX(-50%) scaleY(.04) scaleX(.7);transform-origin:50% 49.851%;mix-blend-mode:screen;
+  background:linear-gradient(90deg,rgba(255,243,218,0) 0%,rgba(255,243,218,.05) 22%,rgba(255,246,224,.42) 42%,rgba(255,251,236,.96) 48.6%,rgba(255,254,246,1) 50%,rgba(255,251,236,.96) 51.4%,rgba(255,246,224,.42) 58%,rgba(255,243,218,.05) 78%,rgba(255,243,218,0) 100%);
+  -webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.30) 16%,rgba(0,0,0,.88) 42%,rgba(0,0,0,1) 49.85%,rgba(0,0,0,.88) 58%,rgba(0,0,0,.30) 84%,rgba(0,0,0,0) 100%);
+  mask-image:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.30) 16%,rgba(0,0,0,.88) 42%,rgba(0,0,0,1) 49.85%,rgba(0,0,0,.88) 58%,rgba(0,0,0,.30) 84%,rgba(0,0,0,0) 100%);}
+.experience.is-opening .kd-seam{animation:kdSeam .74s cubic-bezier(.22,.61,.36,1) both;}
+@keyframes kdSeam{0%{opacity:0;transform:translateX(-50%) scaleY(.04) scaleX(.7);}14%{opacity:1;transform:translateX(-50%) scaleY(.58) scaleX(1);}30%{opacity:1;transform:translateX(-50%) scaleY(1) scaleX(1.02);}56%{opacity:.9;transform:translateX(-50%) scaleY(1.02) scaleX(1.16);}100%{opacity:0;transform:translateX(-50%) scaleY(1.03) scaleX(2.6);}}
+
+/* escutcheon skin — the plate's own escutcheon pixels (masked to its silhouette) painted above the pendant,
+   so the pendant's cord tops slide behind the fixed oval when pulled and the cut is never exposed */
+.kd-cover{position:absolute;inset:0;z-index:8;pointer-events:none;background:url('images/n07-keydoor-doorplate.jpg') center/cover no-repeat;opacity:1;
+  -webkit-mask:url('images/n07-keydoor-escutcheon-mask.png') center/100% 100% no-repeat;mask:url('images/n07-keydoor-escutcheon-mask.png') center/100% 100% no-repeat;
+  transition:opacity .20s ease .26s;will-change:opacity;}
+.experience.is-opening .kd-cover{opacity:0;}
+
+/* key pendant — braided cord + knot + key + chain + tassel, hanging from the escutcheon's bottom ring
+   (pivot 37.963 % / 4.186 % of its box = source 378, 800). idle: gentle pendulum sway ±2.2° / 3.8 s ·
+   drag: follows the finger · release (pull ≥ 18 px or tap): draws down & dissolves */
+.kd-pendant{position:absolute;left:39.1534%;top:55.2083%;width:28.5714%;height:34.9702%;z-index:7;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;
+  transform-origin:37.963% 12.34%;animation:kdSway 3.8s ease-in-out infinite;will-change:transform;}
+.kd-pendant img{display:block;width:100%;height:100%;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;
+  filter:drop-shadow(1.2px 2.6px 2.2px rgba(48,38,27,.22)) drop-shadow(5px 10px 11px rgba(48,38,27,.16));
+  transition:transform .46s cubic-bezier(.3,1.45,.5,1);}
+@keyframes kdSway{0%,100%{transform:rotate(-2.2deg);}50%{transform:rotate(2.2deg);}}
+.kd.is-pulling .kd-pendant{animation-play-state:paused;}
+.kd.is-pulling .kd-pendant img{transition:none;transform:translateY(var(--kd-pull,0px));}
+.experience.is-opening .kd-pendant{animation-play-state:paused;}
+.experience.is-opening .kd-pendant img{animation:kdPendantOut .36s cubic-bezier(.42,0,.58,1) both;}
+@keyframes kdPendantOut{0%{opacity:1;transform:translateY(0) scale(1);}36%{opacity:.96;transform:translateY(16px) scale(.96);}100%{opacity:0;transform:translateY(23px) scale(.91);}}
+
 /* pearl glint sweeping across the silver ornament only (masked by the ornament alpha cut-out) */
-.kd-glint{position:absolute;left:35.1852%;top:39.5089%;width:34.127%;height:54.0179%;z-index:7;pointer-events:none;opacity:0;
+.kd-glint{position:absolute;left:35.1852%;top:39.5089%;width:34.127%;height:54.0179%;z-index:10;pointer-events:none;opacity:0;
   -webkit-mask:url('images/n07-keydoor-ornament.png') center/100% 100% no-repeat;mask:url('images/n07-keydoor-ornament.png') center/100% 100% no-repeat;
   background:linear-gradient(112deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.92) 50%,rgba(255,255,255,0) 60%) 140% 0/300% 100% no-repeat;mix-blend-mode:screen;}
 .experience.is-opening .kd-glint{animation:kdGlint .44s ease-out both;}
 @keyframes kdGlint{0%{background-position:140% 0;opacity:0;}14%{opacity:.95;}100%{background-position:-40% 0;opacity:0;}}
 
-.kd-hit{position:absolute;inset:0;z-index:20;padding:0;border:0;background:transparent;cursor:pointer;}
+.kd-hit{position:absolute;inset:0;z-index:20;padding:0;border:0;background:transparent;cursor:pointer;touch-action:none;-webkit-tap-highlight-color:transparent;}
 .kd-hit:focus-visible{outline:2px solid rgba(90,80,66,.85);outline-offset:-11px;border-radius:2px;}
 .experience.is-opening .kd-hit{pointer-events:none;}
 
@@ -428,7 +495,11 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
 /* ───────────────────────── Reduced motion ───────────────────────── */
 @media (prefers-reduced-motion: reduce){
   html{scroll-behavior:auto;}
-  .scene,.scene-bg,.scene-inner,.plaque-copy,.print-btn,.after,.lang-fab,.kd-door,.kd-plate,.kd-glint,.kd-flash,.kd-door::after,.zoom img,.scroll-cue svg{animation-duration:.01ms !important;animation-delay:0s !important;transition-duration:.01ms !important;transition-delay:0s !important;}
+  .scene,.scene-bg,.scene-inner,.plaque-copy,.print-btn,.after,.lang-fab,.kd-door,.kd-plate,.kd-cover,.kd-glint,.kd-door::after,.zoom img,.scroll-cue svg{animation-duration:.01ms !important;animation-delay:0s !important;transition-duration:.01ms !important;transition-delay:0s !important;}
+  .kd-pendant{animation:none !important;transform:none !important;}
+  .kd-halo{animation:none !important;opacity:.28 !important;}
+  .kd-bloom,.kd-ray,.kd-seam,.kd-pendant img{animation:none !important;opacity:0 !important;}
+  .kd-pendant img{filter:none !important;}
   .reveal{opacity:1;transform:none;transition:none;}
 }
 </style>
@@ -479,13 +550,18 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
   </section>
 
   <!-- Stage 1 · arched ivory damask double doors + antique silver keyhole plate & tassel key, closed with zero visible text.
-       Closed state = the pristine source plate (n07-keydoor-opt-b-damask.jpg) laid over the clean door leaves. -->
+       v5 closed state = doorplate (fixed escutcheon, pendant removed) + RGBA key pendant (sways, pulls, dissolves). -->
   <section class="stage1" id="stage1" role="dialog" aria-modal="true" aria-label="Arched ivory damask double doors with an antique silver keyhole and tassel key" data-i18n-aria="env_aria">
     <div class="kd" id="kd">
       <div class="kd-door kd-door--l" aria-hidden="true"></div>
       <div class="kd-door kd-door--r" aria-hidden="true"></div>
-      <img class="kd-plate" id="kd-plate" src="images/n07-keydoor-opt-b-damask.jpg" alt="" aria-hidden="true" width="756" height="1344" fetchpriority="high" draggable="false">
-      <div class="kd-flash" aria-hidden="true"></div>
+      <img class="kd-plate" id="kd-plate" src="images/n07-keydoor-doorplate.jpg" alt="" aria-hidden="true" width="756" height="1344" fetchpriority="high" draggable="false">
+      <div class="kd-halo" id="kd-halo" aria-hidden="true"></div>
+      <div class="kd-seam" id="kd-seam" aria-hidden="true"></div>
+      <div class="kd-bloom" id="kd-bloom" aria-hidden="true"></div>
+      <div class="kd-ray" id="kd-ray" aria-hidden="true"></div>
+      <div class="kd-pendant" id="kd-pendant" aria-hidden="true"><img src="images/n07-keydoor-pendant.png" alt="" width="216" height="470" fetchpriority="high" draggable="false"></div>
+      <div class="kd-cover" id="kd-cover" aria-hidden="true"></div>
       <div class="kd-glint" aria-hidden="true"></div>
     </div>
     <button class="kd-hit" id="env-trigger" type="button" aria-label="Open the invitation" data-i18n-aria="env_btn"></button>
@@ -1444,15 +1520,29 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
   });
 
   /* ─────────────── Stage 1 → Stage 2 : the arched damask doors + silver keyhole ───────────────
-     Tap → pearl glint + bloom over the keyhole (0→.44 s) while the pristine plate cross-fades
-     (.20→.40 s) onto the clean door leaves → both leaves swing on their outer hinges
-     (rotateY ∓102°, 1.15 s, .40 s delay → ends 1.55 s) → Stage 1 is removed, plaque scene stays. */
+     Idle: the key pendant sways ±2.2° around the escutcheon's bottom ring; the keyhole breathes.
+     Tap, or pull the key down ≥ 18 px (the pendant follows the finger): the pendant draws down and
+     dissolves (0→.36 s) while the keyhole releases a pearl bloom + ray flare and a thin seam light
+     leak runs up & down the door gap; the plate cross-fades (.20→.42 s) onto the clean door leaves,
+     which swing on their outer hinges (rotateY ∓102°, .32→1.48 s). Stage 1 is removed at 1.57 s. */
+  var kd = document.getElementById('kd');
+  var PULL_OPEN = 18;     // px downward drag that unlocks
+  var PULL_SLOP = 8;      // movement above this counts as a drag (not a tap)
+  var pull = null;
+
+  function setPull(px) {
+    if (kd) kd.style.setProperty('--kd-pull', px.toFixed(1) + 'px');
+  }
+  function clearPull() {
+    if (kd) { kd.classList.remove('is-pulling'); kd.style.removeProperty('--kd-pull'); }
+    pull = null;
+  }
   function openEnvelope() {
     if (busy || step !== 'envelope') return;
     busy = true;
     step = 'opening';
     exp.classList.add('is-opening');
-    var wait = reduced ? 30 : 1560;
+    var wait = reduced ? 30 : 1570;
     window.setTimeout(function () {
       exp.classList.add('is-plaque');
       stage1.setAttribute('aria-hidden', 'true');
@@ -1462,8 +1552,36 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
       if (openedByKeyboard) revealBtn.focus({ preventScroll: true });
     }, wait);
   }
+
+  envTrigger.addEventListener('pointerdown', function (e) {
+    if (busy || step !== 'envelope') return;
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    pull = { id: e.pointerId, x: e.clientX, y: e.clientY, max: 0 };
+    try { envTrigger.setPointerCapture(e.pointerId); } catch (err) {}
+    if (kd) { kd.classList.add('is-pulling'); setPull(0); }
+  });
+  envTrigger.addEventListener('pointermove', function (e) {
+    if (!pull || e.pointerId !== pull.id) return;
+    var dy = e.clientY - pull.y;
+    var dx = e.clientX - pull.x;
+    if (dy > pull.max) pull.max = dy;
+    if (!reduced && dy > 0 && Math.abs(dx) < Math.max(70, dy * 1.6)) setPull(Math.min(dy, 34) * 0.6);
+  });
+  function finishPull(e, cancelled) {
+    if (!pull || (e && e.pointerId !== pull.id)) return;
+    var dy = e ? e.clientY - pull.y : 0;
+    var reach = Math.max(pull.max, dy);
+    var drag = reach > PULL_SLOP;
+    var open = !cancelled && (reach >= PULL_OPEN || !drag);
+    clearPull();
+    if (open) openEnvelope();
+  }
+  envTrigger.addEventListener('pointerup', function (e) { finishPull(e, false); });
+  envTrigger.addEventListener('pointercancel', function (e) { finishPull(e, true); });
   envTrigger.addEventListener('click', function (e) {
-    openedByKeyboard = (e.detail === 0);
+    // keyboard / assistive activation only — pointer taps & pulls are handled on pointerup
+    if (e.detail !== 0) return;
+    openedByKeyboard = true;
     openEnvelope();
   });
 
@@ -1717,6 +1835,7 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
     get step() { return step; },
     get lang() { return currentLang; },
     get busy() { return busy; },
+    get pull() { return kd ? kd.style.getPropertyValue('--kd-pull') : ''; },
     get rsvp() { return rsvpState; },
     revealAll: revealAll,
     target: WEDDING_TIME

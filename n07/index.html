@@ -17,9 +17,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23A9A396'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23F5EFE3' stroke-width='1.5'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='25' fill='%23FBF6EC'%3EC%26amp;E%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/PinyonScript-subset.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/n07-keydoor-doorplate.jpg" as="image">
-<link rel="preload" href="images/n07-keydoor-pendant.png" as="image">
-<link rel="preload" href="images/n07-keydoor-escutcheon-mask.png" as="image">
+<link rel="preload" href="images/n07-keydoor-cleanplate-v8.jpg" as="image">
+<link rel="preload" href="images/n07-keydoor-pendant-v8.png" as="image">
+<link rel="preload" href="images/n07-keydoor-knotcap-v8.png" as="image">
 <link rel="preload" href="images/n07-keydoor-clean.jpg" as="image">
 <link rel="preload" href="images/n07-frame-clean.png" as="image">
 <style>
@@ -502,6 +502,32 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
   .kd-pendant img{filter:none !important;}
   .reveal{opacity:1;transform:none;transition:none;}
 }
+
+/* v8: SINGLE seamless full-frame cleanplate (zero feathered patch / zero seam / zero shadow mismatch)
+   + cleaned de-fringed pendant-v8 (full key bow intact, zero horizontal chop) rotating purely rigidly
+   around the exact knot center + static silver knotcap sitting cleanly over the pivot. */
+.kd-v8-shadow{position:absolute;left:39.1534%;top:55.2083%;width:28.5714%;height:34.9702%;z-index:7;pointer-events:none;
+  filter:drop-shadow(2.6px 4.5px 2.4px rgba(48,38,27,.21)) drop-shadow(5px 9px 6px rgba(48,38,27,.12));
+  transition:opacity .30s ease .47s;}
+.kd-v8-swing{position:absolute;inset:0;transform-origin:37.731% 38.511%;animation:kdV8Swing 4.4s ease-in-out infinite;will-change:transform;}
+.kd-v8-pendant-art{display:block;width:100%;height:100%;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-user-drag:none;}
+.kd-v8-knotcap{position:absolute;left:46.5608%;top:66.8155%;width:6.8783%;height:3.7202%;z-index:8;pointer-events:none;
+  user-select:none;-webkit-user-select:none;-webkit-user-drag:none;transition:opacity .30s ease .47s;}
+@keyframes kdV8Swing{0%,100%{transform:rotate(-2.3deg)}50%{transform:rotate(2.3deg)}}
+.kd.is-pulling .kd-v8-swing{animation:none;transform:rotate(var(--kd-turn,0deg));transition:transform .13s ease-out;}
+.experience.is-opening .kd-v8-swing{animation:kdV8Release .75s cubic-bezier(.24,.65,.32,1) both;}
+@keyframes kdV8Release{0%{transform:rotate(-4.1deg)}30%{transform:rotate(3.2deg)}62%{transform:rotate(-1.6deg)}100%{transform:rotate(0deg)}}
+.experience.is-opening .kd-v8-shadow,.experience.is-opening .kd-v8-knotcap{opacity:0;}
+.kd-cover{display:none!important;}
+.kd-plate{transition:opacity .30s ease .47s;}
+.kd-door{transition:transform 1.35s cubic-bezier(.36,.10,.23,1) .58s,filter .55s ease .58s;}
+.kd-door::after{transition-delay:.58s;}
+.experience.is-opening .kd-bloom{animation:kdV8Bloom .85s ease-out .13s both;}
+@keyframes kdV8Bloom{0%{opacity:0;transform:translate(-50%,-50%) scale(.36)}30%{opacity:.50;transform:translate(-50%,-50%) scale(.85)}65%{opacity:.52;transform:translate(-50%,-50%) scale(1.08)}100%{opacity:0;transform:translate(-50%,-50%) scale(1.26)}}
+.experience.is-opening .kd-seam{animation:kdSeam .90s ease-out .28s both;}
+.experience.is-opening .kd-ray{animation:kdRay .55s ease-out .14s both;}
+.kd-halo{width:12%;}
+@media(prefers-reduced-motion:reduce){.kd-v8-swing{animation:none!important;transform:none!important}.kd-v8-shadow,.kd-v8-knotcap{transition:none!important}.kd-plate,.kd-door{transition-duration:.01ms!important;transition-delay:0s!important;}}
 </style>
 </head>
 <body>
@@ -550,18 +576,18 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
   </section>
 
   <!-- Stage 1 · arched ivory damask double doors + antique silver keyhole plate & tassel key, closed with zero visible text.
-       v5 closed state = doorplate (fixed escutcheon, pendant removed) + RGBA key pendant (sways, pulls, dissolves). -->
+       v8 closed state = single seamless cleanplate + de-fringed RGBA pendant (full bow intact, pure rigid knot-pivot sway) + static knotcap. -->
   <section class="stage1" id="stage1" role="dialog" aria-modal="true" aria-label="Arched ivory damask double doors with an antique silver keyhole and tassel key" data-i18n-aria="env_aria">
     <div class="kd" id="kd">
       <div class="kd-door kd-door--l" aria-hidden="true"></div>
       <div class="kd-door kd-door--r" aria-hidden="true"></div>
-      <img class="kd-plate" id="kd-plate" src="images/n07-keydoor-doorplate.jpg" alt="" aria-hidden="true" width="756" height="1344" fetchpriority="high" draggable="false">
+      <img class="kd-plate" id="kd-plate" src="images/n07-keydoor-cleanplate-v8.jpg" alt="" aria-hidden="true" width="941" height="1672" fetchpriority="high" draggable="false">
       <div class="kd-halo" id="kd-halo" aria-hidden="true"></div>
       <div class="kd-seam" id="kd-seam" aria-hidden="true"></div>
       <div class="kd-bloom" id="kd-bloom" aria-hidden="true"></div>
       <div class="kd-ray" id="kd-ray" aria-hidden="true"></div>
-      <div class="kd-pendant" id="kd-pendant" aria-hidden="true"><img src="images/n07-keydoor-pendant.png" alt="" width="216" height="470" fetchpriority="high" draggable="false"></div>
-      <div class="kd-cover" id="kd-cover" aria-hidden="true"></div>
+      <div class="kd-v8-shadow" aria-hidden="true"><div class="kd-v8-swing" id="kd-pendant"><img class="kd-v8-pendant-art" src="images/n07-keydoor-pendant-v8.png" alt="" width="216" height="470" fetchpriority="high" draggable="false"></div></div>
+      <img class="kd-v8-knotcap" src="images/n07-keydoor-knotcap-v8.png" alt="" aria-hidden="true" width="52" height="50" fetchpriority="high" draggable="false">
       <div class="kd-glint" aria-hidden="true"></div>
     </div>
     <button class="kd-hit" id="env-trigger" type="button" aria-label="Open the invitation" data-i18n-aria="env_btn"></button>
@@ -1531,10 +1557,10 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
   var pull = null;
 
   function setPull(px) {
-    if (kd) kd.style.setProperty('--kd-pull', px.toFixed(1) + 'px');
+    if (kd) kd.style.setProperty('--kd-turn', (-Math.min(5.6, px * 0.29)).toFixed(2) + 'deg');
   }
   function clearPull() {
-    if (kd) { kd.classList.remove('is-pulling'); kd.style.removeProperty('--kd-pull'); }
+    if (kd) { kd.classList.remove('is-pulling'); kd.style.removeProperty('--kd-turn'); }
     pull = null;
   }
   function openEnvelope() {
@@ -1542,7 +1568,7 @@ html[lang="ko"] .rsvp-done-m,html[lang="ja"] .rsvp-done-m,html[lang="zh-Hans"] .
     busy = true;
     step = 'opening';
     exp.classList.add('is-opening');
-    var wait = reduced ? 30 : 1570;
+    var wait = reduced ? 30 : 2010;
     window.setTimeout(function () {
       exp.classList.add('is-plaque');
       stage1.setAttribute('aria-hidden', 'true');

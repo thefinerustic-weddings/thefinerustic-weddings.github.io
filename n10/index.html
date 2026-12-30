@@ -795,10 +795,309 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .reveal, .flip-card, .seal-glow, .scroll-line { animation: none !important; transition: none !important; }
+    .reveal, .flip-card, .seal-glow, .scroll-line, .sketch-draw, .sketch-nib { animation: none !important; transition: none !important; }
     .reveal { opacity: 1 !important; transform: none !important; }
     .flip-card { transform: rotateY(180deg) !important; }
+    .sketch-draw { clip-path: inset(0 0 0 0) !important; opacity: 1 !important; }
+    .flourish-path { stroke-dashoffset: 0 !important; }
   }
+
+  /* ===== Live Sketch Draw-On Animation (Villa & Banquet Engravings) ===== */
+  .sketch-frame {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    overflow: hidden;
+  }
+  .sketch-draw {
+    clip-path: inset(0 100% 0 0);
+    opacity: 0.25;
+    transition: clip-path 2.1s cubic-bezier(0.22, 0.85, 0.32, 1), opacity 0.9s ease;
+  }
+  .sketch-frame.drawn .sketch-draw {
+    clip-path: inset(0 0% 0 0);
+    opacity: 1;
+  }
+  .sketch-nib {
+    position: absolute;
+    top: 12%;
+    bottom: 12%;
+    left: 0;
+    width: 28px;
+    margin-left: -14px;
+    background: linear-gradient(90deg, rgba(182,155,114,0) 0%, rgba(182,155,114,0.34) 55%, rgba(255,250,240,0.6) 100%);
+    opacity: 0;
+    pointer-events: none;
+  }
+  .sketch-frame.drawn .sketch-nib {
+    animation: nibSweep 2.1s cubic-bezier(0.22, 0.85, 0.32, 1) forwards;
+  }
+  @keyframes nibSweep {
+    0% { left: 0%; opacity: 0; }
+    8% { opacity: 0.95; }
+    88% { opacity: 0.85; }
+    100% { left: 100%; opacity: 0; }
+  }
+
+  /* Delicate hairline SVG flourish draw-on */
+  .flourish-svg {
+    display: block;
+    width: 164px;
+    height: 22px;
+    margin: 14px auto 6px;
+    overflow: visible;
+  }
+  .flourish-path {
+    fill: none;
+    stroke: var(--champagne);
+    stroke-width: 1.05;
+    stroke-linecap: round;
+    stroke-dasharray: 240;
+    stroke-dashoffset: 240;
+    transition: stroke-dashoffset 1.9s cubic-bezier(0.25, 0.8, 0.35, 1);
+  }
+  .in .flourish-path,
+  .flourish-svg.drawn .flourish-path {
+    stroke-dashoffset: 0;
+  }
+
+  /* ===== Beat 2: Champagne Gold-Foil Scratch-to-Reveal Medallions ===== */
+  .scratch-row {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin: 26px auto 12px;
+    max-width: 340px;
+  }
+  .scratch-medallion {
+    position: relative;
+    width: 98px;
+    height: 122px;
+    border-radius: 999px;
+    overflow: hidden;
+    background: radial-gradient(circle at 35% 25%, #fffdf8 0%, #f3ece0 72%, #e6dac4 100%);
+    border: 1px solid rgba(182, 155, 114, 0.58);
+    box-shadow: 0 10px 24px rgba(48, 38, 28, 0.10), inset 0 0 0 4px rgba(255, 253, 248, 0.72);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+  .scratch-medallion.revealed {
+    box-shadow: 0 12px 28px rgba(182, 155, 114, 0.28), inset 0 0 0 4px rgba(255, 253, 248, 0.86);
+  }
+  .scratch-secret {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+  }
+  .scratch-val {
+    font-family: var(--serif);
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--ink);
+  }
+  .scratch-val.month { font-size: 25px; font-style: italic; }
+  .scratch-lbl {
+    font-family: var(--sans);
+    font-size: 8px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin-top: 6px;
+  }
+  .scratch-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+    transition: opacity 0.65s ease;
+  }
+  .scratch-medallion.revealed .scratch-canvas {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .scratch-actions {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 4px 0 26px;
+  }
+  .text-action-btn {
+    border: 0;
+    background: transparent;
+    padding: 4px 2px;
+    font-family: var(--sans);
+    font-size: 8.5px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    border-bottom: 1px solid rgba(182, 155, 114, 0.45);
+    cursor: pointer;
+  }
+
+  /* ===== Beat 5b: Editorial Couple Film Gallery ===== */
+  .gallery-wrap {
+    margin-top: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .photo-print {
+    background: #fcfaf6;
+    padding: 9px 9px 14px;
+    border: 1px solid rgba(182, 155, 114, 0.28);
+    box-shadow: 0 12px 30px rgba(42, 34, 26, 0.10);
+    cursor: pointer;
+    transition: transform 0.35s ease;
+    text-align: left;
+  }
+  .photo-print img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    display: block;
+  }
+  .photo-print.lead img {
+    aspect-ratio: 4 / 5;
+  }
+  .photo-cap {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-top: 9px;
+    padding: 0 2px;
+  }
+  .photo-cap strong {
+    font-family: var(--serif);
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--ink);
+  }
+  .photo-cap span {
+    font-family: var(--sans);
+    font-size: 8px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .gallery-pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-items: start;
+  }
+  .gallery-pair .photo-print:first-child { transform: rotate(-1.4deg); }
+  .gallery-pair .photo-print:last-child { transform: rotate(1.4deg) translateY(14px); }
+  .gallery-pair .photo-cap strong { font-size: 12.5px; }
+
+  /* Lightbox */
+  .lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 120;
+    background: rgba(24, 21, 18, 0.9);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+  }
+  .lightbox.open { opacity: 1; pointer-events: auto; }
+  .lightbox img {
+    max-width: min(92vw, 420px);
+    max-height: 76svh;
+    object-fit: contain;
+    border: 8px solid #fcfaf6;
+    box-shadow: 0 18px 48px rgba(0,0,0,0.45);
+  }
+  .lightbox-cap {
+    margin-top: 14px;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 15px;
+    color: #f4eee4;
+    letter-spacing: 0.04em;
+  }
+  .lightbox-close {
+    margin-top: 16px;
+    border: 1px solid rgba(244, 238, 228, 0.45);
+    background: transparent;
+    color: #f4eee4;
+    border-radius: 999px;
+    padding: 7px 18px;
+    font-family: var(--sans);
+    font-size: 9px;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  /* ===== Beat 7b: Stay & Travel Open List ===== */
+  .stay-list {
+    margin: 26px auto 0;
+    max-width: 310px;
+    text-align: left;
+  }
+  .stay-row {
+    padding: 15px 0;
+    border-top: 1px solid rgba(182, 155, 114, 0.28);
+  }
+  .stay-row:last-child { border-bottom: 1px solid rgba(182, 155, 114, 0.28); }
+  .stay-kicker {
+    font-family: var(--sans);
+    font-size: 8px;
+    letter-spacing: 0.26em;
+    text-transform: uppercase;
+    color: var(--champagne);
+  }
+  .stay-name {
+    font-family: var(--serif);
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--ink);
+    margin-top: 2px;
+  }
+  .stay-note {
+    font-family: var(--serif);
+    font-size: 14px;
+    font-style: italic;
+    color: var(--ink-soft);
+    margin-top: 3px;
+    line-height: 1.5;
+  }
+
+  /* ===== Beat 7c: Wishes & Gifts Note ===== */
+  .gifts-card {
+    margin: 20px auto 0;
+    max-width: 312px;
+    padding: 28px 24px;
+    background: rgba(252, 250, 246, 0.86);
+    border: 1px solid rgba(182, 155, 114, 0.34);
+    box-shadow: 0 10px 26px rgba(44, 36, 28, 0.06);
+  }
+  .gifts-extra {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(182, 155, 114, 0.24);
+    font-family: var(--serif);
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+    display: none;
+  }
+  .gifts-extra.open { display: block; }
 </style>
 </head>
 <body>
@@ -833,7 +1132,10 @@
         <div class="micro-eyebrow" data-i18n="eyebrow">Together with their families</div>
         <h1 class="hero-names">Margaux<span class="hero-amp">&amp;</span>Sébastien</h1>
         <div class="hero-date-line" data-i18n="heroDate">September 24, 2027 · Lake Como</div>
-        <img class="hero-villa-ink" src="images/n10-villa-ink.jpg" alt="Villa del Balbianello sepia ink engraving" />
+        <div class="sketch-frame" id="heroSketch">
+          <img class="hero-villa-ink sketch-draw" src="images/n10-villa-ink.jpg" alt="Villa del Balbianello sepia ink engraving" />
+          <span class="sketch-nib" aria-hidden="true"></span>
+        </div>
         <div class="hero-venue-cap">Villa del Balbianello</div>
         <div class="hero-venue-sub">Lake Como, Italy</div>
         <a class="scroll-cue" href="#date">
@@ -843,34 +1145,38 @@
       </div>
     </header>
 
-    <!-- Beat 2: Interactive 3D Flip Date Cards -->
+    <!-- Beat 2: Champagne Gold-Foil Scratch-to-Reveal Date Medallions -->
     <section class="section reveal" id="date">
       <div class="micro-eyebrow" data-i18n="saveEyebrow">Save the date</div>
       <h2 class="section-title" data-i18n="dateTitle">The Day</h2>
-      <p class="section-sub" data-i18n="dateSub">Tap each card to reveal</p>
+      <p class="section-sub" data-i18n="scratchSub">Scratch the foil with your finger</p>
 
-      <div class="flip-row" id="flipRow">
-        <div class="flip-card" role="button" tabindex="0" aria-label="Reveal day">
-          <div class="flip-face flip-front"></div>
-          <div class="flip-face flip-back">
-            <span class="flip-val">24</span>
-            <span class="flip-label" data-i18n="lblDay">Friday</span>
+      <div class="scratch-row" id="scratchRow">
+        <div class="scratch-medallion" data-scratch="day">
+          <div class="scratch-secret">
+            <span class="scratch-val">24</span>
+            <span class="scratch-lbl" data-i18n="lblDay">Friday</span>
           </div>
+          <canvas class="scratch-canvas" aria-label="Scratch to reveal day"></canvas>
         </div>
-        <div class="flip-card" role="button" tabindex="0" aria-label="Reveal month">
-          <div class="flip-face flip-front"></div>
-          <div class="flip-face flip-back">
-            <span class="flip-val month" data-i18n="valMonth">Sept.</span>
-            <span class="flip-label" data-i18n="lblMonth">Month</span>
+        <div class="scratch-medallion" data-scratch="month">
+          <div class="scratch-secret">
+            <span class="scratch-val month" data-i18n="valMonth">Sept.</span>
+            <span class="scratch-lbl" data-i18n="lblMonth">Month</span>
           </div>
+          <canvas class="scratch-canvas" aria-label="Scratch to reveal month"></canvas>
         </div>
-        <div class="flip-card" role="button" tabindex="0" aria-label="Reveal year">
-          <div class="flip-face flip-front"></div>
-          <div class="flip-face flip-back">
-            <span class="flip-val">2027</span>
-            <span class="flip-label" data-i18n="lblYear">Year</span>
+        <div class="scratch-medallion" data-scratch="year">
+          <div class="scratch-secret">
+            <span class="scratch-val">2027</span>
+            <span class="scratch-lbl" data-i18n="lblYear">Year</span>
           </div>
+          <canvas class="scratch-canvas" aria-label="Scratch to reveal year"></canvas>
         </div>
+      </div>
+      <div class="scratch-actions">
+        <button type="button" class="text-action-btn" id="scratchRevealBtn" data-i18n="btnRevealAll">Reveal all</button>
+        <button type="button" class="text-action-btn" id="scratchResetBtn" data-i18n="btnScratchReset">Scratch again</button>
       </div>
 
       <div class="countdown-line" aria-live="polite">
@@ -940,7 +1246,10 @@
         </div>
       </div>
 
-      <img class="banquet-sketch" src="images/n10-banquet-ink.jpg" alt="Hand-drawn candlelit banquet long table and cake sketch" />
+      <div class="sketch-frame" id="banquetSketch">
+        <img class="banquet-sketch sketch-draw" src="images/n10-banquet-ink.jpg" alt="Hand-drawn candlelit banquet long table and cake sketch" />
+        <span class="sketch-nib" aria-hidden="true"></span>
+      </div>
     </section>
 
     <!-- Beat 5: Baroque Pearl Portrait & Story -->
@@ -966,6 +1275,33 @@
         <div>
           <div class="story-year">2026 · LAKE COMO</div>
           <p class="story-text" data-i18n="s3">A quiet dawn on the water, one pearl ring, and a promise for a lifetime.</p>
+        </div>
+      </div>
+
+      <!-- Beat 5b: Editorial Couple Film Gallery -->
+      <div class="gallery-wrap">
+        <figure class="photo-print lead" data-full="images/n10-couple-1.jpg" data-cap="Balbianello Dawn · Lake Como">
+          <img src="images/n10-couple-1.jpg" alt="Margaux and Sébastien walking along the Lake Como stone balustrade" loading="lazy" />
+          <figcaption class="photo-cap">
+            <strong data-i18n="gal1">Balbianello Dawn</strong>
+            <span>01</span>
+          </figcaption>
+        </figure>
+        <div class="gallery-pair">
+          <figure class="photo-print" data-full="images/n10-couple-2.jpg" data-cap="On the Water · Vintage Riva">
+            <img src="images/n10-couple-2.jpg" alt="Couple laughing together on a classic wooden boat on Lake Como" loading="lazy" />
+            <figcaption class="photo-cap">
+              <strong data-i18n="gal2">On the Water</strong>
+              <span>02</span>
+            </figcaption>
+          </figure>
+          <figure class="photo-print" data-full="images/n10-couple-3.jpg" data-cap="The Toast · Pearl &amp; Champagne">
+            <img src="images/n10-couple-3.jpg" alt="Close-up of champagne coupes and pearl engagement ring" loading="lazy" />
+            <figcaption class="photo-cap">
+              <strong data-i18n="gal3">The Toast</strong>
+              <span>03</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -996,6 +1332,45 @@
         <span class="swatch" style="background:#262d38" title="Midnight"></span>
       </div>
       <img class="divider-rose" src="images/n10-rose-web.png" alt="" aria-hidden="true" />
+    </section>
+
+    <!-- Beat 7b: Stay & Travel Guide -->
+    <section class="section section-tight reveal" id="stay">
+      <div class="micro-eyebrow" data-i18n="stayEyebrow">Guest guide</div>
+      <h2 class="section-title" data-i18n="stayTitle">Stay &amp; Travel</h2>
+      <svg class="flourish-svg" viewBox="0 0 164 22" aria-hidden="true">
+        <path class="flourish-path" d="M6 12 C34 12, 42 4, 60 12 C74 18, 82 2, 82 11 C82 20, 90 4, 104 12 C122 20, 130 12, 158 12" />
+      </svg>
+      <div class="stay-list">
+        <div class="stay-row">
+          <div class="stay-kicker" data-i18n="stayAirportLbl">Nearest Airport</div>
+          <div class="stay-name">Milan Malpensa (MXP)</div>
+          <div class="stay-note" data-i18n="stayAirportNote">About 70 minutes by private car or scenic rail to Como.</div>
+        </div>
+        <div class="stay-row">
+          <div class="stay-kicker" data-i18n="stayHotel1Lbl">Featured Stay</div>
+          <div class="stay-name">Grand Hotel Tremezzo</div>
+          <div class="stay-note" data-i18n="stayHotel1Note">Preferential block reserved for guests mentioning our names.</div>
+        </div>
+        <div class="stay-row">
+          <div class="stay-kicker" data-i18n="stayHotel2Lbl">By the Pier</div>
+          <div class="stay-name">Albergo Lenno</div>
+          <div class="stay-note" data-i18n="stayHotel2Note">A quiet lakeside walk from our private wooden boat landing.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Beat 7c: Wishes & Gifts Note -->
+    <section class="section section-tight reveal" id="gifts">
+      <div class="micro-eyebrow" data-i18n="giftEyebrow">With gratitude</div>
+      <h2 class="section-title" data-i18n="giftTitle">Wishes</h2>
+      <div class="gifts-card">
+        <p class="body-copy" style="margin-top:0" data-i18n="giftCopy">Your presence on Lake Como is the greatest gift we could ever ask for. Should you wish to share a token of love, a small note awaits below.</p>
+        <div style="margin-top:16px">
+          <button type="button" class="pill-btn" id="giftToggleBtn" data-i18n="btnGiftNote">View honeymoon note</button>
+        </div>
+        <div class="gifts-extra" id="giftExtra" data-i18n="giftExtra">We are dreaming of a quiet autumn journey across Kyoto and the Amalfi Coast. Full registry details are shared personally with each guest.</div>
+      </div>
     </section>
 
     <!-- Beat 8: Signature Midnight Velvet RSVP -->
@@ -1038,6 +1413,13 @@
     </footer>
   </main>
 
+  <!-- Editorial Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <img id="lightboxImg" src="" alt="" />
+    <div class="lightbox-cap" id="lightboxCap"></div>
+    <button type="button" class="lightbox-close" id="lightboxClose" data-i18n="btnClose">Close</button>
+  </div>
+
 <script>
 (() => {
   const I18N = {
@@ -1067,7 +1449,17 @@
       rsvpEyebrow: "Kindly respond by August 1", rsvpSub: "We would be honored to celebrate with you",
       fAttend: "Will you attend?", optYes: "Joyfully accepts", optNo: "Regretfully declines",
       fName: "Full name", fGuests: "Number of guests", fNote: "Dietary note or message",
-      btnSend: "Send reply", rsvpThanks: "Thank you — your reply has been lovingly noted."
+      btnSend: "Send reply", rsvpThanks: "Thank you — your reply has been lovingly noted.",
+      scratchSub: "Scratch the foil with your finger", btnRevealAll: "Reveal all", btnScratchReset: "Scratch again",
+      gal1: "Balbianello Dawn", gal2: "On the Water", gal3: "The Toast",
+      stayEyebrow: "Guest guide", stayTitle: "Stay & Travel",
+      stayAirportLbl: "Nearest Airport", stayAirportNote: "About 70 minutes by private car or scenic rail to Como.",
+      stayHotel1Lbl: "Featured Stay", stayHotel1Note: "Preferential block reserved for guests mentioning our names.",
+      stayHotel2Lbl: "By the Pier", stayHotel2Note: "A quiet lakeside walk from our private wooden boat landing.",
+      giftEyebrow: "With gratitude", giftTitle: "Wishes",
+      giftCopy: "Your presence on Lake Como is the greatest gift we could ever ask for. Should you wish to share a token of love, a small note awaits below.",
+      btnGiftNote: "View honeymoon note", giftExtra: "We are dreaming of a quiet autumn journey across Kyoto and the Amalfi Coast. Full registry details are shared personally with each guest.",
+      btnClose: "Close"
     },
     ko: {
       tapOpen: "왁스 씰을 눌러 열어주세요", eyebrow: "두 가족의 축복 속에",
@@ -1095,7 +1487,17 @@
       rsvpEyebrow: "8월 1일까지 회신 부탁드립니다", rsvpSub: "소중한 자리를 빛내주시면 감사하겠습니다",
       fAttend: "참석 여부", optYes: "기쁘게 참석", optNo: "아쉽게 불참",
       fName: "성함", fGuests: "참석 인원", fNote: "식단 메모 · 축하 한마디",
-      btnSend: "회신 보내기", rsvpThanks: "감사합니다. 소중한 회신이 잘 기록되었습니다."
+      btnSend: "회신 보내기", rsvpThanks: "감사합니다. 소중한 회신이 잘 기록되었습니다.",
+      scratchSub: "손가락으로 금박을 긁어 날짜를 확인해 보세요", btnRevealAll: "전체 보기", btnScratchReset: "다시 긁기",
+      gal1: "발비아넬로의 새벽", gal2: "호수 위에서", gal3: "축배의 순간",
+      stayEyebrow: "게스트 가이드", stayTitle: "숙소 & 이동",
+      stayAirportLbl: "가까운 공항", stayAirportNote: "코모 호수까지 전용 차량 또는 기차로 약 70분.",
+      stayHotel1Lbl: "추천 숙소", stayHotel1Note: "하객 예약 시 저희 이름을 말씀해 주시면 우대 요금이 적용됩니다.",
+      stayHotel2Lbl: "선착장 근처", stayHotel2Note: "전용 목선 택시 선착장에서 호숫가 따라 도보 거리.",
+      giftEyebrow: "마음을 담아", giftTitle: "축하의 마음",
+      giftCopy: "코모 호수에서 함께해 주시는 것만으로 가장 큰 선물입니다. 따뜻한 마음을 전하고 싶으신 분을 위한 짧은 안내를 아래에 두었습니다.",
+      btnGiftNote: "허니문 메모 보기", giftExtra: "교토와 아말피 해안으로 조용한 가을 여행을 준비 중입니다. 자세한 안내는 개별적으로 전달드리고 있습니다.",
+      btnClose: "닫기"
     },
     fr: {
       tapOpen: "Touchez le sceau pour ouvrir", eyebrow: "Avec leurs familles",
@@ -1123,7 +1525,17 @@
       rsvpEyebrow: "Réponse souhaitée avant le 1er août", rsvpSub: "Nous serions honorés de votre présence",
       fAttend: "Serez-vous présent ?", optYes: "Avec joie", optNo: "Avec regret",
       fName: "Nom complet", fGuests: "Nombre d'invités", fNote: "Allergies ou message",
-      btnSend: "Envoyer", rsvpThanks: "Merci — votre réponse est bien enregistrée."
+      btnSend: "Envoyer", rsvpThanks: "Merci — votre réponse est bien enregistrée.",
+      scratchSub: "Grattez la dorure du bout du doigt", btnRevealAll: "Tout révéler", btnScratchReset: "Recommencer",
+      gal1: "L'aube à Balbianello", gal2: "Sur l'eau", gal3: "Le toast",
+      stayEyebrow: "Guide des invités", stayTitle: "Séjour & Accès",
+      stayAirportLbl: "Aéroport", stayAirportNote: "Environ 70 minutes en voiture ou en train vers Côme.",
+      stayHotel1Lbl: "Hôtel suggéré", stayHotel1Note: "Tarif préférentiel en mentionnant notre mariage.",
+      stayHotel2Lbl: "Près du quai", stayHotel2Note: "À deux pas de l'embarcadère des bateaux privés.",
+      giftEyebrow: "Avec gratitude", giftTitle: "Vœux",
+      giftCopy: "Votre présence au lac de Côme est notre plus beau cadeau. Une petite note vous attend ci-dessous.",
+      btnGiftNote: "Voir le mot", giftExtra: "Nous rêvons d'un doux voyage d'automne entre Kyoto et la côte amalfitaine.",
+      btnClose: "Fermer"
     },
     es: {
       tapOpen: "Toca el sello para abrir", eyebrow: "Junto a sus familias",
@@ -1151,7 +1563,17 @@
       rsvpEyebrow: "Confirmar antes del 1 de agosto", rsvpSub: "Será un honor celebrar juntos",
       fAttend: "¿Asistirás?", optYes: "Asistiré feliz", optNo: "No podré asistir",
       fName: "Nombre completo", fGuests: "Invitados", fNote: "Alergias o mensaje",
-      btnSend: "Enviar", rsvpThanks: "Gracias — tu respuesta ha sido guardada."
+      btnSend: "Enviar", rsvpThanks: "Gracias — tu respuesta ha sido guardada.",
+      scratchSub: "Rasca la lámina dorada con el dedo", btnRevealAll: "Ver todo", btnScratchReset: "Rascar de nuevo",
+      gal1: "Amanecer en Balbianello", gal2: "Sobre el agua", gal3: "El brindis",
+      stayEyebrow: "Guía de invitados", stayTitle: "Estancia y viaje",
+      stayAirportLbl: "Aeropuerto", stayAirportNote: "Aproximadamente 70 minutos en coche o tren a Como.",
+      stayHotel1Lbl: "Alojamiento", stayHotel1Note: "Tarifa preferencial mencionando nuestros nombres.",
+      stayHotel2Lbl: "Junto al muelle", stayHotel2Note: "A un tranquilo paseo del embarcadero privado.",
+      giftEyebrow: "Con gratitud", giftTitle: "Deseos",
+      giftCopy: "Vuestra presencia en el Lago de Como es nuestro mayor regalo. Debajo os dejamos una breve nota.",
+      btnGiftNote: "Ver nota", giftExtra: "Soñamos con un tranquilo viaje de otoño por Kioto y la costa amalfitana.",
+      btnClose: "Cerrar"
     },
     it: {
       tapOpen: "Tocca il sigillo per aprire", eyebrow: "Con le loro famiglie",
@@ -1179,7 +1601,17 @@
       rsvpEyebrow: "Conferma entro il 1 agosto", rsvpSub: "Saremo onorati della vostra presenza",
       fAttend: "Parteciperai?", optYes: "Con gioia", optNo: "Con rammarico",
       fName: "Nome completo", fGuests: "Ospiti", fNote: "Note o auguri",
-      btnSend: "Invia", rsvpThanks: "Grazie — la tua risposta è stata registrata."
+      btnSend: "Invia", rsvpThanks: "Grazie — la tua risposta è stata registrata.",
+      scratchSub: "Gratta la lamina dorata con il dito", btnRevealAll: "Scopri tutto", btnScratchReset: "Riprova",
+      gal1: "Alba a Balbianello", gal2: "Sull'acqua", gal3: "Il brindisi",
+      stayEyebrow: "Guida ospiti", stayTitle: "Soggiorno",
+      stayAirportLbl: "Aeroporto", stayAirportNote: "Circa 70 minuti in auto o treno fino a Como.",
+      stayHotel1Lbl: "Hotel consigliato", stayHotel1Note: "Tariffa riservata menzionando i nostri nomi.",
+      stayHotel2Lbl: "Vicino al molo", stayHotel2Note: "A pochi passi dall'imbarco delle barche private.",
+      giftEyebrow: "Con gratitudine", giftTitle: "Pensieri",
+      giftCopy: "La vostra presenza sul Lago di Como è il dono più grande. Qui sotto trovate una breve nota.",
+      btnGiftNote: "Apri nota", giftExtra: "Sogniamo un autunno tranquillo tra Kyoto e la Costiera Amalfitana.",
+      btnClose: "Chiudi"
     },
     ja: {
       tapOpen: "シーリングを押して開く", eyebrow: "ご家族の祝福とともに",
@@ -1207,7 +1639,17 @@
       rsvpEyebrow: "8月1日までにご返信ください", rsvpSub: "皆さまとお祝いできることを楽しみにしています",
       fAttend: "ご出席の確認", optYes: "喜んで出席", optNo: "残念ながら欠席",
       fName: "お名前", fGuests: "人数", fNote: "アレルギー・メッセージ",
-      btnSend: "返信する", rsvpThanks: "ありがとうございます。ご返信を承りました。"
+      btnSend: "返信する", rsvpThanks: "ありがとうございます。ご返信を承りました。",
+      scratchSub: "指で金箔をこすって日付をご覧ください", btnRevealAll: "すべて開く", btnScratchReset: "もう一度",
+      gal1: "バルビアネッロの朝", gal2: "湖上にて", gal3: "乾杯の瞬間",
+      stayEyebrow: "ゲストガイド", stayTitle: "ご宿泊・アクセス",
+      stayAirportLbl: "最寄り空港", stayAirportNote: "コモ湖まで車または鉄道で約70分。",
+      stayHotel1Lbl: "おすすめホテル", stayHotel1Note: "ご予約時に新郎新婦名をお伝えいただくと優待がございます。",
+      stayHotel2Lbl: "桟橋近く", stayHotel2Note: "専用木造ボートの乗り場から徒歩すぐ。",
+      giftEyebrow: "感謝を込めて", giftTitle: "お祝いの言葉",
+      giftCopy: "コモ湖でご一緒できることが何よりの贈り物です。ささやかなご案内を以下に添えております。",
+      btnGiftNote: "案内を見る", giftExtra: "京都とアマルフィ海岸を巡る静かな秋の旅を予定しております。",
+      btnClose: "閉じる"
     }
   };
 
@@ -1232,6 +1674,8 @@
     const finish = () => {
       gate.classList.add('opened');
       langBar.classList.add('visible');
+      const heroSketch = document.getElementById('heroSketch');
+      if (heroSketch) setTimeout(() => heroSketch.classList.add('drawn'), 220);
     };
     if (video && video.getAttribute('src')) {
       video.classList.add('active');
@@ -1245,25 +1689,151 @@
   gate.addEventListener('click', openInvite);
   gate.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openInvite(); } });
 
-  // Scroll reveal + automatic 3D flip card reveal
+  // Scroll reveal + automatic live ink sketch draw-on
   const io = new IntersectionObserver(entries => {
     entries.forEach(entry => {
       if (!entry.isIntersecting) return;
       entry.target.classList.add('in');
-      if (entry.target.id === 'date') {
-        document.querySelectorAll('#flipRow .flip-card').forEach((card, i) => {
-          setTimeout(() => card.classList.add('flipped'), 260 + i * 240);
-        });
+      if (entry.target.id === 'programme') {
+        const bs = document.getElementById('banquetSketch');
+        if (bs) setTimeout(() => bs.classList.add('drawn'), 240);
       }
       io.unobserve(entry.target);
     });
-  }, { threshold: 0.18 });
+  }, { threshold: 0.16 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-  document.querySelectorAll('.flip-card').forEach(card => {
-    const toggle = () => card.classList.toggle('flipped');
-    card.addEventListener('click', toggle);
-    card.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+  // Champagne gold-foil scratch-to-reveal medallions
+  const medallions = Array.from(document.querySelectorAll('.scratch-medallion'));
+  function paintFoil(canvas) {
+    const rect = canvas.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(98, Math.round(rect.width || 98));
+    const h = Math.max(122, Math.round(rect.height || 122));
+    canvas.width = w * dpr;
+    canvas.height = h * dpr;
+    const ctx = canvas.getContext('2d');
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const g = ctx.createLinearGradient(0, 0, w, h);
+    g.addColorStop(0, '#ead9bc');
+    g.addColorStop(0.28, '#c7ab7c');
+    g.addColorStop(0.55, '#f2e4cb');
+    g.addColorStop(0.8, '#b59767');
+    g.addColorStop(1, '#dcc6a1');
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, w, h);
+
+    // Subtle brushed champagne grain lines
+    ctx.fillStyle = 'rgba(255, 250, 240, 0.22)';
+    for (let i = 0; i < 42; i++) {
+      ctx.fillRect(0, (i * h) / 42, w, 1);
+    }
+    ctx.fillStyle = 'rgba(92, 74, 48, 0.12)';
+    for (let i = 0; i < 90; i++) {
+      ctx.fillRect(Math.random() * w, Math.random() * h, 1.5, 1.5);
+    }
+
+    // Center foil shimmer emblem
+    ctx.strokeStyle = 'rgba(255, 251, 244, 0.55)';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.ellipse(w / 2, h / 2, w * 0.34, h * 0.36, 0, 0, Math.PI * 2);
+    ctx.stroke();
+
+    ctx.fillStyle = 'rgba(90, 72, 46, 0.45)';
+    ctx.font = '300 9px Jost, sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('SCRATCH', w / 2, h / 2);
+  }
+
+  function setupScratch(med) {
+    const canvas = med.querySelector('.scratch-canvas');
+    if (!canvas) return;
+    paintFoil(canvas);
+    let drawing = false;
+    let strokes = 0;
+
+    function checkCleared() {
+      if (med.classList.contains('revealed')) return;
+      const ctx = canvas.getContext('2d');
+      const data = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+      let clear = 0;
+      const step = 32;
+      let total = 0;
+      for (let i = 3; i < data.length; i += 4 * step) {
+        total++;
+        if (data[i] < 40) clear++;
+      }
+      if (total && clear / total > 0.40) {
+        med.classList.add('revealed');
+      }
+    }
+
+    function scratchAt(clientX, clientY) {
+      if (med.classList.contains('revealed')) return;
+      const r = canvas.getBoundingClientRect();
+      const x = clientX - r.left;
+      const y = clientY - r.top;
+      const ctx = canvas.getContext('2d');
+      ctx.globalCompositeOperation = 'destination-out';
+      ctx.beginPath();
+      ctx.arc(x, y, 22, 0, Math.PI * 2);
+      ctx.fill();
+      strokes++;
+      if (strokes % 6 === 0) checkCleared();
+    }
+
+    canvas.addEventListener('pointerdown', e => {
+      drawing = true;
+      canvas.setPointerCapture(e.pointerId);
+      scratchAt(e.clientX, e.clientY);
+    });
+    canvas.addEventListener('pointermove', e => {
+      if (!drawing) return;
+      scratchAt(e.clientX, e.clientY);
+    });
+    const end = () => {
+      if (!drawing) return;
+      drawing = false;
+      checkCleared();
+    };
+    canvas.addEventListener('pointerup', end);
+    canvas.addEventListener('pointercancel', end);
+  }
+  medallions.forEach(setupScratch);
+
+  document.getElementById('scratchRevealBtn').addEventListener('click', () => {
+    medallions.forEach((m, i) => setTimeout(() => m.classList.add('revealed'), i * 160));
+  });
+  document.getElementById('scratchResetBtn').addEventListener('click', () => {
+    medallions.forEach(m => {
+      m.classList.remove('revealed');
+      const c = m.querySelector('.scratch-canvas');
+      if (c) paintFoil(c);
+    });
+  });
+
+  // Couple film gallery lightbox
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lightboxImg');
+  const lbCap = document.getElementById('lightboxCap');
+  document.querySelectorAll('.photo-print').forEach(fig => {
+    fig.addEventListener('click', () => {
+      lbImg.src = fig.dataset.full;
+      lbCap.textContent = fig.dataset.cap || '';
+      lb.classList.add('open');
+    });
+  });
+  const closeLb = () => lb.classList.remove('open');
+  document.getElementById('lightboxClose').addEventListener('click', closeLb);
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+
+  // Gift note toggle
+  document.getElementById('giftToggleBtn').addEventListener('click', () => {
+    document.getElementById('giftExtra').classList.toggle('open');
   });
 
   // Countdown

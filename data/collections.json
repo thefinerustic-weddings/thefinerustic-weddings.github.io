@@ -173,11 +173,11 @@
         "footNo": "N° 03 · SAGE GARDEN",
         "swatchBg": "linear-gradient(160deg,#EDF1EE,#D6E0D9 60%,#C4D2C9)",
         "deck": {
-          "dx": -555,
+          "dx": -648,
           "dy": -2,
           "fy": -28,
           "r": -12.0,
-          "md": 1.55,
+          "md": 1.8,
           "mr": 4.2,
           "fr": -4.4,
           "z": 1
@@ -297,13 +297,13 @@
         "footNo": "N° 01 · IVORY CHANTILLY",
         "swatchBg": "linear-gradient(160deg,#FFFDF8,#F4E9D4 60%,#E8D8BA)",
         "deck": {
-          "dx": -185,
-          "dy": -6,
-          "fy": -9,
-          "r": -4.0,
-          "md": 1.0,
-          "mr": 1.4,
-          "fr": -1.5,
+          "dx": -278,
+          "dy": -4,
+          "fy": -12,
+          "r": -5.1,
+          "md": 1.34,
+          "mr": 1.8,
+          "fr": -1.9,
           "z": 3
         },
         "couture": {
@@ -421,13 +421,13 @@
         "footNo": "N° 02 · BLUSH PEARL",
         "swatchBg": "linear-gradient(160deg,#FBF0EE,#F2D6D2 60%,#E7C6C2)",
         "deck": {
-          "dx": -370,
-          "dy": -5,
-          "fy": -19,
-          "r": -8.0,
-          "md": 1.15,
-          "mr": 2.8,
-          "fr": -3.0,
+          "dx": -462,
+          "dy": -3,
+          "fy": -20,
+          "r": -8.6,
+          "md": 1.57,
+          "mr": 3.0,
+          "fr": -3.1,
           "z": 2
         },
         "couture": {
@@ -545,13 +545,13 @@
         "footNo": "N° 04 · DUSTY BLUE LACE",
         "swatchBg": "linear-gradient(160deg,#F1F5F8,#D8E2EA 60%,#BFD0DD)",
         "deck": {
-          "dx": 0,
-          "dy": -4,
-          "fy": 0,
-          "r": 0.0,
-          "md": 1.0,
-          "mr": 0,
-          "fr": 0,
+          "dx": -92,
+          "dy": -3,
+          "fy": -4,
+          "r": -1.7,
+          "md": 1.11,
+          "mr": 0.6,
+          "fr": -0.6,
           "z": 4
         },
         "couture": {
@@ -669,13 +669,13 @@
         "footNo": "N° 05 · VELVET BURGUNDY",
         "swatchBg": "linear-gradient(160deg,#4A1421,#3B0F1A 60%,#2B0A13)",
         "deck": {
-          "dx": 185,
-          "dy": -1,
-          "fy": 9,
-          "r": 4.0,
-          "md": 1.1,
-          "mr": -1.4,
-          "fr": 1.5,
+          "dx": 92,
+          "dy": -2,
+          "fy": 4,
+          "r": 1.7,
+          "md": 1.11,
+          "mr": -0.6,
+          "fr": 0.6,
           "z": 5
         },
         "couture": {
@@ -733,7 +733,7 @@
       "name": "Champagne Porcelain",
       "status": "live",
       "statusLabel": "Live",
-      "index": "06 / 07",
+      "index": "06 / 08",
       "tagline": "Ivory damask doors, unlocked by a silver tassel key.",
       "description": "Two arched ivory damask doors part on a turn of the antique silver key, opening onto a porcelain-silver frame that prints a three-frame monochrome photobooth strip. A live, scrollable invitation follows — countdown, cameo story, order of the day, venue and RSVP.",
       "palette": [
@@ -794,13 +794,13 @@
         "footNo": "N° 07 · CHAMPAGNE PORCELAIN",
         "swatchBg": "linear-gradient(160deg,#F9F6EF,#E8E3D8 60%,#D2CCBF)",
         "deck": {
-          "dx": 370,
-          "dy": 3,
-          "fy": 19,
-          "r": 8.0,
-          "md": 1.45,
-          "mr": -2.8,
-          "fr": 3.0,
+          "dx": 278,
+          "dy": 0,
+          "fy": 12,
+          "r": 5.1,
+          "md": 1.34,
+          "mr": -1.8,
+          "fr": 1.9,
           "z": 6
         },
         "couture": {
@@ -858,7 +858,7 @@
       "name": "Pearl Magnolia",
       "status": "live",
       "statusLabel": "Live",
-      "index": "07 / 07",
+      "index": "07 / 08",
       "tagline": "Blind-embossed pearl magnolia, sealed in champagne satin.",
       "description": "A blind-embossed pearl magnolia relief on ivory cotton, tied with a champagne satin ribbon and a gold magnolia wax seal. The envelope opens onto an arched lace relief frame, a gold-foil scratch date, a sepia Villa del Balbianello engraving, a candlelit programme and RSVP — a live invitation on Lake Como.",
       "palette": [
@@ -919,13 +919,13 @@
         "footNo": "N° 10 · PEARL MAGNOLIA",
         "swatchBg": "linear-gradient(160deg,#FBF8F1,#EDE4D4 60%,#D9C8AE)",
         "deck": {
-          "dx": 555,
-          "dy": 7,
-          "fy": 28,
-          "r": 12.0,
-          "md": 1.8,
-          "mr": -4.2,
-          "fr": 4.5,
+          "dx": 462,
+          "dy": 3,
+          "fy": 20,
+          "r": 8.6,
+          "md": 1.57,
+          "mr": -3.0,
+          "fr": 3.1,
           "z": 7
         },
         "couture": {
@@ -967,6 +967,132 @@
       },
       "demoUrl": "https://invites.thefinerustic.com/n10/",
       "demoLabel": "N° 10 Pearl Magnolia — Live invitation demo",
+      "saveTheDateUrl": null,
+      "saveTheDateLabel": null,
+      "payhipTemplateUrl": null,
+      "payhipFullSuiteUrl": null,
+      "orderMeta": "Live — demo live · kit checkout soon",
+      "statusNote": null,
+      "orderHint": null
+    },
+    {
+      "id": "solera",
+      "num": "N° 12",
+      "number": 12,
+      "slug": "solera-patio",
+      "name": "Solera Patio",
+      "status": "live",
+      "statusLabel": "Live",
+      "index": "08 / 08",
+      "tagline": "A finca courtyard in watercolour, sealed in terracotta wax.",
+      "description": "A hand-painted Andalusian finca courtyard that opens in sunlit ivory and turns to lantern-lit midnight. A terracotta wax seal parts the plaster doors onto a scratch-off clay date medallion, a three-chapter story, a live countdown, a day-to-night Order of the Day, 3D dress-code and travel cards, and an RSVP with a calendar file.",
+      "palette": [
+        {
+          "name": "Plaster Ivory",
+          "hex": "#FBF7F0"
+        },
+        {
+          "name": "Terracotta",
+          "hex": "#B85A3A"
+        },
+        {
+          "name": "Amber Lantern",
+          "hex": "#D99B52"
+        },
+        {
+          "name": "Andalusian Midnight",
+          "hex": "#141B29"
+        }
+      ],
+      "textures": [
+        "hand-painted courtyard watercolour",
+        "terracotta wax seal",
+        "clay scratch-off date medallion",
+        "day-to-night lantern glow"
+      ],
+      "languages": [
+        "EN",
+        "KO",
+        "ES",
+        "FR",
+        "IT",
+        "JA"
+      ],
+      "prices": {
+        "template": 29,
+        "fullSuite": 49,
+        "standard": 79,
+        "concierge": 129
+      },
+      "fromPrice": "$29",
+      "priceAlt": "Template $29 · Full Suite $49 · Custom from $79",
+      "coverCard": {
+        "theme": "solera",
+        "wash": "assets/img/n12-wash.jpg",
+        "washOpacity": 0.7,
+        "lace": null,
+        "lacePos": null,
+        "motif": "patio",
+        "motifImage": "assets/img/n12-motif.jpg",
+        "motifAlt": "Watercolour of the finca's stone arcade and potted geraniums",
+        "bottomImage": null,
+        "namesHtml": "Camila <em>&amp;</em> Mateo",
+        "names": "Camila & Mateo",
+        "mono": "C & M",
+        "date": "18 · 09 · 2027",
+        "foot": "THE FINE RUSTIC",
+        "footNo": "N° 12 · SOLERA PATIO",
+        "swatchBg": "linear-gradient(160deg,#FBF7F0,#F0E3D0 60%,#D8A583)",
+        "deck": {
+          "dx": 648,
+          "dy": 7,
+          "fy": 28,
+          "r": 12.0,
+          "md": 1.8,
+          "mr": -4.2,
+          "fr": 4.4,
+          "z": 8
+        },
+        "couture": {
+          "theme": "n12",
+          "img": "assets/img/couture/n12-solera-patio.png",
+          "eyebrow": "N° 12 · SOLERA PATIO",
+          "names": [
+            "Camila",
+            "&",
+            "Mateo"
+          ],
+          "date": "18 · 09 · 2027",
+          "collabel": "",
+          "foot": ""
+        }
+      },
+      "waxSeal": "assets/img/n12-seal.png",
+      "phone": {
+        "bg": "#FBF7F0",
+        "ink": "#2C221B",
+        "accent": "#B85A3A",
+        "muted": "#6E5E50",
+        "washOpacity": 0.85,
+        "dates": {
+          "en": "Saturday · September 18, 2027",
+          "kr": "2027년 9월 18일 · 토요일",
+          "es": "Sábado · 18 de septiembre de 2027",
+          "fr": "Samedi · 18 septembre 2027",
+          "jp": "2027年9月18日 · 土曜日",
+          "zh": "2027年9月18日 · 星期六"
+        },
+        "places": {
+          "en": "Finca Solera · Sevilla, Spain",
+          "kr": "핀카 솔레라 · 세비야, 스페인",
+          "es": "Finca Solera · Sevilla, España",
+          "fr": "Finca Solera · Séville, Espagne",
+          "jp": "フィンカ・ソレラ · セビージャ、スペイン",
+          "zh": "芬卡·索雷拉 · 西班牙塞维利亚"
+        }
+      },
+      "demoUrl": "https://invites.thefinerustic.com/n12/",
+      "demoLabel": "N° 12 Solera Patio — Live courtyard demo",
       "saveTheDateUrl": null,
       "saveTheDateLabel": null,
       "payhipTemplateUrl": null,

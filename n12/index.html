@@ -1,0 +1,3046 @@
+<!DOCTYPE html>
+<html lang="en" data-mood="day">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Camila &amp; Mateo · N° 12 Solera Patio</title>
+<meta name="description" content="Camila &amp; Mateo invite you to celebrate their wedding at Finca Solera, Seville, on 18 September 2027." />
+<link rel="canonical" href="https://invites.thefinerustic.com/n12/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Camila &amp; Mateo — 18 September 2027" />
+<meta property="og:description" content="Finca Solera · Sevilla, Andalucía" />
+<meta property="og:url" content="https://invites.thefinerustic.com/n12/" />
+<meta property="og:image" content="https://invites.thefinerustic.com/n12/images/n12-patio-day.jpg" />
+<meta name="theme-color" content="#FBF7F0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..600&family=Italianno&family=Tenor+Sans&family=Noto+Serif+KR:wght@300;400&family=Noto+Serif+JP:wght@300;400&display=swap" rel="stylesheet" />
+<style>
+  /* ============================================================
+     N° 12 SOLERA PATIO — Camila & Mateo
+     Mediterranean stone finca courtyard · day → dusk → night
+     ============================================================ */
+
+  @property --bg { syntax: '<color>'; inherits: true; initial-value: #FBF7F0; }
+  @property --bg2 { syntax: '<color>'; inherits: true; initial-value: #F5EEE2; }
+  @property --card { syntax: '<color>'; inherits: true; initial-value: #FFFCF6; }
+  @property --ink { syntax: '<color>'; inherits: true; initial-value: #2C221B; }
+  @property --ink-soft { syntax: '<color>'; inherits: true; initial-value: #6E5E50; }
+  @property --accent { syntax: '<color>'; inherits: true; initial-value: #B85A3A; }
+  @property --line { syntax: '<color>'; inherits: true; initial-value: #DFD2BF; }
+  @property --pill { syntax: '<color>'; inherits: true; initial-value: rgba(251,247,240,.86); }
+  @property --on-accent { syntax: '<color>'; inherits: true; initial-value: #FBF4EA; }
+  @property --outer { syntax: '<color>'; inherits: true; initial-value: #E7DECE; }
+
+  :root {
+    --script: 'Italianno', cursive;
+    --serif: 'Bodoni Moda', 'Noto Serif KR', 'Noto Serif JP', Georgia, serif;
+    --sans: 'Tenor Sans', 'Noto Serif KR', 'Noto Serif JP', sans-serif;
+    --ease: cubic-bezier(.22,1,.36,1);
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .16 0 0 0 0 .12 0 0 0 0 .09 0 0 0 .05 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)'/%3E%3C/svg%3E");
+    --grain-light: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .95 0 0 0 0 .9 0 0 0 0 .82 0 0 0 .085 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23g)'/%3E%3C/svg%3E");
+    --tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='18' viewBox='0 0 36 18'%3E%3Cg fill='none' stroke='%23000' stroke-width='1'%3E%3Cpath d='M18 2.5 L32 9 L18 15.5 L4 9 Z'/%3E%3Cpath d='M18 6.4 L24 9 L18 11.6 L12 9 Z'/%3E%3C/g%3E%3Ccircle cx='18' cy='9' r='1' fill='%23000'/%3E%3Ccircle cx='0' cy='9' r='1' fill='%23000'/%3E%3Ccircle cx='36' cy='9' r='1' fill='%23000'/%3E%3C/svg%3E");
+  }
+
+  html[data-mood="dusk"] {
+    --bg: #3A2B30; --bg2: #46343A; --card: #4C383E;
+    --ink: #F8ECDD; --ink-soft: #D9C2AF; --accent: #E0905E;
+    --line: #6B5259; --pill: rgba(58,43,48,.74); --on-accent: #24130D;
+    --outer: #1F1619;
+  }
+  html[data-mood="night"] {
+    --bg: #141B29; --bg2: #1A2334; --card: #1E2940;
+    --ink: #F4ECE0; --ink-soft: #BDB5A6; --accent: #D99B52;
+    --line: #2E3A53; --pill: rgba(20,27,41,.72); --on-accent: #221407;
+    --outer: #0B101A;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html {
+    background: var(--outer);
+    color: var(--ink);
+    font-family: var(--serif);
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    transition: --bg 1.05s ease, --bg2 1.05s ease, --card 1.05s ease, --ink 1.05s ease,
+                --ink-soft 1.05s ease, --accent 1.05s ease, --line 1.05s ease,
+                --pill 1.05s ease, --on-accent 1.05s ease, --outer 1.05s ease;
+  }
+  body {
+    background: transparent;
+    color: var(--ink);
+    min-height: 100dvh;
+    overflow-x: hidden;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body.locked { overflow: hidden; height: 100dvh; }
+  :lang(ko) body, body:lang(ko) { word-break: keep-all; }
+  html:lang(ko) { word-break: keep-all; }
+  img { display: block; max-width: 100%; }
+  button { font: inherit; color: inherit; }
+  a { color: inherit; }
+  ::selection { background: var(--accent); color: var(--on-accent); }
+
+  .shell {
+    position: relative;
+    width: 100%;
+    max-width: 460px;
+    margin: 0 auto;
+    background: var(--bg);
+    min-height: 100svh;
+    overflow-x: clip;
+  }
+  @media (min-width: 520px) {
+    .shell { box-shadow: 0 0 90px rgba(20, 12, 6, .22); }
+  }
+
+  /* Full-page film grain (light grain appears when the courtyard turns to night) */
+  .film {
+    position: fixed; inset: 0; z-index: 4; pointer-events: none;
+    background: var(--grain-light);
+    opacity: 0; transition: opacity 1.1s ease;
+  }
+  html[data-mood="dusk"] .film { opacity: .35; }
+  html[data-mood="night"] .film { opacity: .55; }
+
+  /* ---------- Shared editorial type ---------- */
+  .micro {
+    font-family: var(--sans);
+    font-size: 9.5px;
+    font-weight: 400;
+    letter-spacing: .32em;
+    text-transform: uppercase;
+    line-height: 1.6;
+  }
+  .eyebrow { color: var(--accent); }
+  .sec-title {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-style: italic;
+    font-size: 42px;
+    line-height: 1.06;
+    letter-spacing: -.005em;
+    margin-top: 12px;
+    color: var(--ink);
+  }
+  .sec-sub {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    margin: 14px auto 0;
+    max-width: 292px;
+  }
+  .section {
+    position: relative;
+    padding: 74px 26px 78px;
+    text-align: center;
+  }
+  .tile-band {
+    height: 18px;
+    margin: 0 24px;
+    background-color: var(--accent);
+    opacity: .5;
+    -webkit-mask: var(--tile) center / 36px 18px repeat-x;
+    mask: var(--tile) center / 36px 18px repeat-x;
+  }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+
+  /* ---------- Fixed UI: language (top right) ---------- */
+  .lang-fab {
+    position: fixed;
+    top: max(14px, env(safe-area-inset-top));
+    right: max(12px, calc((100vw - min(100vw, 460px)) / 2 + 12px));
+    z-index: 80;
+    opacity: 0; pointer-events: none;
+    transition: opacity .7s ease .35s;
+  }
+  body.opened .lang-fab { opacity: 1; pointer-events: auto; }
+  .lang-toggle {
+    display: flex; align-items: center; gap: 7px;
+    padding: 8px 13px 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--pill);
+    -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+    color: var(--ink);
+    font-family: var(--sans); font-size: 9px; letter-spacing: .22em;
+    cursor: pointer;
+  }
+  .caret {
+    width: 5px; height: 5px;
+    border-right: 1px solid currentColor; border-bottom: 1px solid currentColor;
+    transform: rotate(45deg) translate(-1px, -1px);
+    transition: transform .35s var(--ease);
+  }
+  .lang-fab.open .caret { transform: rotate(-135deg) translate(-1px, -1px); }
+  .lang-menu {
+    position: absolute; top: calc(100% + 8px); right: 0;
+    min-width: 138px; padding: 6px;
+    display: none; flex-direction: column;
+    border-radius: 14px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    box-shadow: 0 20px 44px -16px rgba(30, 18, 10, .4);
+  }
+  .lang-fab.open .lang-menu { display: flex; }
+  .lang-opt {
+    border: 0; background: none; text-align: left;
+    padding: 8px 12px; border-radius: 9px;
+    font-family: var(--serif); font-size: 14.5px; color: var(--ink-soft);
+    cursor: pointer; white-space: nowrap;
+    transition: background-color .25s ease, color .25s ease;
+  }
+  .lang-opt:hover, .lang-opt.active { color: var(--ink); background: color-mix(in srgb, var(--accent) 14%, transparent); }
+
+  /* ---------- Fixed UI: day / dusk / night pill ---------- */
+  .mood-pill {
+    position: fixed;
+    left: 50%;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    z-index: 75;
+    display: flex; gap: 2px; padding: 4px;
+    border-radius: 999px;
+    background: var(--pill);
+    border: 1px solid var(--line);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    box-shadow: 0 12px 34px -10px rgba(20, 12, 6, .35);
+    opacity: 0; pointer-events: none;
+    transition: opacity .7s ease .25s;
+    white-space: nowrap;
+  }
+  body.opened .mood-pill { opacity: 1; pointer-events: auto; }
+  .mood-btn {
+    position: relative; overflow: hidden;
+    display: inline-flex; align-items: center; gap: 5px;
+    border: 0; background: transparent;
+    color: var(--ink-soft);
+    font-family: var(--sans); font-size: 8.5px; letter-spacing: .14em; text-transform: uppercase;
+    padding: 7px 10px; border-radius: 999px;
+    cursor: pointer;
+    transition: background-color .45s ease, color .45s ease, transform .24s cubic-bezier(.34, 1.56, .64, 1), box-shadow .4s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .mood-btn > :not(.ripple) { position: relative; z-index: 1; }
+  .mood-btn:active { transform: scale(.9); }
+  .mood-btn.active { background: var(--accent); color: var(--on-accent); }
+  .mood-btn.burst { animation: btnGlow .6s ease; }
+  @keyframes btnGlow {
+    0% { box-shadow: 0 0 0 0 rgba(240, 172, 112, .62); }
+    100% { box-shadow: 0 0 0 11px rgba(240, 172, 112, 0); }
+  }
+
+  /* ---------- Beat 1: Terracotta wax-seal plaster gatefold ---------- */
+  .gate { position: fixed; inset: 0; z-index: 100; display: flex; justify-content: center; overflow: hidden; }
+  .gate-curtain {
+    position: absolute; top: 0; bottom: 0;
+    width: calc((100vw - min(100vw, 460px)) / 2 + 1px);
+    background:
+      radial-gradient(80% 50% at 50% 0%, #f3ecdf, #e6dcc9 60%, #dcd0ba 100%);
+    box-shadow: inset 0 0 80px rgba(120, 80, 45, .14);
+  }
+  .gate-curtain--l { left: 0; }
+  .gate-curtain--r { right: 0; }
+  .gate-stage {
+    position: relative;
+    width: 100%; max-width: 460px; height: 100svh;
+    perspective: 1600px;
+    perspective-origin: 50% 50%;
+    overflow: hidden;
+    background: transparent;
+    box-shadow: 0 0 70px rgba(30, 18, 8, .3);
+  }
+  .gate-door {
+    position: absolute; top: 0; bottom: 0; width: 50%;
+    overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transition: transform 1.4s cubic-bezier(.62, .05, .28, 1);
+    will-change: transform;
+    z-index: 2;
+  }
+  .gate-door--l { left: 0; transform-origin: left center; }
+  .gate-door--r { right: 0; transform-origin: right center; }
+  .gate.open .gate-door--l { transform: rotateY(-118deg); }
+  .gate.open .gate-door--r { transform: rotateY(118deg); }
+  /* paper shadow that deepens as each door swings away */
+  .gate-door::after {
+    content: ''; position: absolute; inset: 0; opacity: 0; pointer-events: none;
+    transition: opacity 1s ease;
+  }
+  .gate-door--l::after { background: linear-gradient(90deg, rgba(28, 15, 8, .02) 30%, rgba(28, 15, 8, .52) 100%); }
+  .gate-door--r::after { background: linear-gradient(270deg, rgba(28, 15, 8, .02) 30%, rgba(28, 15, 8, .52) 100%); }
+  .gate.open .gate-door::after { opacity: 1; }
+
+  .gate-panel {
+    position: absolute; top: 0; bottom: 0; width: 200%;
+    background:
+      var(--grain),
+      radial-gradient(120% 55% at 28% 6%, rgba(255, 251, 242, .95), rgba(255, 251, 242, 0) 64%),
+      radial-gradient(95% 55% at 84% 88%, rgba(196, 124, 82, .20), rgba(196, 124, 82, 0) 70%),
+      linear-gradient(180deg, #f8f1e4 0%, #f1e6d4 48%, #e8dbc6 100%);
+  }
+  .gate-door--l .gate-panel { left: 0; }
+  .gate-door--r .gate-panel { left: -100%; }
+  /* v2 · continuous metallic gold sheen gliding across the plaster gatefold */
+  .gate-sheen {
+    position: absolute; top: -30%; bottom: -30%; left: 0; width: 44%; pointer-events: none;
+    background: linear-gradient(100deg, rgba(255, 244, 222, 0) 0%, rgba(255, 238, 208, .22) 36%, rgba(255, 250, 236, .58) 50%, rgba(255, 238, 208, .22) 64%, rgba(255, 244, 222, 0) 100%);
+    transform: translateX(-220%) skewX(-14deg);
+    mix-blend-mode: soft-light;
+    animation: gateSheen 7.5s cubic-bezier(.42, 0, .28, 1) infinite;
+    will-change: transform;
+  }
+  @keyframes gateSheen {
+    0% { transform: translateX(-220%) skewX(-14deg); }
+    54%, 100% { transform: translateX(440%) skewX(-14deg); }
+  }
+
+  .arch-frame {
+    position: absolute;
+    left: 7.5%; right: 7.5%; top: 5.4%; bottom: 6.4%;
+  }
+  .arch-frame::before, .arch-frame::after {
+    content: ''; position: absolute; inset: 0;
+    border: 1px solid rgba(168, 84, 52, .55);
+    border-radius: 999px 999px 6px 6px;
+  }
+  .arch-frame::before {
+    box-shadow: 0 0 0 1px rgba(255, 252, 246, .55), inset 0 0 0 1px rgba(255, 252, 246, .35),
+                2px 3px 7px rgba(120, 70, 40, .10), inset 1px 1px 0 rgba(255, 250, 240, .5);
+  }
+  .arch-frame::after { inset: 9px; border-color: rgba(168, 84, 52, .30); box-shadow: inset 1px 1px 0 rgba(255, 252, 246, .45); }
+  /* v2 · embossed gold-foil glint travelling around the arch border */
+  .arch-gold {
+    position: absolute; inset: -1px; border-radius: 999px 999px 6px 6px;
+    padding: 1.7px; pointer-events: none;
+    background: linear-gradient(112deg, rgba(212, 160, 96, 0) 30%, rgba(230, 178, 110, .85) 42%, rgba(250, 216, 158, .98) 48%, rgba(255, 240, 206, 1) 50%, rgba(250, 216, 158, .98) 52%, rgba(230, 178, 110, .85) 58%, rgba(212, 160, 96, 0) 70%);
+    background-size: 320% 100%; background-position: 95% 0;
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+    animation: archGold 6.4s cubic-bezier(.4, 0, .3, 1) infinite;
+  }
+  @keyframes archGold {
+    0% { background-position: 95% 0; }
+    58%, 100% { background-position: 5% 0; }
+  }
+  .rosette {
+    position: absolute; left: 50%; top: calc(5.4% + 30px);
+    width: 30px; height: 30px; transform: translateX(-50%);
+    color: #B4583A; opacity: .8;
+  }
+  .rosette svg { width: 100%; height: 100%; display: block; }
+  .gate-seam {
+    position: absolute; left: 50%; top: 0; bottom: 0; width: 24px;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, rgba(74, 42, 22, 0), rgba(74, 42, 22, .13) 50%, rgba(74, 42, 22, 0));
+    mix-blend-mode: multiply;
+    z-index: 4; pointer-events: none;
+    transition: opacity .35s ease;
+  }
+  .gate.open .gate-seam { opacity: 0; }
+
+  .gate-center {
+    position: absolute; inset: 0; z-index: 6;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    text-align: center; padding: 0 10%;
+    transition: opacity .5s ease, transform .5s ease;
+  }
+  .gate.opening .gate-center { opacity: 0; transform: translateY(-9px) scale(.985); transition: opacity .46s ease, transform .46s ease; }
+  .gate-eyebrow { color: #9C5636; letter-spacing: .34em; }
+  .gate-names {
+    margin-top: 15px;
+    font-family: var(--script); font-weight: 400;
+    font-size: clamp(64px, 18.5vw, 80px);
+    line-height: .8;
+    color: #2C221B;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .gate-names .g-amp {
+    font-family: var(--serif); font-style: italic; font-weight: 400;
+    font-size: 26px; line-height: 1; color: #B85A3A;
+    margin: 7px 0 5px;
+  }
+  .gate-rule { width: 44px; height: 1px; background: rgba(184, 90, 58, .55); margin: 20px 0 16px; }
+  .gate-date { font-family: var(--sans); font-size: 10px; letter-spacing: .32em; text-transform: uppercase; color: #5E4C3D; }
+  .gate-place { font-family: var(--serif); font-style: italic; font-size: 16.5px; color: #6E5A49; margin-top: 7px; }
+  .gate-year {
+    position: absolute; left: 50%; bottom: 9.2%; transform: translateX(-50%);
+    font-family: var(--sans); font-size: 8px; letter-spacing: .46em; padding-left: .46em;
+    color: rgba(112, 72, 46, .62);
+  }
+
+  .seal-btn {
+    position: relative; margin-top: 24px; padding: 0; border: 0; background: none;
+    cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform .3s ease, opacity .3s ease;
+  }
+  .gate.opening .seal-btn { transform: scale(.9); opacity: 0; }
+  .seal-svg {
+    width: 112px; height: 112px; display: block;
+    filter: drop-shadow(0 12px 14px rgba(86, 32, 10, .36)) drop-shadow(0 2px 3px rgba(86, 32, 10, .28));
+    transition: transform .45s var(--ease);
+  }
+  .seal-btn:hover .seal-svg { transform: scale(1.05) rotate(-1.6deg); }
+  .seal-btn:active .seal-svg { transform: scale(.9) rotate(-2.4deg); transition: transform .12s cubic-bezier(.34, 1.56, .64, 1); }
+  .seal-btn:active { transform: scale(.97); }
+  /* v2 · warm metallic gold sheen sweeping across the wax seal */
+  .seal-sheen {
+    position: absolute; top: 0; left: 50%; width: 112px; height: 112px; margin-left: -56px;
+    border-radius: 50%; overflow: hidden; pointer-events: none; z-index: 2;
+  }
+  .seal-sheen::before {
+    content: ''; position: absolute; top: -20%; bottom: -20%; left: 0; width: 58%;
+    background: linear-gradient(100deg, rgba(255, 240, 208, 0) 0%, rgba(255, 228, 180, .5) 40%, rgba(255, 250, 236, .92) 50%, rgba(255, 228, 180, .5) 60%, rgba(255, 240, 208, 0) 100%);
+    transform: translateX(-220%) skewX(-16deg);
+    mix-blend-mode: screen;
+    animation: sealSheen 5.4s cubic-bezier(.42, 0, .28, 1) infinite;
+  }
+  @keyframes sealSheen {
+    0% { transform: translateX(-220%) skewX(-16deg); }
+    48%, 100% { transform: translateX(340%) skewX(-16deg); }
+  }
+  .seal-btn:focus-visible { outline: none; }
+  .seal-btn:focus-visible .seal-svg { outline: 2px solid #B85A3A; outline-offset: 5px; border-radius: 50%; }
+  .seal-glow {
+    position: absolute; top: 56px; left: 50%; width: 156px; height: 156px; margin: -78px 0 0 -78px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(214, 118, 72, .48), rgba(214, 118, 72, 0) 68%);
+    animation: sealPulse 3.4s ease-in-out infinite;
+    pointer-events: none;
+  }
+  @keyframes sealPulse {
+    0%, 100% { transform: scale(.88); opacity: .55; }
+    50% { transform: scale(1.12); opacity: 1; }
+  }
+  .seal-mono { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 27px; letter-spacing: .01em; fill: #F9E4CE; }
+  .seal-mono-sh { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 27px; letter-spacing: .01em; fill: rgba(70, 22, 6, .55); }
+  .seal-label {
+    font-family: var(--sans); font-size: 9px; letter-spacing: .34em; text-transform: uppercase;
+    color: #9C4B2C; padding-left: .34em;
+  }
+  .gate-fx {
+    position: absolute; inset: 0; width: 100%; height: 100%; z-index: 7; pointer-events: none;
+  }
+  .gate.done {
+    opacity: 0; visibility: hidden; pointer-events: none;
+    transition: opacity .5s ease, visibility 0s linear .5s;
+  }
+
+  /* ---------- Beat 2: Hero living courtyard ---------- */
+  .hero {
+    position: relative;
+    height: 100svh; min-height: 560px;
+    overflow: hidden;
+    background: var(--bg);
+    isolation: isolate;
+  }
+  .hero-art { position: absolute; inset: 0; will-change: transform; }
+  /* v2 · living courtyard atmosphere canvas (sunbeams, motes, embers, fireflies, lanterns, shooting star) */
+  .hero-atmo { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 1; pointer-events: none; }
+  .hero-layer {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    object-fit: cover; object-position: center;
+    user-select: none; -webkit-user-drag: none;
+  }
+  .hero-night { opacity: 0; transition: opacity 1.15s cubic-bezier(.4, 0, .2, 1); will-change: opacity; }
+  .hero-dusk {
+    position: absolute; inset: 0; opacity: 0; pointer-events: none;
+    transition: opacity 1.15s ease;
+    background:
+      radial-gradient(95% 55% at 74% 12%, rgba(255, 162, 98, .62), rgba(214, 112, 78, .30) 40%, rgba(70, 35, 50, 0) 72%),
+      linear-gradient(180deg, rgba(226, 120, 82, .22) 0%, rgba(60, 30, 45, .22) 100%);
+    mix-blend-mode: soft-light;
+  }
+  html[data-mood="dusk"] .hero-dusk { opacity: 1; }
+  .hero-duskveil {
+    position: absolute; inset: 0; opacity: 0; pointer-events: none; z-index: 1;
+    transition: opacity 1.15s ease;
+    background:
+      linear-gradient(180deg, rgba(48, 27, 42, .62) 0%, rgba(58, 32, 46, .46) 26%, rgba(70, 40, 52, .22) 44%, rgba(60, 34, 44, 0) 60%),
+      linear-gradient(180deg, rgba(190, 96, 66, .16) 0%, rgba(60, 34, 44, .18) 100%);
+  }
+  html[data-mood="dusk"] .hero-duskveil { opacity: 1; }
+  .hero-vignette {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 190px; pointer-events: none; z-index: 2;
+    background: linear-gradient(180deg, transparent, color-mix(in srgb, var(--bg) 82%, transparent));
+  }
+
+  .hero-stars { position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity 1.2s ease; }
+  html[data-mood="dusk"] .hero-stars { opacity: .35; }
+  html[data-mood="night"] .hero-stars { opacity: 1; }
+  .star {
+    position: absolute; border-radius: 50%;
+    background: #F8F1E2;
+    box-shadow: 0 0 4px rgba(248, 241, 226, .85);
+    animation: twinkle var(--t, 4s) ease-in-out var(--dl, 0s) infinite alternate;
+  }
+  @keyframes twinkle {
+    from { opacity: .1; transform: scale(.75); }
+    to { opacity: .95; transform: scale(1.12); }
+  }
+  .hero-bokeh { position: absolute; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity 1.2s ease; mix-blend-mode: screen; }
+  html[data-mood="dusk"] .hero-bokeh { opacity: .5; }
+  html[data-mood="night"] .hero-bokeh { opacity: 1; }
+  .hero-bokeh i {
+    position: absolute; border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 210, 146, .9) 0%, rgba(255, 178, 98, .42) 38%, rgba(255, 170, 90, 0) 70%);
+    filter: blur(5px);
+    animation: bokehGlow var(--t, 6s) ease-in-out var(--dl, 0s) infinite alternate;
+  }
+  @keyframes bokehGlow {
+    from { opacity: .5; transform: scale(.9); }
+    to { opacity: 1; transform: scale(1.1); }
+  }
+
+  .hero-copy {
+    position: absolute; left: 30px; top: max(58px, calc(env(safe-area-inset-top) + 46px));
+    width: 64%; z-index: 3; text-align: left;
+    opacity: 0; transform: translateY(14px); translate: 0 var(--py, 0px);
+    transition: opacity 1.15s ease .18s, transform 1.15s var(--ease) .18s;
+  }
+  body.opened .hero-copy { opacity: 1; transform: none; }
+  .hero-eyebrow { color: var(--accent); }
+  .hero-names {
+    margin-top: 15px;
+    font-family: var(--script); font-weight: 400;
+    font-size: clamp(58px, 17vw, 72px);
+    line-height: .8; letter-spacing: .004em;
+    color: var(--ink);
+  }
+  .hero-names .line { display: block; white-space: nowrap; }
+  .hero-amp {
+    font-family: var(--serif); font-style: italic; font-weight: 400;
+    font-size: 26px; line-height: 1; color: var(--accent);
+    display: inline-block; margin-right: 7px; transform: translateY(-14px);
+  }
+  .hero-date {
+    margin-top: 15px;
+    font-family: var(--sans); font-size: 9.5px; letter-spacing: .26em;
+    text-transform: uppercase; color: var(--ink); opacity: .82;
+  }
+  html[data-mood="dusk"] .hero-copy { text-shadow: 0 0 26px rgba(30, 12, 16, .5); }
+  html[data-mood="night"] .hero-copy { text-shadow: 0 0 28px rgba(8, 12, 24, .7); }
+
+  /* v2 · scroll cue: refined frosted hairline pill floating just above the Day/Dusk/Night toggle */
+  .scroll-cue {
+    position: absolute; left: 50%;
+    bottom: calc(max(14px, env(safe-area-inset-bottom)) + 44px);
+    transform: translateX(-50%);
+    z-index: 3; display: inline-flex; align-items: center; gap: 8px;
+    text-decoration: none; color: var(--ink);
+    font-family: var(--sans); font-size: 8px; letter-spacing: .3em; text-transform: uppercase;
+    padding: 6px 13px 6px 15px;
+    border-radius: 999px;
+    border: 1px solid color-mix(in srgb, var(--ink) 16%, transparent);
+    background: var(--pill);
+    -webkit-backdrop-filter: blur(12px) saturate(1.15); backdrop-filter: blur(12px) saturate(1.15);
+    box-shadow: 0 8px 20px -12px rgba(40, 22, 10, .4), inset 0 1px 0 rgba(255, 255, 255, .32);
+    opacity: 0; transition: opacity 1s ease .95s, background-color .9s ease, color .9s ease, border-color .9s ease;
+    white-space: nowrap;
+  }
+  body.opened .scroll-cue { opacity: 1; }
+  .scroll-cue span { line-height: 1; opacity: .86; padding-left: .3em; }
+  .scroll-cue i {
+    display: block; width: 1px; height: 10px;
+    background: linear-gradient(180deg, currentColor, transparent);
+    transform-origin: top; animation: scrollLine 2.6s ease-in-out infinite;
+    opacity: .78;
+  }
+  @keyframes scrollLine {
+    0% { transform: scaleY(.15); opacity: .35; }
+    45% { transform: scaleY(1); opacity: 1; }
+    55% { transform-origin: bottom; }
+    100% { transform: scaleY(.15); opacity: .35; transform-origin: bottom; }
+  }
+
+  /* ---------- Reveal on scroll (v2: fade + soft rise + micro blur-to-sharp focus pull) ---------- */
+  .reveal { opacity: 0; transform: translateY(26px) scale(.992); filter: blur(7px); }
+  .reveal.in {
+    opacity: 1; transform: none; filter: none;
+    animation: revealIn 1.05s var(--ease) backwards;
+    animation-delay: var(--rd, 0ms);
+  }
+  @keyframes revealIn {
+    0% { opacity: 0; transform: translateY(26px) scale(.992); filter: blur(7px); }
+    62% { opacity: 1; filter: blur(0px); }
+    100% { opacity: 1; transform: none; filter: none; }
+  }
+  /* staggered rows inside revealed blocks */
+  .timeline.in .tl-item {
+    animation: rowIn .76s var(--ease) backwards;
+    animation-delay: calc(var(--i, 0) * 70ms + 240ms);
+  }
+  @keyframes rowIn {
+    0% { opacity: 0; transform: translateY(12px); filter: blur(4px); }
+    100% { opacity: 1; transform: none; filter: none; }
+  }
+  .story-list.in .story-item {
+    animation: rowIn .8s var(--ease) backwards;
+    animation-delay: calc(var(--i, 0) * 95ms + 230ms);
+  }
+
+  /* ---------- Beat 3: Scratch-off sun medallion ---------- */
+  .date-sec { padding-bottom: 70px; }
+  .scratch-hint { margin-top: 18px; color: var(--ink-soft); font-style: italic; font-size: 15px; }
+  .medallion-wrap {
+    position: relative; width: 226px; height: 226px; margin: 30px auto 0;
+    border-radius: 50%;
+  }
+  .medallion-disc {
+    position: absolute; inset: 0; border-radius: 50%; overflow: hidden;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    background: radial-gradient(circle at 50% 40%, #FFFCF4 0%, #F9F0E1 56%, #EFE1CB 100%);
+    box-shadow: inset 0 0 0 1px rgba(184, 90, 58, .38), inset 0 0 0 7px var(--bg),
+                inset 0 0 0 8px rgba(184, 90, 58, .30), inset 0 14px 34px rgba(120, 70, 35, .13);
+  }
+  .medallion-disc::before {
+    content: ''; position: absolute; inset: 0; border-radius: 50%;
+    background: repeating-conic-gradient(from 0deg, rgba(184, 90, 58, .085) 0deg 2.2deg, transparent 2.2deg 12deg);
+    -webkit-mask: radial-gradient(circle, transparent 0 40%, #000 40% 100%);
+    mask: radial-gradient(circle, transparent 0 40%, #000 40% 100%);
+    pointer-events: none;
+  }
+  .disc-sun { width: 17px; height: 17px; color: #B85A3A; margin-bottom: 3px; }
+  .disc-day { font-family: var(--sans); font-size: 8px; letter-spacing: .32em; text-transform: uppercase; color: #9C5636; padding-left: .32em; }
+  .disc-num { font-family: var(--serif); font-weight: 400; font-size: 62px; line-height: 1.02; color: #2C221B; letter-spacing: -.01em; }
+  .disc-month { font-family: var(--serif); font-style: italic; font-size: 18px; line-height: 1.1; color: #7A4A33; }
+  .disc-sep { width: 26px; height: 1px; background: rgba(184, 90, 58, .55); margin: 6px 0 5px; }
+  .disc-year { font-family: var(--sans); font-size: 10.5px; letter-spacing: .38em; padding-left: .38em; color: #4C3B2E; }
+  .medallion-foil {
+    position: absolute; inset: 0; width: 100%; height: 100%;
+    border-radius: 50%;
+    touch-action: none;
+    cursor: crosshair;
+    -webkit-user-select: none; user-select: none;
+    transition: opacity .6s ease;
+    box-shadow: 0 16px 34px -14px rgba(96, 42, 16, .5);
+  }
+  .medallion-foil:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  .medallion-wrap.revealed .medallion-foil { opacity: 0; pointer-events: none; }
+  /* v2 · foil shimmer sheen gliding periodically over the unscratched medallion */
+  .medallion-sheen {
+    position: absolute; inset: 0; border-radius: 50%; pointer-events: none; overflow: hidden;
+    z-index: 2; opacity: 1; transition: opacity .55s ease;
+    box-shadow: inset 0 0 0 1px rgba(255, 236, 200, .30), inset 0 0 22px rgba(255, 226, 170, .16);
+  }
+  .medallion-sheen::before {
+    content: ''; position: absolute; top: -22%; bottom: -22%; left: 0; width: 46%;
+    background: linear-gradient(100deg, rgba(255, 244, 218, 0) 0%, rgba(255, 240, 206, .32) 38%, rgba(255, 252, 240, .86) 50%, rgba(255, 240, 206, .32) 62%, rgba(255, 244, 218, 0) 100%);
+    transform: translateX(-230%) skewX(-18deg);
+    mix-blend-mode: screen;
+    animation: foilSheen 4.8s cubic-bezier(.42, 0, .3, 1) infinite;
+  }
+  @keyframes foilSheen {
+    0% { transform: translateX(-230%) skewX(-18deg); }
+    46%, 100% { transform: translateX(360%) skewX(-18deg); }
+  }
+  .medallion-wrap.revealed .medallion-sheen { opacity: 0; }
+  .medallion-wrap.revealed .medallion-sheen::before { animation-play-state: paused; }
+  /* v2 · glitter flakes + reveal sparkle ring canvas (slightly larger than the medallion) */
+  .medallion-fx {
+    position: absolute; inset: -50px; width: calc(100% + 100px); height: calc(100% + 100px);
+    pointer-events: none; z-index: 3;
+  }
+  .scratch-ctrl { display: flex; align-items: center; justify-content: center; gap: 16px; margin-top: 22px; }
+  .ctrl-dot { width: 3px; height: 3px; border-radius: 50%; background: var(--accent); opacity: .7; }
+  .txt-btn {
+    border: 0; background: none; padding: 3px 0 4px;
+    border-bottom: 1px solid currentColor;
+    font-family: var(--sans); font-size: 9px; letter-spacing: .28em; text-transform: uppercase;
+    color: var(--accent); cursor: pointer;
+    transition: opacity .3s ease;
+  }
+  .txt-btn:hover { opacity: .72; }
+  .date-caption {
+    margin-top: 22px;
+    font-family: var(--sans); font-size: 9.5px; letter-spacing: .26em; text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  /* ---------- Beat 4: ink sprig + story + countdown ---------- */
+  .story-sec { padding-top: 54px; }
+  .sprig-wrap { display: flex; justify-content: center; }
+  .sprig { width: 236px; height: 70px; overflow: visible; color: var(--accent); }
+  .sprig path, .sprig circle {
+    fill: none; stroke: currentColor; stroke-width: 1.15; stroke-linecap: round; stroke-linejoin: round;
+    stroke-dasharray: 1; stroke-dashoffset: 1;
+    transition: stroke-dashoffset 1.05s cubic-bezier(.45, 0, .25, 1);
+    transition-delay: var(--d, 0s);
+  }
+  .sprig circle { stroke-width: 1; }
+  .sprig.drawn path, .sprig.drawn circle { stroke-dashoffset: 0; }
+  .story-script {
+    margin-top: 14px;
+    font-family: var(--script); font-weight: 400; font-size: 58px; line-height: .95;
+    color: var(--ink);
+  }
+  .story-script em { font-family: var(--serif); font-style: italic; font-size: 30px; color: var(--accent); vertical-align: 7px; padding: 0 2px; }
+  .story-list { margin: 34px auto 0; max-width: 310px; text-align: left; }
+  .story-item { position: relative; padding: 0 0 26px 20px; border-left: 1px solid var(--line); }
+  .story-item:last-child { padding-bottom: 4px; }
+  .story-item::before {
+    content: ''; position: absolute; left: -3px; top: 8px; width: 5px; height: 5px; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 0 3px var(--bg);
+  }
+  .story-when { font-family: var(--sans); font-size: 8.5px; letter-spacing: .3em; text-transform: uppercase; color: var(--accent); }
+  .story-head { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 22px; line-height: 1.2; margin-top: 5px; }
+  .story-text { font-size: 15px; line-height: 1.68; color: var(--ink-soft); margin-top: 6px; }
+
+  .countdown { margin-top: 46px; padding: 26px 0 0; border-top: 1px solid var(--line); }
+  .cd-label { color: var(--ink-soft); }
+  .cd-row { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 16px; }
+  .cd-cell { position: relative; }
+  .cd-cell + .cd-cell::before {
+    content: ''; position: absolute; left: 0; top: 12%; bottom: 12%; width: 1px; background: var(--line);
+  }
+  .cd-num {
+    display: block; font-family: var(--serif); font-weight: 400; font-size: 31px; line-height: 1;
+    font-variant-numeric: tabular-nums; letter-spacing: -.01em; color: var(--ink);
+  }
+  .cd-unit { display: block; margin-top: 8px; font-family: var(--sans); font-size: 8px; letter-spacing: .28em; text-transform: uppercase; color: var(--ink-soft); padding-left: .28em; }
+
+  /* ---------- Beat 5: Order of the Day ---------- */
+  .prog-sec { padding-bottom: 68px; }
+  .timeline { position: relative; list-style: none; margin: 30px auto 0; max-width: 350px; text-align: left; }
+  .timeline::before {
+    content: ''; position: absolute; top: 26px; bottom: 26px; left: 70px; width: 1px;
+    background: var(--line);
+  }
+  .tl-item {
+    position: relative; display: grid; grid-template-columns: 56px 28px 1fr; align-items: start;
+    width: 100%; padding: 15px 0; border: 0; background: none; text-align: left; cursor: pointer;
+    color: inherit; -webkit-tap-highlight-color: transparent;
+    border-radius: 10px; overflow: hidden;
+    transition: transform .24s cubic-bezier(.34, 1.56, .64, 1);
+  }
+  .tl-item > :not(.ripple) { position: relative; z-index: 1; }
+  .tl-item:active { transform: scale(.982); }
+  .tl-item.pulsing .tl-node { animation: nodePulse .7s ease; }
+  @keyframes nodePulse {
+    0% { box-shadow: 0 0 0 0 rgba(240, 172, 112, .65); }
+    100% { box-shadow: 0 0 0 15px rgba(240, 172, 112, 0); }
+  }
+  .ripple {
+    position: absolute; border-radius: 50%; pointer-events: none; z-index: 0;
+    transform: translate(-50%, -50%) scale(0);
+    background: radial-gradient(circle, rgba(255, 224, 168, .78) 0%, rgba(255, 194, 124, .34) 42%, rgba(255, 180, 110, 0) 70%);
+    mix-blend-mode: screen;
+    animation: rippleOut .64s cubic-bezier(.2, .7, .25, 1) forwards;
+  }
+  .ripple--amber {
+    background: radial-gradient(circle, rgba(236, 156, 96, .46) 0%, rgba(228, 148, 96, .22) 45%, rgba(224, 144, 94, 0) 70%);
+    mix-blend-mode: normal;
+  }
+  @keyframes rippleOut {
+    from { transform: translate(-50%, -50%) scale(0); opacity: .95; }
+    to { transform: translate(-50%, -50%) scale(1); opacity: 0; }
+  }
+  .tl-time {
+    font-family: var(--serif); font-weight: 400; font-size: 20px; line-height: 1.3;
+    font-variant-numeric: tabular-nums; color: var(--ink-soft);
+    padding-top: 1px;
+  }
+  .tl-axis { position: relative; height: 100%; }
+  .tl-node {
+    position: absolute; left: 50%; top: 9px; width: 9px; height: 9px; margin-left: -4.5px; border-radius: 50%;
+    background: var(--bg); border: 1px solid var(--accent);
+    transition: box-shadow .5s ease, transform .5s ease;
+  }
+  html[data-mood="night"] .tl-node, html[data-mood="dusk"] .tl-node { background: var(--bg); }
+  .tl-body { display: block; padding-left: 6px; }
+  .tl-title {
+    display: block; font-family: var(--sans); font-size: 10px; letter-spacing: .22em; text-transform: uppercase;
+    line-height: 1.75; color: var(--ink);
+  }
+  .tl-note { display: block; font-family: var(--serif); font-style: italic; font-size: 14.5px; line-height: 1.5; color: var(--ink-soft); margin-top: 4px; }
+  .tl-item.active .tl-time { color: var(--accent); }
+  .tl-item.active .tl-title { color: var(--accent); }
+  .tl-item.active .tl-node { background: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 22%, transparent); transform: scale(1.15); }
+  .tl-item.active .tl-note { color: var(--ink); }
+
+  /* ---------- Beat 6: 3D flip cards ---------- */
+  .guests-sec { padding-bottom: 72px; }
+  .flip-stack { display: flex; flex-direction: column; gap: 18px; margin-top: 32px; }
+  .flip {
+    display: block; width: 100%; padding: 0; border: 0; background: none;
+    text-align: center; cursor: pointer; color: inherit;
+    perspective: 1400px; -webkit-tap-highlight-color: transparent;
+  }
+  .flip-inner {
+    display: grid; grid-template-columns: 1fr; grid-template-areas: 'card';
+    transform-style: preserve-3d;
+    transition: transform .95s cubic-bezier(.3, .9, .25, 1);
+  }
+  .flip.flipped .flip-inner { transform: rotateY(180deg); }
+  .face {
+    grid-area: card;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    padding: 32px 26px 48px;
+    overflow: hidden;
+    -webkit-backface-visibility: hidden; backface-visibility: hidden;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    box-shadow: 0 24px 46px -30px rgba(60, 32, 12, .42);
+    position: relative;
+  }
+  /* v2 · specular foil highlight that follows the pointer, plus a light sweep on flip */
+  .face-glint {
+    position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 2;
+    opacity: 0; transition: opacity .45s ease;
+    background: radial-gradient(260px circle at var(--gx, 50%) var(--gy, 50%), rgba(255, 246, 226, .62) 0%, rgba(255, 224, 176, .16) 38%, rgba(255, 220, 170, 0) 64%);
+    mix-blend-mode: soft-light;
+  }
+  .face-sheen {
+    position: absolute; top: -30%; bottom: -30%; left: 0; width: 44%; pointer-events: none; z-index: 2;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 240, 212, .36) 42%, rgba(255, 252, 242, .6) 50%, rgba(255, 240, 212, .36) 58%, rgba(255, 255, 255, 0) 100%);
+    transform: translateX(-190%) skewX(-16deg); opacity: 0; mix-blend-mode: soft-light;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .flip:hover .face-glint { opacity: 1; }
+  }
+  .flip.flashing .face-sheen { animation: faceSweep .95s cubic-bezier(.33, .6, .25, 1) both; }
+  @keyframes faceSweep {
+    0% { transform: translateX(-190%) skewX(-16deg); opacity: 1; }
+    85% { opacity: 1; }
+    100% { transform: translateX(460%) skewX(-16deg); opacity: 0; }
+  }
+  .face::before {
+    content: ''; position: absolute; inset: 6px; border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent);
+    border-radius: 2px; pointer-events: none;
+  }
+  .face-back { transform: rotateY(180deg); }
+  .face-eyebrow { color: var(--accent); }
+  .face-title {
+    font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 29px; line-height: 1.12;
+    margin-top: 10px; color: var(--ink);
+  }
+  .face-sub { font-family: var(--serif); font-style: italic; font-size: 14.5px; line-height: 1.5; color: var(--ink-soft); margin-top: 8px; }
+  .swatches { display: flex; gap: 10px; margin-top: 18px; justify-content: center; }
+  .sw {
+    width: 26px; height: 26px; border-radius: 50%;
+    box-shadow: inset 0 1px 2px rgba(255, 255, 255, .45), inset 0 -2px 4px rgba(0, 0, 0, .25), 0 2px 5px rgba(40, 22, 10, .22);
+    border: 1px solid rgba(255, 252, 245, .55);
+  }
+  .sw-1 { background: #B85A3A; }
+  .sw-2 { background: #6E7350; }
+  .sw-3 { background: #EFE4CE; }
+  .sw-4 { background: #141B29; }
+  .sw-5 { background: #D99B52; }
+  .sw-names { margin-top: 11px; font-family: var(--sans); font-size: 7.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--ink-soft); line-height: 1.8; }
+  .face-text { font-family: var(--serif); font-size: 15px; line-height: 1.7; color: var(--ink-soft); margin-top: 12px; max-width: 290px; }
+  .face-back .face-title { font-size: 22px; margin-top: 0; }
+  .flip-hint {
+    position: absolute; left: 0; right: 0; bottom: 18px;
+    font-family: var(--sans); font-size: 8px; letter-spacing: .3em; text-transform: uppercase;
+    color: var(--accent); padding-left: .3em;
+  }
+
+  /* ---------- Beat 7: Wishes + RSVP ---------- */
+  .wishes-sec { padding-bottom: 60px; }
+  .wishes-sub { margin-top: 16px; font-family: var(--serif); font-style: italic; font-size: 18px; line-height: 1.5; color: var(--ink); }
+  .wishes-toggle {
+    margin-top: 22px; display: inline-flex; align-items: center; gap: 9px;
+    border: 0; background: none; cursor: pointer;
+    font-family: var(--sans); font-size: 9px; letter-spacing: .3em; text-transform: uppercase;
+    color: var(--accent); padding: 4px 0 5px; border-bottom: 1px solid currentColor;
+  }
+  .wishes-toggle .plus { position: relative; width: 9px; height: 9px; flex: none; transition: transform .5s var(--ease); }
+  .wishes-toggle .plus::before, .wishes-toggle .plus::after {
+    content: ''; position: absolute; background: currentColor;
+  }
+  .wishes-toggle .plus::before { left: 0; right: 0; top: 4px; height: 1px; }
+  .wishes-toggle .plus::after { top: 0; bottom: 0; left: 4px; width: 1px; }
+  .wishes.open .wishes-toggle .plus { transform: rotate(135deg); }
+  .wishes-extra { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .7s var(--ease); }
+  .wishes-extra > div { overflow: hidden; }
+  .wishes.open .wishes-extra { grid-template-rows: 1fr; }
+  .wishes-body { max-width: 300px; margin: 20px auto 0; font-size: 15px; line-height: 1.75; color: var(--ink-soft); }
+
+  .rsvp-sec { padding-top: 22px; padding-bottom: 84px; }
+  .rsvp-card {
+    position: relative; text-align: left;
+    padding: 44px 28px 38px;
+    color: #F6E9D8;
+    background:
+      radial-gradient(130% 70% at 18% 0%, #4E2B1E 0%, #31190F 52%, #200F08 100%);
+    border-radius: 3px;
+    box-shadow: 0 34px 64px -34px rgba(30, 10, 4, .7);
+  }
+  .rsvp-card::before {
+    content: ''; position: absolute; inset: 8px; border: 1px solid rgba(228, 180, 126, .34);
+    border-radius: 2px; pointer-events: none;
+  }
+  .rsvp-head { text-align: center; }
+  .rsvp-eyebrow { color: #E3B27E; }
+  .rsvp-title { font-family: var(--serif); font-weight: 400; font-style: italic; font-size: 46px; line-height: 1.05; color: #F8EEDF; margin-top: 10px; }
+  .rsvp-sub { font-family: var(--serif); font-style: italic; font-size: 15px; color: #E2CBB2; margin-top: 10px; }
+  .rsvp-form { margin-top: 30px; }
+  .att-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .att-opt {
+    padding: 13px 8px; border-radius: 999px;
+    border: 1px solid rgba(230, 186, 140, .42); background: transparent; color: #EAD7C1;
+    font-family: var(--sans); font-size: 8.5px; letter-spacing: .16em; text-transform: uppercase; line-height: 1.5;
+    cursor: pointer; transition: background .35s ease, color .35s ease, border-color .35s ease;
+  }
+  .att-opt[aria-pressed="true"] {
+    background: linear-gradient(180deg, #E9BA85, #CE8E52); color: #24130B; border-color: transparent;
+  }
+  .field { margin-top: 24px; }
+  .field-label {
+    display: block; font-family: var(--sans); font-size: 8.5px; letter-spacing: .28em; text-transform: uppercase;
+    color: #DDB588; margin-bottom: 8px;
+  }
+  .text-input {
+    width: 100%; background: transparent; border: 0; border-bottom: 1px solid rgba(230, 190, 150, .34);
+    border-radius: 0; color: #F9EFE1; font-family: var(--serif); font-size: 16.5px; line-height: 1.4;
+    padding: 6px 2px 10px; outline: none; transition: border-color .3s ease; -webkit-appearance: none; appearance: none;
+  }
+  .text-input::placeholder { color: rgba(240, 220, 198, .38); font-style: italic; }
+  .text-input:focus { border-bottom-color: #EDB883; }
+  .stepper { display: flex; align-items: center; gap: 18px; }
+  .step-btn {
+    width: 34px; height: 34px; border-radius: 50%; border: 1px solid rgba(230, 186, 140, .45);
+    background: transparent; color: #F1D9BC; font-size: 18px; line-height: 1; cursor: pointer;
+    display: inline-flex; align-items: center; justify-content: center;
+    transition: background .3s ease, color .3s ease;
+  }
+  .step-btn:hover { background: rgba(230, 186, 140, .16); }
+  .step-val { font-family: var(--serif); font-size: 21px; min-width: 26px; text-align: center; font-variant-numeric: tabular-nums; }
+  .meal-list { display: flex; flex-direction: column; }
+  .meal-opt {
+    display: flex; align-items: center; gap: 12px; width: 100%; padding: 11px 0;
+    border: 0; border-bottom: 1px solid rgba(230, 190, 150, .16); background: none; text-align: left;
+    font-family: var(--serif); font-size: 15.5px; color: #E6D3BC; cursor: pointer;
+    transition: color .3s ease;
+  }
+  .meal-dot {
+    width: 15px; height: 15px; border-radius: 50%; border: 1px solid rgba(232, 190, 146, .55); flex: none;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .meal-dot::after { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #E9B67F; transform: scale(0); transition: transform .3s var(--ease); }
+  .meal-opt[aria-checked="true"] { color: #FFDDAF; }
+  .meal-opt[aria-checked="true"] .meal-dot { border-color: #E9B67F; }
+  .meal-opt[aria-checked="true"] .meal-dot::after { transform: scale(1); }
+  .submit-btn {
+    width: 100%; margin-top: 32px; padding: 18px 12px; border: 0; border-radius: 999px;
+    background: linear-gradient(180deg, #EBBE8A 0%, #CE8D4F 100%);
+    color: #2A150A; font-family: var(--sans); font-size: 10px; letter-spacing: .3em; text-transform: uppercase;
+    cursor: pointer; box-shadow: 0 16px 30px -14px rgba(232, 170, 108, .55);
+    transition: transform .3s ease, filter .3s ease;
+  }
+  .submit-btn:hover { filter: brightness(1.06); }
+  .submit-btn:active { transform: scale(.985); }
+  .rsvp-done { display: none; text-align: center; padding: 26px 0 8px; }
+  .rsvp-card.done .rsvp-form { display: none; }
+  .rsvp-card.done .rsvp-done { display: block; }
+  .done-eyebrow { color: #E3B27E; }
+  .done-title { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 40px; line-height: 1.1; color: #F8EEDF; margin-top: 12px; }
+  .done-msg { font-family: var(--serif); font-size: 16.5px; line-height: 1.65; color: #EAD7C1; margin: 16px auto 0; max-width: 280px; }
+  .rsvp-foot { text-align: center; margin-top: 26px; }
+  .ics-btn {
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 12px 24px; border-radius: 999px; border: 1px solid rgba(228, 182, 128, .5);
+    background: transparent; color: #F1D8BA; cursor: pointer;
+    font-family: var(--sans); font-size: 9px; letter-spacing: .26em; text-transform: uppercase;
+    transition: background .3s ease, border-color .3s ease;
+  }
+  .ics-btn:hover { background: rgba(230, 186, 140, .13); border-color: rgba(238, 198, 150, .8); }
+  .ics-btn svg { width: 13px; height: 13px; flex: none; }
+
+  footer { padding: 8px 26px 112px; text-align: center; }
+  .foot-names { font-family: var(--script); font-size: 46px; line-height: 1; color: var(--ink); }
+  .foot-brand { margin-top: 14px; font-family: var(--sans); font-size: 8.5px; letter-spacing: .32em; text-transform: uppercase; color: var(--ink-soft); }
+  .foot-link {
+    display: inline-block; margin-top: 16px; padding-bottom: 3px;
+    font-family: var(--sans); font-size: 8.5px; letter-spacing: .3em; text-transform: uppercase;
+    color: var(--accent); text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  }
+
+  /* ---------- Reduced motion ---------- */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: .001ms !important; animation-iteration-count: 1 !important;
+      animation-delay: 0s !important;
+      transition-duration: .001ms !important; transition-delay: 0s !important;
+    }
+    .reveal { opacity: 1; transform: none; filter: none; animation: none !important; }
+    .timeline.in .tl-item, .story-list.in .story-item { animation: none !important; opacity: 1; transform: none; filter: none; }
+    .sprig path, .sprig circle { stroke-dashoffset: 0; }
+    .hero-copy { opacity: 1; transform: none; }
+    .scroll-cue { opacity: 1; }
+    .medallion-sheen::before, .seal-sheen::before, .arch-gold, .gate-sheen, .face-sheen { animation: none !important; opacity: 0 !important; }
+  }
+
+  @media (max-width: 350px) {
+    .section { padding-left: 20px; padding-right: 20px; }
+    .sec-title { font-size: 36px; }
+    .medallion-wrap { width: 204px; height: 204px; }
+    .mood-btn { padding: 7px 8px; font-size: 8px; }
+    .tl-item { grid-template-columns: 52px 26px 1fr; }
+    .timeline::before { left: 65px; }
+  }
+</style>
+</head>
+<body class="locked" data-opened="false">
+
+  <div class="film" aria-hidden="true"></div>
+
+  <!-- ============ BEAT 1 · Terracotta wax-seal plaster gatefold ============ -->
+  <div class="gate" id="gate" role="dialog" aria-modal="true" aria-label="Wedding invitation cover">
+    <div class="gate-curtain gate-curtain--l" aria-hidden="true"></div>
+    <div class="gate-curtain gate-curtain--r" aria-hidden="true"></div>
+    <div class="gate-stage" id="gateStage">
+      <div class="gate-door gate-door--l" aria-hidden="true">
+        <div class="gate-panel">
+          <i class="gate-sheen" aria-hidden="true"></i>
+          <div class="arch-frame"><i class="arch-gold" aria-hidden="true"></i></div>
+          <div class="rosette">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width=".9">
+              <path d="M16 2.5 L18.6 12.4 L27.5 16 L18.6 19.6 L16 29.5 L13.4 19.6 L4.5 16 L13.4 12.4 Z"/>
+              <path d="M16 7.4 L17.9 14.1 L24.6 16 L17.9 17.9 L16 24.6 L14.1 17.9 L7.4 16 L14.1 14.1 Z" transform="rotate(45 16 16)"/>
+              <circle cx="16" cy="16" r="1.5" fill="currentColor" stroke="none"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="gate-door gate-door--r" aria-hidden="true">
+        <div class="gate-panel">
+          <i class="gate-sheen" aria-hidden="true"></i>
+          <div class="arch-frame"><i class="arch-gold" aria-hidden="true"></i></div>
+          <div class="rosette">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width=".9">
+              <path d="M16 2.5 L18.6 12.4 L27.5 16 L18.6 19.6 L16 29.5 L13.4 19.6 L4.5 16 L13.4 12.4 Z"/>
+              <path d="M16 7.4 L17.9 14.1 L24.6 16 L17.9 17.9 L16 24.6 L14.1 17.9 L7.4 16 L14.1 14.1 Z" transform="rotate(45 16 16)"/>
+              <circle cx="16" cy="16" r="1.5" fill="currentColor" stroke="none"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="gate-seam" aria-hidden="true"></div>
+
+      <div class="gate-center" id="gateCenter">
+        <p class="micro gate-eyebrow" data-i18n="gateEyebrow">Together with their families</p>
+        <div class="gate-names">
+          <span>Camila</span>
+          <span class="g-amp" aria-hidden="true">&amp;</span>
+          <span>Mateo</span>
+        </div>
+        <div class="gate-rule" aria-hidden="true"></div>
+        <p class="gate-date" data-i18n="gateDate">18 · September · 2027</p>
+        <p class="gate-place" data-i18n="gatePlace">Finca Solera · Sevilla</p>
+        <button class="seal-btn" id="sealBtn" type="button" aria-label="Open invitation" data-i18n-aria="openInvite">
+          <span class="seal-sheen" aria-hidden="true"></span>
+          <span class="seal-glow" aria-hidden="true"></span>
+          <svg class="seal-svg" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="waxG" cx="36%" cy="28%" r="82%">
+                <stop offset="0" stop-color="#e39164"/>
+                <stop offset=".34" stop-color="#c6643b"/>
+                <stop offset=".68" stop-color="#a44a27"/>
+                <stop offset="1" stop-color="#7c3014"/>
+              </radialGradient>
+              <filter id="waxEdge" x="-16%" y="-16%" width="132%" height="132%">
+                <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="2" seed="11" result="n"/>
+                <feDisplacementMap in="SourceGraphic" in2="n" scale="5"/>
+              </filter>
+            </defs>
+            <g filter="url(#waxEdge)">
+              <circle cx="60" cy="60" r="48.5" fill="url(#waxG)"/>
+            </g>
+            <circle cx="60" cy="60" r="42" fill="none" stroke="rgba(255,226,200,.42)" stroke-width="1.7"/>
+            <circle cx="60" cy="61.6" r="42" fill="none" stroke="rgba(70,22,6,.45)" stroke-width="1.4"/>
+            <circle cx="60" cy="60" r="36.5" fill="none" stroke="rgba(70,22,6,.32)" stroke-width=".8"/>
+            <text x="61" y="70.6" text-anchor="middle" class="seal-mono-sh">C&amp;M</text>
+            <text x="60" y="69" text-anchor="middle" class="seal-mono">C&amp;M</text>
+          </svg>
+          <span class="seal-label" data-i18n="openInvite">Open invitation</span>
+        </button>
+        <p class="gate-year" aria-hidden="true">MMXXVII</p>
+      </div>
+      <canvas class="gate-fx" id="sealFx" aria-hidden="true"></canvas>
+    </div>
+  </div>
+
+  <!-- ============ Fixed UI ============ -->
+  <div class="lang-fab" id="langFab">
+    <button class="lang-toggle" id="langToggle" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Language" data-i18n-aria="langAria">
+      <span id="langCur">EN</span><i class="caret" aria-hidden="true"></i>
+    </button>
+    <div class="lang-menu" id="langMenu" role="listbox" aria-label="Language">
+      <button class="lang-opt active" type="button" role="option" data-lang="en" aria-selected="true">English</button>
+      <button class="lang-opt" type="button" role="option" data-lang="ko" aria-selected="false">한국어</button>
+      <button class="lang-opt" type="button" role="option" data-lang="es" aria-selected="false">Español</button>
+      <button class="lang-opt" type="button" role="option" data-lang="fr" aria-selected="false">Français</button>
+      <button class="lang-opt" type="button" role="option" data-lang="it" aria-selected="false">Italiano</button>
+      <button class="lang-opt" type="button" role="option" data-lang="ja" aria-selected="false">日本語</button>
+    </div>
+  </div>
+
+  <nav class="mood-pill" id="moodPill" aria-label="Courtyard light" data-i18n-aria="moodGroupAria">
+    <button class="mood-btn active" type="button" data-mood="day" aria-pressed="true" aria-label="Day" data-i18n-aria="moodAriaDay">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2.6v2.6M12 18.8v2.6M2.6 12h2.6M18.8 12h2.6M5.4 5.4l1.8 1.8M16.8 16.8l1.8 1.8M18.6 5.4l-1.8 1.8M7.2 16.8l-1.8 1.8"/></svg>
+      <span data-i18n="moodDay">Sun</span>
+    </button>
+    <button class="mood-btn" type="button" data-mood="dusk" aria-pressed="false" aria-label="Dusk" data-i18n-aria="moodAriaDusk">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="7.6"/><path d="M12 4.4a7.6 7.6 0 0 1 0 15.2z" fill="currentColor" stroke="none"/></svg>
+      <span data-i18n="moodDusk">Dusk</span>
+    </button>
+    <button class="mood-btn" type="button" data-mood="night" aria-pressed="false" aria-label="Night" data-i18n-aria="moodAriaNight">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20.4 14.9A8.6 8.6 0 1 1 9.1 3.6a6.9 6.9 0 0 0 11.3 11.3z"/></svg>
+      <span data-i18n="moodNight">Night</span>
+    </button>
+  </nav>
+
+  <!-- ============ MAIN INVITATION ============ -->
+  <main class="shell" id="invite">
+
+    <!-- ============ BEAT 2 · Living courtyard hero ============ -->
+    <header class="hero" id="hero">
+      <div class="hero-art">
+        <img class="hero-layer hero-day" id="heroDay" src="images/n12-patio-day.jpg" width="756" height="1344" alt="Watercolour and ink sketch of a sunlit Mediterranean stone finca courtyard with olive tree, arches and terracotta pots" />
+        <img class="hero-layer hero-night" id="heroNight" src="images/n12-patio-night.jpg" width="756" height="1344" alt="" />
+        <div class="hero-dusk" aria-hidden="true"></div>
+        <div class="hero-duskveil" aria-hidden="true"></div>
+        <div class="hero-stars" id="heroStars" aria-hidden="true"></div>
+        <div class="hero-bokeh" aria-hidden="true">
+          <i style="left:-2%; top:55%; width:42px; height:42px; --t:5.6s; --dl:-.8s"></i>
+          <i style="left:27%; top:47.5%; width:24px; height:24px; --t:6.4s; --dl:-2.4s"></i>
+          <i style="left:34%; top:51.5%; width:30px; height:30px; --t:7.2s; --dl:-1.2s"></i>
+          <i style="left:44%; top:50%; width:34px; height:34px; --t:5.9s; --dl:-3.1s"></i>
+          <i style="left:53%; top:48.5%; width:36px; height:36px; --t:6.8s; --dl:-.4s"></i>
+          <i style="left:65%; top:46.5%; width:30px; height:30px; --t:7.4s; --dl:-2.1s"></i>
+          <i style="left:52%; top:60.5%; width:30px; height:30px; --t:6.1s; --dl:-1.6s"></i>
+          <i style="left:82%; top:58.5%; width:34px; height:34px; --t:5.4s; --dl:-2.9s"></i>
+          <i style="left:97%; top:57.5%; width:26px; height:26px; --t:6.6s; --dl:-.9s"></i>
+        </div>
+        <canvas class="hero-atmo" id="heroAtmo" aria-hidden="true"></canvas>
+      </div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="hero-copy">
+        <p class="micro hero-eyebrow" data-i18n="heroEyebrow">A finca in Andalusia</p>
+        <p class="hero-names">
+          <span class="line">Camila</span>
+          <span class="line"><em class="hero-amp">&amp;</em>Mateo</span>
+        </p>
+        <p class="hero-date" data-i18n="heroDate">18 · IX · 2027 — Sevilla</p>
+      </div>
+
+      <a class="scroll-cue" id="scrollCue" href="#date">
+        <span data-i18n="scroll">Scroll</span>
+        <i aria-hidden="true"></i>
+      </a>
+    </header>
+
+    <!-- ============ BEAT 3 · Scratch-off sun medallion ============ -->
+    <section class="section date-sec" id="date">
+      <div class="tile-band" aria-hidden="true" style="margin-bottom:44px"></div>
+      <div class="reveal">
+        <p class="micro eyebrow" data-i18n="dateEyebrow">Save the date</p>
+        <h2 class="sec-title" data-i18n="dateTitle">The Day</h2>
+        <p class="scratch-hint" data-i18n="scratchHint">Scratch the clay with your finger</p>
+      </div>
+
+      <div class="medallion-wrap reveal" id="medallionWrap">
+        <div class="medallion-disc">
+          <svg class="disc-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="3.4"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5.6 5.6l1.7 1.7M16.7 16.7l1.7 1.7M18.4 5.6l-1.7 1.7M7.3 16.7l-1.7 1.7"/></svg>
+          <span class="disc-day" data-i18n="lblSaturday">Saturday</span>
+          <span class="disc-num">18</span>
+          <span class="disc-month" data-i18n="lblMonth">Sept.</span>
+          <span class="disc-sep" aria-hidden="true"></span>
+          <span class="disc-year">2027</span>
+        </div>
+        <canvas class="medallion-foil" id="scratchCanvas" tabindex="0" role="img" aria-label="Scratch to reveal the date" data-i18n-aria="scratchAria"></canvas>
+        <div class="medallion-sheen" id="foilSheen" aria-hidden="true"></div>
+        <canvas class="medallion-fx" id="foilFx" aria-hidden="true"></canvas>
+      </div>
+
+      <div class="scratch-ctrl reveal">
+        <button class="txt-btn" id="revealAll" type="button" data-i18n="btnRevealAll">Reveal all</button>
+        <span class="ctrl-dot" aria-hidden="true"></span>
+        <button class="txt-btn" id="scratchAgain" type="button" data-i18n="btnScratchAgain">Scratch again</button>
+      </div>
+      <p class="date-caption reveal" data-i18n="dateCaption">Saturday · 17:00 · Finca Solera, Sevilla</p>
+    </section>
+
+    <!-- ============ BEAT 4 · Ink sprig divider + story + countdown ============ -->
+    <section class="section story-sec" id="story">
+      <div class="sprig-wrap reveal">
+        <svg class="sprig" id="sprig" viewBox="0 0 280 84" aria-hidden="true">
+          <path d="M13 61 C 55 45, 96 61, 140 49 S 216 34, 265 21" pathLength="1" style="--d:.02s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(42 51) rotate(-44)" style="--d:.18s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(50 53) rotate(40) scale(.84)" style="--d:.27s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(78 52) rotate(-42)" style="--d:.36s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(86 55) rotate(40) scale(.84)" style="--d:.45s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(114 51) rotate(-40)" style="--d:.54s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(122 54) rotate(40) scale(.84)" style="--d:.63s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(150 45) rotate(-38)" style="--d:.72s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(158 48) rotate(40) scale(.84)" style="--d:.81s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(186 38) rotate(-36)" style="--d:.9s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(194 41) rotate(40) scale(.84)" style="--d:.99s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(220 31) rotate(-34)" style="--d:1.08s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(228 34) rotate(40) scale(.82)" style="--d:1.17s"/>
+          <path d="M0 0 C 6 -9, 18 -11, 29 -4 C 20 4, 8 5, 0 0" pathLength="1" transform="translate(252 22) rotate(-24) scale(.95)" style="--d:1.26s"/>
+          <circle cx="106" cy="61" r="3.4" pathLength="1" style="--d:1.15s"/>
+          <circle cx="172" cy="52" r="3" pathLength="1" style="--d:1.25s"/>
+          <circle cx="242" cy="37" r="2.8" pathLength="1" style="--d:1.35s"/>
+        </svg>
+      </div>
+
+      <div class="reveal">
+        <p class="micro eyebrow" style="margin-top:26px" data-i18n="storyEyebrow">Our story</p>
+        <h2 class="story-script">Camila <em>&amp;</em> Mateo</h2>
+      </div>
+
+      <div class="story-list reveal">
+        <div class="story-item">
+          <p class="story-when" data-i18n="story1Title">Triana · Summer 2021</p>
+          <h3 class="story-head" data-i18n="story1Head">The terrace above the river</h3>
+          <p class="story-text" data-i18n="story1Text">A friend’s terrace above the river, a borrowed guitar, and a glass of rebujito shared until the candles burned low.</p>
+        </div>
+        <div class="story-item">
+          <p class="story-when" data-i18n="story2Title">Between two cities · 2022–2025</p>
+          <h3 class="story-head" data-i18n="story2Head">Early trains and long letters</h3>
+          <p class="story-text" data-i18n="story2Text">Camila in Sevilla, Mateo in Madrid — three years of early trains, long letters and Sunday markets in the Alameda.</p>
+        </div>
+        <div class="story-item">
+          <p class="story-when" data-i18n="story3Title">The olive grove · April 2026</p>
+          <h3 class="story-head" data-i18n="story3Head">Under the oldest olive tree</h3>
+          <p class="story-text" data-i18n="story3Text">With a ring his grandmother had kept for sixty years, Mateo asked Camila to stay for good.</p>
+        </div>
+      </div>
+
+      <div class="countdown reveal">
+        <p class="micro cd-label" id="cdLabel" data-i18n="countdownLabel">Until the ceremony</p>
+        <div class="cd-row" id="cdRow">
+          <div class="cd-cell"><span class="cd-num" id="cdDays">000</span><span class="cd-unit" data-i18n="cdDays">Days</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cdHours">00</span><span class="cd-unit" data-i18n="cdHours">Hours</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cdMins">00</span><span class="cd-unit" data-i18n="cdMins">Minutes</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cdSecs">00</span><span class="cd-unit" data-i18n="cdSecs">Seconds</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="tile-band" aria-hidden="true"></div>
+
+    <!-- ============ BEAT 5 · Order of the Day ============ -->
+    <section class="section prog-sec" id="timeline">
+      <div class="reveal">
+        <p class="micro eyebrow" data-i18n="progEyebrow">The day unfolds</p>
+        <h2 class="sec-title" data-i18n="progTitle">Order of the Day</h2>
+        <p class="sec-sub" data-i18n="progSub">Tap a moment to follow the light from afternoon to midnight</p>
+      </div>
+      <ol class="timeline reveal" id="timelineList">
+        <li><button class="tl-item" type="button" data-tl="day" data-i="0">
+          <span class="tl-time">17:00</span><span class="tl-axis"><i class="tl-node"></i></span>
+          <span class="tl-body"><span class="tl-title" data-i18n="t1Title">Ceremony in the Olive Court</span><span class="tl-note" data-i18n="t1Note">Beneath the oldest olive tree, in the warm afternoon sun.</span></span>
+        </button></li>
+        <li><button class="tl-item" type="button" data-tl="day" data-i="1">
+          <span class="tl-time">18:15</span><span class="tl-axis"><i class="tl-node"></i></span>
+          <span class="tl-body"><span class="tl-title" data-i18n="t2Title">Vermouth &amp; Guitar</span><span class="tl-note" data-i18n="t2Note">Cold sherry, salmorejo and flamenco strings on the patio.</span></span>
+        </button></li>
+        <li><button class="tl-item" type="button" data-tl="dusk" data-i="2">
+          <span class="tl-time">20:00</span><span class="tl-axis"><i class="tl-node"></i></span>
+          <span class="tl-body"><span class="tl-title" data-i18n="t3Title">Candlelit Dinner under the Arches</span><span class="tl-note" data-i18n="t3Note">One long table beneath the stone arcade, lit only by candles.</span></span>
+        </button></li>
+        <li><button class="tl-item" type="button" data-tl="night" data-i="3">
+          <span class="tl-time">22:00</span><span class="tl-axis"><i class="tl-node"></i></span>
+          <span class="tl-body"><span class="tl-title" data-i18n="t4Title">First Dance &amp; Lanterns</span><span class="tl-note" data-i18n="t4Note">Strings of light across the courtyard, and the first waltz under them.</span></span>
+        </button></li>
+        <li><button class="tl-item" type="button" data-tl="night" data-i="4">
+          <span class="tl-time">00:30</span><span class="tl-axis"><i class="tl-node"></i></span>
+          <span class="tl-body"><span class="tl-title" data-i18n="t5Title">Espresso &amp; Churros</span><span class="tl-note" data-i18n="t5Note">For the ones who never want the night to end.</span></span>
+        </button></li>
+      </ol>
+    </section>
+
+    <div class="tile-band" aria-hidden="true"></div>
+
+    <!-- ============ BEAT 6 · 3D flip cards ============ -->
+    <section class="section guests-sec" id="guests">
+      <div class="reveal">
+        <p class="micro eyebrow" data-i18n="guestsEyebrow">For the guests</p>
+        <h2 class="sec-title" data-i18n="guestsTitle">Before You Come</h2>
+      </div>
+
+      <div class="flip-stack">
+        <!-- Dress code -->
+        <button class="flip reveal" type="button" aria-pressed="false">
+          <span class="flip-inner">
+            <span class="face face-front">
+              <span class="micro face-eyebrow" data-i18n="dressFrontEyebrow">What to wear</span>
+              <span class="face-title" data-i18n="dressFrontTitle">Mediterranean Linen</span>
+              <span class="face-sub" data-i18n="dressFrontSub">Evening earth tones · flat shoes</span>
+              <span class="swatches" aria-hidden="true">
+                <i class="sw sw-1"></i><i class="sw sw-2"></i><i class="sw sw-3"></i><i class="sw sw-4"></i><i class="sw sw-5"></i>
+              </span>
+              <span class="sw-names" data-i18n="swatches">Terracotta · Olive · Ivory · Midnight · Amber</span>
+              <span class="flip-hint" data-i18n="flipHint">Tap to flip</span>
+              <i class="face-glint" aria-hidden="true"></i><i class="face-sheen" aria-hidden="true"></i>
+            </span>
+            <span class="face face-back">
+              <span class="micro face-eyebrow" data-i18n="dressBackTitle">Dress Code</span>
+              <span class="face-text" data-i18n="dressBackText">Linen, raw silk and open collars. Terracotta, olive, ivory and midnight — September evenings cool quickly in the patio, so bring a light shawl or jacket.</span>
+              <span class="flip-hint" data-i18n="flipBack">Tap to turn back</span>
+              <i class="face-glint" aria-hidden="true"></i><i class="face-sheen" aria-hidden="true"></i>
+            </span>
+          </span>
+        </button>
+
+        <!-- Travel & stay -->
+        <button class="flip reveal" type="button" aria-pressed="false">
+          <span class="flip-inner">
+            <span class="face face-front">
+              <span class="micro face-eyebrow" data-i18n="travelFrontEyebrow">Getting there · Stay</span>
+              <span class="face-title" data-i18n="travelFrontTitle">To the Finca</span>
+              <span class="face-sub" data-i18n="travelFrontSub">Seville Airport (SVQ) · 35 min</span>
+              <span class="flip-hint" data-i18n="flipHint">Tap to flip</span>
+              <i class="face-glint" aria-hidden="true"></i><i class="face-sheen" aria-hidden="true"></i>
+            </span>
+            <span class="face face-back">
+              <span class="micro face-eyebrow" data-i18n="travelBackTitle">Getting There &amp; Stay</span>
+              <span class="face-text" data-i18n="travelBackText">SVQ is 35 minutes by car. Courtesy shuttles leave the Palacio Alcázar at 16:00. Two cortijos near the finca: Cortijo del Olivar (15 rooms, 8 min) and Hacienda Los Naranjos (10 rooms, 12 min). Mention Solera Patio when you book.</span>
+              <span class="flip-hint" data-i18n="flipBack">Tap to turn back</span>
+              <i class="face-glint" aria-hidden="true"></i><i class="face-sheen" aria-hidden="true"></i>
+            </span>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <div class="tile-band" aria-hidden="true"></div>
+
+    <!-- ============ BEAT 7 · Wishes + RSVP ============ -->
+    <section class="section wishes-sec wishes" id="wishes">
+      <div class="reveal">
+        <p class="micro eyebrow" data-i18n="wishesEyebrow">With all our love</p>
+        <h2 class="sec-title" data-i18n="wishesTitle">Wishes &amp; Gifts</h2>
+        <p class="wishes-sub" data-i18n="wishesSub">Your presence is our greatest gift.</p>
+        <button class="wishes-toggle" id="wishesToggle" type="button" aria-expanded="false" aria-controls="wishesExtra">
+          <span data-i18n="wishesToggle">A note on gifts</span><i class="plus" aria-hidden="true"></i>
+        </button>
+        <div class="wishes-extra" id="wishesExtra">
+          <div><p class="wishes-body" data-i18n="wishesBody">We are slowly restoring an old finca, so please — no boxed gifts. If you would like to leave something behind, a small fund for our honeymoon among the olive terraces of Axarquía will wait in the letter box beside the fountain.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section rsvp-sec" id="rsvp">
+      <div class="rsvp-card reveal" id="rsvpCard">
+        <div class="rsvp-head">
+          <p class="micro rsvp-eyebrow" data-i18n="rsvpEyebrow">Please reply by 1 August 2027</p>
+          <h2 class="rsvp-title" data-i18n="rsvpTitle">RSVP</h2>
+          <p class="rsvp-sub" data-i18n="rsvpSub">We cannot wait to celebrate with you.</p>
+        </div>
+
+        <form class="rsvp-form" id="rsvpForm" novalidate>
+          <div class="field">
+            <span class="field-label" data-i18n="fAttend">Will you join us?</span>
+            <div class="att-row" role="group">
+              <button class="att-opt" type="button" data-att="yes" aria-pressed="true" data-i18n="optYes">Joyfully accepts</button>
+              <button class="att-opt" type="button" data-att="no" aria-pressed="false" data-i18n="optNo">Regretfully declines</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="guestName" data-i18n="fName">Full name</label>
+            <input class="text-input" id="guestName" name="name" type="text" autocomplete="name" required placeholder="Your name" data-i18n-ph="fNamePh" />
+          </div>
+
+          <div class="field" id="guestField">
+            <span class="field-label" data-i18n="fGuests">Number of guests</span>
+            <div class="stepper">
+              <button class="step-btn" type="button" id="stepMinus" aria-label="Decrease">−</button>
+              <span class="step-val" id="guestCount">2</span>
+              <button class="step-btn" type="button" id="stepPlus" aria-label="Increase">+</button>
+            </div>
+          </div>
+
+          <div class="field" id="mealField">
+            <span class="field-label" data-i18n="fMeal">Menu preference</span>
+            <div class="meal-list" role="radiogroup" aria-label="Menu preference">
+              <button class="meal-opt" type="button" role="radio" aria-checked="true" data-meal="lamb"><i class="meal-dot"></i><span data-i18n="meal1">Fire-roasted lamb</span></button>
+              <button class="meal-opt" type="button" role="radio" aria-checked="false" data-meal="fish"><i class="meal-dot"></i><span data-i18n="meal2">Sea bream in salt</span></button>
+              <button class="meal-opt" type="button" role="radio" aria-checked="false" data-meal="garden"><i class="meal-dot"></i><span data-i18n="meal3">Garden plate (vegetarian)</span></button>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="guestSong" data-i18n="fSong">A song for the dance floor</label>
+            <input class="text-input" id="guestSong" name="song" type="text" placeholder="Optional — we'll try to play it" data-i18n-ph="fSongPh" />
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="guestNote" data-i18n="fNote">Dietary notes or a message</label>
+            <input class="text-input" id="guestNote" name="note" type="text" placeholder="Optional" data-i18n-ph="fNotePh" />
+          </div>
+
+          <button class="submit-btn" type="submit" data-i18n="btnSend">Send reply</button>
+        </form>
+
+        <div class="rsvp-done" id="rsvpDone" role="status" aria-live="polite">
+          <p class="micro done-eyebrow" data-i18n="rsvpDoneEyebrow">Reply received</p>
+          <p class="done-title" data-i18n="rsvpThanksTitle">Thank you</p>
+          <p class="done-msg" id="doneMsg"></p>
+        </div>
+
+        <div class="rsvp-foot">
+          <button class="ics-btn" id="icsBtn" type="button" aria-label="Download calendar file" data-i18n-aria="icsAria">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="1.6"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg>
+            <span data-i18n="btnIcs">Add to calendar</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="tile-band" aria-hidden="true" style="margin:0 auto 34px; max-width:180px"></div>
+      <div class="foot-names">Camila &amp; Mateo</div>
+      <div class="foot-brand">The Fine Rustic Invitations</div>
+      <a class="foot-link" href="mailto:thefinerustic@gmail.com?subject=N%C2%B0%2012%20Solera%20Patio%20Inquiry" data-i18n="footInquiries">Inquiries</a>
+    </footer>
+  </main>
+
+<script>
+(() => {
+  'use strict';
+
+  /* ============================================================
+     i18n — 6 languages · every visible word lives here
+     ============================================================ */
+  const I18N = {
+    en: {
+      gateEyebrow: 'Together with their families',
+      gateDate: '18 · September · 2027',
+      gatePlace: 'Finca Solera · Sevilla',
+      openInvite: 'Open invitation',
+      heroEyebrow: 'A finca in Andalusia',
+      heroDate: '18 · IX · 2027 — Sevilla',
+      scroll: 'Scroll',
+      moodDay: 'Sun', moodDusk: 'Dusk', moodNight: 'Night',
+      moodAriaDay: 'Daylight', moodAriaDusk: 'Dusk', moodAriaNight: 'Night',
+      moodGroupAria: 'Courtyard light', langAria: 'Language',
+      dateEyebrow: 'Save the date', dateTitle: 'The Day',
+      scratchHint: 'Scratch the clay with your finger',
+      scratchAria: 'Scratch to reveal the date',
+      btnRevealAll: 'Reveal all', btnScratchAgain: 'Scratch again',
+      lblSaturday: 'Saturday', lblMonth: 'Sept.',
+      dateCaption: 'Saturday · 17:00 · Finca Solera, Sevilla',
+      storyEyebrow: 'Our story',
+      story1Title: 'Triana · Summer 2021', story1Head: 'The terrace above the river',
+      story1Text: 'A friend’s terrace above the river, a borrowed guitar, and a glass of rebujito shared until the candles burned low.',
+      story2Title: 'Between two cities · 2022–2025', story2Head: 'Early trains and long letters',
+      story2Text: 'Camila in Sevilla, Mateo in Madrid — three years of early trains, long letters and Sunday markets in the Alameda.',
+      story3Title: 'The olive grove · April 2026', story3Head: 'Under the oldest olive tree',
+      story3Text: 'With a ring his grandmother had kept for sixty years, Mateo asked Camila to stay for good.',
+      countdownLabel: 'Until the ceremony',
+      cdDays: 'Days', cdHours: 'Hours', cdMins: 'Minutes', cdSecs: 'Seconds',
+      cdDone: 'Today is the day',
+      progEyebrow: 'The day unfolds', progTitle: 'Order of the Day',
+      progSub: 'Tap a moment to follow the light from afternoon to midnight',
+      t1Title: 'Ceremony in the Olive Court', t1Note: 'Beneath the oldest olive tree, in the warm afternoon sun.',
+      t2Title: 'Vermouth & Guitar', t2Note: 'Cold sherry, salmorejo and flamenco strings on the patio.',
+      t3Title: 'Candlelit Dinner under the Arches', t3Note: 'One long table beneath the stone arcade, lit only by candles.',
+      t4Title: 'First Dance & Lanterns', t4Note: 'Strings of light across the courtyard, and the first waltz under them.',
+      t5Title: 'Espresso & Churros', t5Note: 'For the ones who never want the night to end.',
+      guestsEyebrow: 'For the guests', guestsTitle: 'Before You Come',
+      flipHint: 'Tap to flip', flipBack: 'Tap to turn back',
+      dressFrontEyebrow: 'What to wear', dressFrontTitle: 'Mediterranean Linen',
+      dressFrontSub: 'Evening earth tones · flat shoes',
+      swatches: 'Terracotta · Olive · Ivory · Midnight · Amber',
+      dressBackTitle: 'Dress Code',
+      dressBackText: 'Linen, raw silk and open collars. Terracotta, olive, ivory and midnight — September evenings cool quickly in the patio, so bring a light shawl or jacket.',
+      travelFrontEyebrow: 'Getting there · Stay', travelFrontTitle: 'To the Finca',
+      travelFrontSub: 'Seville Airport (SVQ) · 35 min',
+      travelBackTitle: 'Getting There & Stay',
+      travelBackText: 'SVQ is 35 minutes by car. Courtesy shuttles leave the Palacio Alcázar at 16:00. Two cortijos near the finca: Cortijo del Olivar (15 rooms, 8 min) and Hacienda Los Naranjos (10 rooms, 12 min). Mention Solera Patio when you book.',
+      wishesEyebrow: 'With all our love', wishesTitle: 'Wishes & Gifts',
+      wishesSub: 'Your presence is our greatest gift.', wishesToggle: 'A note on gifts',
+      wishesBody: 'We are slowly restoring an old finca, so please — no boxed gifts. If you would like to leave something behind, a small fund for our honeymoon among the olive terraces of Axarquía will wait in the letter box beside the fountain.',
+      rsvpEyebrow: 'Please reply by 1 August 2027', rsvpTitle: 'RSVP',
+      rsvpSub: 'We cannot wait to celebrate with you.',
+      fAttend: 'Will you join us?', optYes: 'Joyfully accepts', optNo: 'Regretfully declines',
+      fName: 'Full name', fNamePh: 'Your name', fGuests: 'Number of guests', fMeal: 'Menu preference',
+      meal1: 'Fire-roasted lamb', meal2: 'Sea bream in salt', meal3: 'Garden plate (vegetarian)',
+      fSong: 'A song for the dance floor', fSongPh: 'Optional — we’ll try to play it',
+      fNote: 'Dietary notes or a message', fNotePh: 'Optional',
+      btnSend: 'Send reply', rsvpDoneEyebrow: 'Reply received', rsvpThanksTitle: 'Thank you',
+      rsvpYesMsg: '{name}, your seat is saved — we will see you under the olive tree on 18 September.',
+      rsvpNoMsg: '{name}, thank you for letting us know. You will be missed, and a glass will be raised to you from the patio.',
+      fallbackName: 'Friend',
+      icsAria: 'Download calendar file', btnIcs: 'Add to calendar', footInquiries: 'Inquiries'
+    },
+
+    ko: {
+      gateEyebrow: '두 사람의 가족과 함께',
+      gateDate: '2027년 9월 18일',
+      gatePlace: '핀카 솔레라 · 세비야',
+      openInvite: '청첩장 열기',
+      heroEyebrow: '안달루시아의 핀카',
+      heroDate: '2027 · IX · 18 — 세비야',
+      scroll: '내려가기',
+      moodDay: '낮', moodDusk: '황혼', moodNight: '밤',
+      moodAriaDay: '낮', moodAriaDusk: '황혼', moodAriaNight: '밤',
+      moodGroupAria: '마당의 빛', langAria: '언어',
+      dateEyebrow: '날짜를 기억해 주세요', dateTitle: '그날',
+      scratchHint: '손가락으로 흙빛 호일을 긁어 보세요',
+      scratchAria: '긁어서 날짜를 확인하세요',
+      btnRevealAll: '모두 열기', btnScratchAgain: '다시 긁기',
+      lblSaturday: '토요일', lblMonth: '9월',
+      dateCaption: '토요일 · 17:00 · 핀카 솔레라, 세비야',
+      storyEyebrow: '우리의 이야기',
+      story1Title: '트리아나 · 2021년 여름', story1Head: '강이 내려다보이는 테라스',
+      story1Text: '강 위 친구네 테라스, 빌린 기타, 그리고 촛불이 녹아 내릴 때까지 나눈 레부히토 한 잔.',
+      story2Title: '두 도시 사이 · 2022–2025', story2Head: '이른 기차와 긴 편지',
+      story2Text: '세비야의 카밀라와 마드리드의 마테오 — 세 해 동안 이른 기차와 긴 편지, 알라메다의 일요일 시장을 함께했습니다.',
+      story3Title: '올리브 과수원 · 2026년 4월', story3Head: '가장 오래된 올리브 나무 아래',
+      story3Text: '할머니가 육십 년 동안 간직한 반지를 들고, 마테오가 카밀라에게 평생을 함께하자고 청했습니다.',
+      countdownLabel: '예식까지',
+      cdDays: '일', cdHours: '시간', cdMins: '분', cdSecs: '초',
+      cdDone: '바로 오늘입니다',
+      progEyebrow: '하루의 순서', progTitle: '당일 일정',
+      progSub: '각 순간을 눌러 오후의 햇살부터 자정까지 따라가 보세요',
+      t1Title: '올리브 정원 예식', t1Note: '가장 오래된 올리브 나무 아래, 따스한 오후 햇살 속에서.',
+      t2Title: '베르무트와 기타', t2Note: '차게 식힌 셰리, 살모레호, 그리고 파티오에 울리는 플라멩코 선율.',
+      t3Title: '아치 아래 촛불 만찬', t3Note: '돌 회랑 아래 긴 식탁, 오직 촛불로만 밝힌 자리.',
+      t4Title: '첫 춤과 등불', t4Note: '마당을 가로지른 전구 줄 아래에서 나누는 첫 왈츠.',
+      t5Title: '에스프레소와 추로스', t5Note: '밤이 끝나기를 바라지 않는 분들을 위해.',
+      guestsEyebrow: '손님께', guestsTitle: '오시기 전에',
+      flipHint: '눌러서 뒤집기', flipBack: '눌러서 되돌리기',
+      dressFrontEyebrow: '복장', dressFrontTitle: '지중해 린넨',
+      dressFrontSub: '저녁의 대지 색 · 낮은 굽',
+      swatches: '테라코타 · 올리브 · 아이보리 · 미드나이트 · 앰버',
+      dressBackTitle: '드레스 코드',
+      dressBackText: '린넨, 생사, 트인 깃. 테라코타, 올리브, 아이보리, 미드나이트 — 9월 저녁의 파티오는 금세 서늘해지니 가벼운 숄이나 재킷을 챙겨 주세요.',
+      travelFrontEyebrow: '오시는 길 · 숙소', travelFrontTitle: '핀카까지',
+      travelFrontSub: '세비야 공항(SVQ) · 35분',
+      travelBackTitle: '오시는 길과 숙소',
+      travelBackText: 'SVQ에서 차로 35분입니다. 16:00에 팔라시오 알카사르에서 전용 셔틀이 출발합니다. 핀카 근처의 코르티호 두 곳: Cortijo del Olivar (15실, 8분), Hacienda Los Naranjos (10실, 12분). 예약하실 때 Solera Patio를 말씀해 주세요.',
+      wishesEyebrow: '진심을 담아', wishesTitle: '축하와 선물',
+      wishesSub: '함께해 주시는 것이 가장 큰 선물입니다.', wishesToggle: '선물에 관한 안내',
+      wishesBody: '오래된 핀카를 천천히 고쳐 가고 있으니 상자 선물은 사양합니다. 마음을 남기고 싶으시다면, 아샤르키아 올리브 계단 사이로 떠날 신혼여행을 위한 작은 모금함이 분수 곁 편지함에서 기다리겠습니다.',
+      rsvpEyebrow: '2027년 8월 1일까지 회신해 주세요', rsvpTitle: '회신',
+      rsvpSub: '함께 기념할 날을 손꼽아 기다립니다.',
+      fAttend: '참석하시겠어요?', optYes: '기쁘게 참석합니다', optNo: '아쉽지만 참석하지 못합니다',
+      fName: '성함', fNamePh: '이름', fGuests: '참석 인원', fMeal: '식사 선택',
+      meal1: '장작불 양고기', meal2: '소금구이 도미', meal3: '채소 코스 (베지테리언)',
+      fSong: '춤추고 싶은 곡', fSongPh: '선택 — 가능하면 틀어 드릴게요',
+      fNote: '식이 요법이나 메시지', fNotePh: '선택',
+      btnSend: '회신 보내기', rsvpDoneEyebrow: '회신 완료', rsvpThanksTitle: '감사합니다',
+      rsvpYesMsg: '{name}님, 자리를 준비해 두겠습니다. 9월 18일 올리브 나무 아래에서 뵙겠습니다.',
+      rsvpNoMsg: '{name}님, 알려 주셔서 감사합니다. 함께하지 못해 아쉽지만, 파티오에서 당신을 위해 한 잔 올리겠습니다.',
+      fallbackName: '손님',
+      icsAria: '캘린더 파일 내려받기', btnIcs: '캘린더에 추가', footInquiries: '문의'
+    },
+
+    es: {
+      gateEyebrow: 'Junto a nuestras familias',
+      gateDate: '18 · Septiembre · 2027',
+      gatePlace: 'Finca Solera · Sevilla',
+      openInvite: 'Abrir invitación',
+      heroEyebrow: 'Una finca en Andalucía',
+      heroDate: '18 · IX · 2027 — Sevilla',
+      scroll: 'Desliza',
+      moodDay: 'Día', moodDusk: 'Atardecer', moodNight: 'Noche',
+      moodAriaDay: 'De día', moodAriaDusk: 'Atardecer', moodAriaNight: 'De noche',
+      moodGroupAria: 'Luz del patio', langAria: 'Idioma',
+      dateEyebrow: 'Reserva la fecha', dateTitle: 'El día',
+      scratchHint: 'Rasca la arcilla con el dedo',
+      scratchAria: 'Rasca para descubrir la fecha',
+      btnRevealAll: 'Descubrir todo', btnScratchAgain: 'Rascar de nuevo',
+      lblSaturday: 'Sábado', lblMonth: 'Sept.',
+      dateCaption: 'Sábado · 17:00 · Finca Solera, Sevilla',
+      storyEyebrow: 'Nuestra historia',
+      story1Title: 'Triana · Verano de 2021', story1Head: 'La terraza sobre el río',
+      story1Text: 'La terraza de unos amigos sobre el río, una guitarra prestada y un rebujito que duró hasta que se apagaron las velas.',
+      story2Title: 'Entre dos ciudades · 2022–2025', story2Head: 'Trenes tempranos y cartas largas',
+      story2Text: 'Camila en Sevilla, Mateo en Madrid: tres años de trenes tempranos, cartas largas y mercadillos de domingo en la Alameda.',
+      story3Title: 'El olivar · Abril de 2026', story3Head: 'Bajo el olivo más viejo',
+      story3Text: 'Con un anillo que su abuela guardó sesenta años, Mateo le pidió a Camila que se quedara para siempre.',
+      countdownLabel: 'Hasta la ceremonia',
+      cdDays: 'Días', cdHours: 'Horas', cdMins: 'Min', cdSecs: 'Seg',
+      cdDone: 'Hoy es el día',
+      progEyebrow: 'El día, hora a hora', progTitle: 'Programa',
+      progSub: 'Toca cada momento y sigue la luz de la tarde hasta la medianoche',
+      t1Title: 'Ceremonia en el Olivar', t1Note: 'Bajo el olivo más viejo, con el sol de la tarde.',
+      t2Title: 'Vermut y guitarra', t2Note: 'Jerez bien frío, salmorejo y cuerdas de flamenco en el patio.',
+      t3Title: 'Cena a la luz de las velas bajo los arcos', t3Note: 'Una mesa larga bajo la galería de piedra, alumbrada solo por velas.',
+      t4Title: 'Primer baile y farolillos', t4Note: 'Guirnaldas de luz sobre el patio y el primer vals bajo ellas.',
+      t5Title: 'Café y churros', t5Note: 'Para quienes no quieren que acabe la noche.',
+      guestsEyebrow: 'Para los invitados', guestsTitle: 'Antes de venir',
+      flipHint: 'Toca para girar', flipBack: 'Toca para volver',
+      dressFrontEyebrow: 'Qué ponerse', dressFrontTitle: 'Lino mediterráneo',
+      dressFrontSub: 'Tonos tierra de noche · zapato plano',
+      swatches: 'Terracota · Oliva · Marfil · Medianoche · Ámbar',
+      dressBackTitle: 'Código de vestimenta',
+      dressBackText: 'Lino, seda cruda y cuellos abiertos. Terracota, oliva, marfil y medianoche: al caer la tarde refresca en el patio, así que trae un chal o una chaqueta ligera.',
+      travelFrontEyebrow: 'Cómo llegar · Dormir', travelFrontTitle: 'Hasta la finca',
+      travelFrontSub: 'Aeropuerto de Sevilla (SVQ) · 35 min',
+      travelBackTitle: 'Cómo llegar y dónde dormir',
+      travelBackText: 'SVQ está a 35 minutos en coche. Habrá lanzaderas desde el Palacio Alcázar a las 16:00. Dos cortijos cerca de la finca: Cortijo del Olivar (15 habitaciones, 8 min) y Hacienda Los Naranjos (10 habitaciones, 12 min). Menciona Solera Patio al reservar.',
+      wishesEyebrow: 'Con todo nuestro cariño', wishesTitle: 'Palabras y regalos',
+      wishesSub: 'Vuestra compañía es nuestro mayor regalo.', wishesToggle: 'Una nota sobre los regalos',
+      wishesBody: 'Estamos restaurando poco a poco una finca antigua, así que, por favor, nada de regalos empaquetados. Si queréis dejar algo, un pequeño fondo para nuestra luna de miel entre los olivos de la Axarquía os esperará en el buzón junto a la fuente.',
+      rsvpEyebrow: 'Confirmad antes del 1 de agosto de 2027', rsvpTitle: 'Confirmación',
+      rsvpSub: 'Nos ilusiona celebrarlo con vosotros.',
+      fAttend: '¿Te sumas?', optYes: '¡Allí estaré!', optNo: 'No podré asistir',
+      fName: 'Nombre completo', fNamePh: 'Tu nombre', fGuests: 'Número de personas', fMeal: 'Menú',
+      meal1: 'Cordero asado a la leña', meal2: 'Dorada a la sal', meal3: 'Plato del huerto (vegetariano)',
+      fSong: 'Una canción para bailar', fSongPh: 'Opcional — intentaremos ponerla',
+      fNote: 'Alergias o un mensaje', fNotePh: 'Opcional',
+      btnSend: 'Enviar respuesta', rsvpDoneEyebrow: 'Respuesta recibida', rsvpThanksTitle: 'Gracias',
+      rsvpYesMsg: '{name}, tu sitio está guardado — te esperamos bajo el olivo el 18 de septiembre.',
+      rsvpNoMsg: '{name}, gracias por avisarnos. Te echaremos de menos y alzaremos una copa por ti desde el patio.',
+      fallbackName: 'Invitado/a',
+      icsAria: 'Descargar archivo de calendario', btnIcs: 'Añadir al calendario', footInquiries: 'Consultas'
+    },
+
+    fr: {
+      gateEyebrow: 'Avec leurs familles',
+      gateDate: '18 · Septembre · 2027',
+      gatePlace: 'Finca Solera · Séville',
+      openInvite: 'Ouvrir l’invitation',
+      heroEyebrow: 'Une finca en Andalousie',
+      heroDate: '18 · IX · 2027 — Séville',
+      scroll: 'Faites défiler',
+      moodDay: 'Jour', moodDusk: 'Crépuscule', moodNight: 'Nuit',
+      moodAriaDay: 'Le jour', moodAriaDusk: 'Le crépuscule', moodAriaNight: 'La nuit',
+      moodGroupAria: 'Lumière du patio', langAria: 'Langue',
+      dateEyebrow: 'Réservez la date', dateTitle: 'Le jour',
+      scratchHint: 'Grattez la terre cuite du doigt',
+      scratchAria: 'Grattez pour révéler la date',
+      btnRevealAll: 'Tout révéler', btnScratchAgain: 'Gratter à nouveau',
+      lblSaturday: 'Samedi', lblMonth: 'Sept.',
+      dateCaption: 'Samedi · 17h00 · Finca Solera, Séville',
+      storyEyebrow: 'Notre histoire',
+      story1Title: 'Triana · Été 2021', story1Head: 'La terrasse au-dessus du fleuve',
+      story1Text: 'La terrasse d’amis au-dessus du fleuve, une guitare empruntée et un rebujito partagé jusqu’à la dernière bougie.',
+      story2Title: 'Entre deux villes · 2022–2025', story2Head: 'Trains matinaux et longues lettres',
+      story2Text: 'Camila à Séville, Mateo à Madrid : trois années de trains matinaux, de longues lettres et de marchés du dimanche à l’Alameda.',
+      story3Title: 'L’oliveraie · Avril 2026', story3Head: 'Sous le plus vieil olivier',
+      story3Text: 'Avec une bague que sa grand-mère a gardée soixante ans, Mateo a demandé à Camila de rester pour toujours.',
+      countdownLabel: 'Avant la cérémonie',
+      cdDays: 'Jours', cdHours: 'Heures', cdMins: 'Min', cdSecs: 'Sec',
+      cdDone: 'C’est aujourd’hui',
+      progEyebrow: 'Le déroulé du jour', progTitle: 'Au programme',
+      progSub: 'Touchez un moment pour suivre la lumière de l’après-midi jusqu’à minuit',
+      t1Title: 'Cérémonie dans l’Oliveraie', t1Note: 'Sous le plus vieil olivier, dans le soleil chaud de l’après-midi.',
+      t2Title: 'Vermouth & guitare', t2Note: 'Xérès glacé, salmorejo et cordes de flamenco sur le patio.',
+      t3Title: 'Dîner aux chandelles sous les arches', t3Note: 'Une longue table sous la galerie de pierre, éclairée seulement par les bougies.',
+      t4Title: 'Première danse & lampions', t4Note: 'Des guirlandes de lumière au-dessus de la cour, et la première valse dessous.',
+      t5Title: 'Expresso & churros', t5Note: 'Pour ceux qui ne veulent pas que la nuit finisse.',
+      guestsEyebrow: 'Pour les invités', guestsTitle: 'Avant de venir',
+      flipHint: 'Touchez pour retourner', flipBack: 'Touchez pour revenir',
+      dressFrontEyebrow: 'Tenue', dressFrontTitle: 'Lin méditerranéen',
+      dressFrontSub: 'Tons terre du soir · talons plats',
+      swatches: 'Terracotta · Olive · Ivoire · Minuit · Ambre',
+      dressBackTitle: 'Code vestimentaire',
+      dressBackText: 'Lin, soie brute et cols ouverts. Terracotta, olive, ivoire et minuit — les soirées de septembre fraîchissent vite sur le patio : prévoyez un châle ou une veste légère.',
+      travelFrontEyebrow: 'S’y rendre · Dormir', travelFrontTitle: 'Jusqu’à la finca',
+      travelFrontSub: 'Aéroport de Séville (SVQ) · 35 min',
+      travelBackTitle: 'Accès & hébergement',
+      travelBackText: 'SVQ est à 35 minutes en voiture. Des navettes partent du Palacio Alcázar à 16h00. Deux cortijos près de la finca : Cortijo del Olivar (15 chambres, 8 min) et Hacienda Los Naranjos (10 chambres, 12 min). Mentionnez Solera Patio à la réservation.',
+      wishesEyebrow: 'Avec tout notre amour', wishesTitle: 'Mots & cadeaux',
+      wishesSub: 'Votre présence est notre plus beau cadeau.', wishesToggle: 'Un mot sur les cadeaux',
+      wishesBody: 'Nous restaurons lentement une vieille finca : pas de cadeaux emballés, s’il vous plaît. Si vous souhaitez laisser un souvenir, une petite cagnotte pour notre lune de miel au-dessus des oliviers de l’Axarquía vous attendra dans la boîte aux lettres près de la fontaine.',
+      rsvpEyebrow: 'Répondez avant le 1er août 2027', rsvpTitle: 'RSVP',
+      rsvpSub: 'Nous avons hâte de célébrer avec vous.',
+      fAttend: 'Serez-vous des nôtres ?', optYes: 'Avec joie', optNo: 'Avec regret',
+      fName: 'Nom complet', fNamePh: 'Votre nom', fGuests: 'Nombre de convives', fMeal: 'Menu',
+      meal1: 'Agneau rôti au feu de bois', meal2: 'Dorade en croûte de sel', meal3: 'Assiette du potager (végétarienne)',
+      fSong: 'Une chanson pour danser', fSongPh: 'Facultatif — nous essaierons de la passer',
+      fNote: 'Allergies ou un message', fNotePh: 'Facultatif',
+      btnSend: 'Envoyer la réponse', rsvpDoneEyebrow: 'Réponse reçue', rsvpThanksTitle: 'Merci',
+      rsvpYesMsg: '{name}, votre place est réservée — nous vous attendons sous l’olivier le 18 septembre.',
+      rsvpNoMsg: '{name}, merci de nous avoir prévenus. Vous nous manquerez ; un verre sera levé pour vous depuis le patio.',
+      fallbackName: 'Ami(e)',
+      icsAria: 'Télécharger le fichier calendrier', btnIcs: 'Ajouter au calendrier', footInquiries: 'Contact'
+    },
+
+    it: {
+      gateEyebrow: 'Insieme alle loro famiglie',
+      gateDate: '18 · Settembre · 2027',
+      gatePlace: 'Finca Solera · Siviglia',
+      openInvite: 'Apri l’invito',
+      heroEyebrow: 'Una finca in Andalusia',
+      heroDate: '18 · IX · 2027 — Siviglia',
+      scroll: 'Scorri',
+      moodDay: 'Giorno', moodDusk: 'Tramonto', moodNight: 'Notte',
+      moodAriaDay: 'Di giorno', moodAriaDusk: 'Tramonto', moodAriaNight: 'Di notte',
+      moodGroupAria: 'Luce del patio', langAria: 'Lingua',
+      dateEyebrow: 'Segnate la data', dateTitle: 'Il giorno',
+      scratchHint: 'Graticcia la terracotta con il dito',
+      scratchAria: 'Graticcia per rivelare la data',
+      btnRevealAll: 'Rivela tutto', btnScratchAgain: 'Gratta di nuovo',
+      lblSaturday: 'Sabato', lblMonth: 'Set.',
+      dateCaption: 'Sabato · 17:00 · Finca Solera, Siviglia',
+      storyEyebrow: 'La nostra storia',
+      story1Title: 'Triana · Estate 2021', story1Head: 'La terrazza sopra il fiume',
+      story1Text: 'La terrazza di amici sopra il fiume, una chitarra presa in prestito e un rebujito condiviso fino all’ultima candela.',
+      story2Title: 'Tra due città · 2022–2025', story2Head: 'Treni mattutini e lettere lunghe',
+      story2Text: 'Camila a Siviglia, Mateo a Madrid: tre anni di treni mattutini, lettere lunghe e mercati della domenica all’Alameda.',
+      story3Title: 'L’oliveto · Aprile 2026', story3Head: 'Sotto l’ulivo più antico',
+      story3Text: 'Con un anello che sua nonna ha custodito per sessant’anni, Mateo ha chiesto a Camila di restare per sempre.',
+      countdownLabel: 'Alla cerimonia',
+      cdDays: 'Giorni', cdHours: 'Ore', cdMins: 'Min', cdSecs: 'Sec',
+      cdDone: 'È oggi',
+      progEyebrow: 'Il giorno, ora per ora', progTitle: 'Il programma',
+      progSub: 'Tocca un momento per seguire la luce dal pomeriggio alla mezzanotte',
+      t1Title: 'Cerimonia nell’Oliveto', t1Note: 'Sotto l’ulivo più antico, nel sole caldo del pomeriggio.',
+      t2Title: 'Vermouth & chitarra', t2Note: 'Sherry ghiacciato, salmorejo e corde di flamenco sul patio.',
+      t3Title: 'Cena a lume di candela sotto gli archi', t3Note: 'Una tavola lunga sotto la loggia di pietra, illuminata solo dalle candele.',
+      t4Title: 'Primo ballo & lanterne', t4Note: 'Fili di luce sopra il cortile, e il primo valzer sotto di essi.',
+      t5Title: 'Espresso & churros', t5Note: 'Per chi non vuole che la notte finisca.',
+      guestsEyebrow: 'Per gli ospiti', guestsTitle: 'Prima di venire',
+      flipHint: 'Tocca per girare', flipBack: 'Tocca per tornare',
+      dressFrontEyebrow: 'Cosa indossare', dressFrontTitle: 'Lino mediterraneo',
+      dressFrontSub: 'Toni terra per la sera · scarpe basse',
+      swatches: 'Terracotta · Oliva · Avorio · Mezzanotte · Ambra',
+      dressBackTitle: 'Dress code',
+      dressBackText: 'Lino, seta grezza e colletti aperti. Terracotta, oliva, avorio e mezzanotte: la sera di settembre rinfresca in fretta sul patio, portate uno scialle o una giacca leggera.',
+      travelFrontEyebrow: 'Come arrivare · Dove dormire', travelFrontTitle: 'Fino alla finca',
+      travelFrontSub: 'Aeroporto di Siviglia (SVQ) · 35 min',
+      travelBackTitle: 'Come arrivare e dove dormire',
+      travelBackText: 'SVQ dista 35 minuti d’auto. Navette dal Palacio Alcázar alle 16:00. Due cortijos vicino alla finca: Cortijo del Olivar (15 camere, 8 min) e Hacienda Los Naranjos (10 camere, 12 min). Al momento della prenotazione citate Solera Patio.',
+      wishesEyebrow: 'Con tutto il nostro amore', wishesTitle: 'Auguri & regali',
+      wishesSub: 'La vostra presenza è il dono più grande.', wishesToggle: 'Una nota sui regali',
+      wishesBody: 'Stiamo restaurando piano piano una vecchia finca: niente regali confezionati, per favore. Se desiderate lasciare qualcosa, una piccola raccolta per la nostra luna di miele tra gli ulivi dell’Axarquía vi aspetterà nella cassetta delle lettere accanto alla fontana.',
+      rsvpEyebrow: 'Confermate entro il 1° agosto 2027', rsvpTitle: 'RSVP',
+      rsvpSub: 'Non vediamo l’ora di festeggiare con voi.',
+      fAttend: 'Ci sarete?', optYes: 'Con gioia', optNo: 'Con rammarico',
+      fName: 'Nome completo', fNamePh: 'Il tuo nome', fGuests: 'Numero di ospiti', fMeal: 'Menu',
+      meal1: 'Agnello arrostito a legna', meal2: 'Orata al sale', meal3: 'Piatto dell’orto (vegetariano)',
+      fSong: 'Una canzone per ballare', fSongPh: 'Facoltativo — proveremo a metterla',
+      fNote: 'Allergie o un messaggio', fNotePh: 'Facoltativo',
+      btnSend: 'Invia risposta', rsvpDoneEyebrow: 'Risposta ricevuta', rsvpThanksTitle: 'Grazie',
+      rsvpYesMsg: '{name}, il tuo posto è pronto — ti aspettiamo sotto l’ulivo il 18 settembre.',
+      rsvpNoMsg: '{name}, grazie per avercelo detto. Ci mancherai, e alzeremo un bicchiere per te dal patio.',
+      fallbackName: 'Ospite',
+      icsAria: 'Scarica il file calendario', btnIcs: 'Aggiungi al calendario', footInquiries: 'Contatti'
+    },
+
+    ja: {
+      gateEyebrow: 'ふたりの家族とともに',
+      gateDate: '2027年9月18日',
+      gatePlace: 'フィンカ・ソレラ · セビージャ',
+      openInvite: '招待状を開く',
+      heroEyebrow: 'アンダルシアのフィンカ',
+      heroDate: '2027 · IX · 18 — セビージャ',
+      scroll: 'スクロール',
+      moodDay: '昼', moodDusk: '夕暮れ', moodNight: '夜',
+      moodAriaDay: '昼', moodAriaDusk: '夕暮れ', moodAriaNight: '夜',
+      moodGroupAria: 'パティオの光', langAria: '言語',
+      dateEyebrow: '日付を記録に', dateTitle: 'その日',
+      scratchHint: '指でテラコッタをこすってください',
+      scratchAria: 'こすって日付を確認',
+      btnRevealAll: 'すべて見る', btnScratchAgain: 'もう一度こする',
+      lblSaturday: '土曜日', lblMonth: '9月',
+      dateCaption: '土曜日 · 17:00 · フィンカ・ソレラ、セビージャ',
+      storyEyebrow: 'ふたりの物語',
+      story1Title: 'トリアナ · 2021年 夏', story1Head: '川を見下ろすテラス',
+      story1Text: '川を見下ろす友人のテラス、借り物のギター、そしてろうそくが消えるまで分け合ったレブヒート。',
+      story2Title: '二つの街のあいだで · 2022–2025', story2Head: '朝早い列車と長い手紙',
+      story2Text: 'セビージャのカミラ、マドリードのマテオ——朝早い列車、長い手紙、アラメダの日曜マルシェを三年間。',
+      story3Title: 'オリーブ畑 · 2026年 4月', story3Head: 'いちばん古いオリーブの木の下で',
+      story3Text: '祖母が六十年守り続けた指輪を手に、マテオはカミラに永遠を誓った。',
+      countdownLabel: '挙式まで',
+      cdDays: '日', cdHours: '時間', cdMins: '分', cdSecs: '秒',
+      cdDone: '今日がその日です',
+      progEyebrow: '一日の流れ', progTitle: '当日のしおり',
+      progSub: '時刻をタップして、午後の陽ざしから真夜中まで光をたどってください',
+      t1Title: 'オリーブの中庭にて挙式', t1Note: 'いちばん古いオリーブの木の下、午後のやわらかな日差しの中で。',
+      t2Title: 'ベルモットとギター', t2Note: 'よく冷えたシェリー、サルモレホ、パティオに響くフラメンコの弦。',
+      t3Title: 'アーチの下のキャンドルディナー', t3Note: '石の回廊の下にのびる長い食卓。灯りはろうそくだけ。',
+      t4Title: 'ファーストダンスとランタン', t4Note: '中庭を渡る電飾の下で、最初のワルツを。',
+      t5Title: 'エスプレッソとチュロス', t5Note: '夜の終わりを惜しむ人たちへ。',
+      guestsEyebrow: 'ゲストの皆さまへ', guestsTitle: 'お越しの前に',
+      flipHint: 'タップでめくる', flipBack: 'タップで戻す',
+      dressFrontEyebrow: '服装', dressFrontTitle: '地中海のリネン',
+      dressFrontSub: '夜のアースカラー · ヒールは低めに',
+      swatches: 'テラコッタ · オリーブ · アイボリー · ミッドナイト · アンバー',
+      dressBackTitle: 'ドレスコード',
+      dressBackText: 'リネン、生糸、開襟。テラコッタ、オリーブ、アイボリー、ミッドナイト——9月の夜のパティオはすぐに冷えるので、軽いストールかジャケットを。',
+      travelFrontEyebrow: 'アクセス · 宿泊', travelFrontTitle: 'フィンカへ',
+      travelFrontSub: 'セビージャ空港（SVQ）· 35分',
+      travelBackTitle: 'アクセスと宿泊',
+      travelBackText: 'SVQから車で35分。16:00にパラシオ・アルカサルから無料シャトルが出ます。近くのブティック・コルティホは2軒：Cortijo del Olivar（15室・8分）、Hacienda Los Naranjos（10室・12分）。ご予約の際は「Solera Patio」とお伝えください。',
+      wishesEyebrow: '心を込めて', wishesTitle: 'お祝いとギフト',
+      wishesSub: 'お集まりいただくことが何よりの贈り物です。', wishesToggle: 'ギフトについて',
+      wishesBody: '古いフィンカを少しずつ修復しているため、箱入りのギフトはご遠慮ください。お気持ちを残したい方は、アシャルキアのオリーブ段々畑の新婚旅行のための小さな募金箱が、噴水のそばの郵便受けでお待ちしています。',
+      rsvpEyebrow: '2027年8月1日までにご返信を', rsvpTitle: 'ご返信',
+      rsvpSub: '皆さまとお祝いできる日を楽しみにしています。',
+      fAttend: 'ご出席について', optYes: '喜んで出席します', optNo: '残念ながら欠席します',
+      fName: 'お名前', fNamePh: 'お名前をご記入ください', fGuests: 'ご出席人数', fMeal: 'お食事のご希望',
+      meal1: '薪火のローストラム', meal2: '塩釜の真鯛', meal3: '菜園プレート（ベジタリアン）',
+      fSong: '踊りたい一曲', fSongPh: '任意 — できる限り流します',
+      fNote: 'アレルギー・メッセージ', fNotePh: '任意',
+      btnSend: '返信を送る', rsvpDoneEyebrow: 'ご返信ありがとうございます', rsvpThanksTitle: 'ありがとうございます',
+      rsvpYesMsg: '{name} 様、お席をご用意しました。9月18日、オリーブの木の下でお待ちしています。',
+      rsvpNoMsg: '{name} 様、お知らせいただきありがとうございます。お会いできず残念ですが、パティオからあなたへ一杯捧げます。',
+      fallbackName: 'ご友人',
+      icsAria: 'カレンダーファイルをダウンロード', btnIcs: 'カレンダーに追加', footInquiries: 'お問い合わせ'
+    }
+  };
+
+  const LANG_LABEL = { en: 'EN', ko: 'KO', es: 'ES', fr: 'FR', it: 'IT', ja: 'JA' };
+  const N = { lang: 'en', mood: 'day', opened: false, pinned: false, rowPinned: false, rsvp: null };
+
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+  const RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  const html = document.documentElement;
+  const body = document.body;
+  const gate = $('#gate');
+  const sealBtn = $('#sealBtn');
+  const heroNight = $('#heroNight');
+
+  function applyLang(code) {
+    const dict = I18N[code] || I18N.en;
+    N.lang = I18N[code] ? code : 'en';
+    $$('[data-i18n]').forEach(el => {
+      const k = el.getAttribute('data-i18n');
+      if (dict[k] != null) el.textContent = dict[k];
+    });
+    $$('[data-i18n-ph]').forEach(el => {
+      const k = el.getAttribute('data-i18n-ph');
+      if (dict[k] != null) el.setAttribute('placeholder', dict[k]);
+    });
+    $$('[data-i18n-aria]').forEach(el => {
+      const k = el.getAttribute('data-i18n-aria');
+      if (dict[k] != null) el.setAttribute('aria-label', dict[k]);
+    });
+    html.lang = N.lang;
+    $('#langCur').textContent = LANG_LABEL[N.lang];
+    $$('.lang-opt').forEach(b => {
+      const on = b.dataset.lang === N.lang;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    renderRsvp();
+    updateCountdown();
+  }
+
+  /* ---------- Language dropdown ---------- */
+  const langFab = $('#langFab');
+  const langToggle = $('#langToggle');
+  langToggle.addEventListener('click', e => {
+    e.stopPropagation();
+    const open = langFab.classList.toggle('open');
+    langToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  document.addEventListener('click', e => {
+    if (!langFab.contains(e.target)) {
+      langFab.classList.remove('open');
+      langToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+  $$('.lang-opt').forEach(btn => btn.addEventListener('click', () => {
+    applyLang(btn.dataset.lang);
+    langFab.classList.remove('open');
+    langToggle.setAttribute('aria-expanded', 'false');
+  }));
+
+  /* ---------- Gatefold opening ---------- */
+  let gateTimers = [];
+  function openGate() {
+    if (N.opened || gate.classList.contains('opening')) return;
+    gate.classList.add('opening');
+    const rm = RM && RM.matches;
+    fireSealBurst();
+    gateTimers.push(setTimeout(() => gate.classList.add('open'), rm ? 30 : 320));
+    gateTimers.push(setTimeout(() => {
+      gate.classList.add('done');
+      gate.setAttribute('aria-hidden', 'true');
+      body.classList.remove('locked');
+      body.classList.add('opened');
+      N.opened = true;
+      initAfterOpen();
+    }, rm ? 90 : 2000));
+  }
+  sealBtn.addEventListener('click', openGate);
+
+  /* ---------- Day / Dusk / Night ---------- */
+  const moodBtns = $$('.mood-btn');
+  function setMood(m, opts) {
+    opts = opts || {};
+    const mood = (m === 'dusk' || m === 'night') ? m : 'day';
+    html.dataset.mood = mood;
+    heroNight.style.opacity = mood === 'day' ? '0' : mood === 'dusk' ? '0.55' : '1';
+    moodBtns.forEach(b => {
+      const on = b.dataset.mood === mood;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    N.mood = mood;
+    if (opts.manual) N.pinned = true;
+    // v2 · first night visit: let a delicate shooting star cross the sky shortly after
+    if (mood === 'night' && ATMO.shootCount === 0 && ATMO.nextShoot === Infinity) ATMO.nextShoot = ATMO.t + 1.5;
+  }
+  moodBtns.forEach(b => b.addEventListener('click', () => {
+    setMood(b.dataset.mood, { manual: true });
+    N.rowPinned = false;
+    highlightRowByMood(b.dataset.mood);
+  }));
+
+  /* ---------- Hero stars (deterministic, light DOM) ---------- */
+  (function buildStars() {
+    const wrap = $('#heroStars');
+    if (!wrap) return;
+    let seed = 20270918;
+    const rand = () => { seed = (seed * 1664525 + 1013904223) % 4294967296; return seed / 4294967296; };
+    for (let i = 0; i < 44; i++) {
+      const x = 2 + rand() * 96;
+      const y = 1.5 + rand() * 25;
+      // keep the crescent moon and upper-right glow clear
+      if (x > 56 && x < 84 && y > 8 && y < 23) continue;
+      const s = 1 + rand() * 1.5 + (rand() > 0.86 ? 0.6 : 0);
+      const st = document.createElement('i');
+      st.className = 'star';
+      st.style.cssText = 'left:' + x.toFixed(2) + '%; top:' + y.toFixed(2) + '%; width:' + s.toFixed(2) + 'px; height:' + s.toFixed(2) + 'px;' +
+        '--t:' + (2.6 + rand() * 3.4).toFixed(2) + 's; --dl:' + (-rand() * 4).toFixed(2) + 's;';
+      wrap.appendChild(st);
+    }
+  })();
+
+  /* ---------- Scratch-off sun medallion ---------- */
+  const medWrap = $('#medallionWrap');
+  const canvas = $('#scratchCanvas');
+  let ctx = null;
+  const scratch = { value: 0, revealed: false, painting: false };
+
+  function paintFoil() {
+    const rect = canvas.getBoundingClientRect();
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(160, Math.round(rect.width || 226));
+    const h = Math.max(160, Math.round(rect.height || 226));
+    canvas.width = Math.round(w * dpr);
+    canvas.height = Math.round(h * dpr);
+    ctx = canvas.getContext('2d', { willReadFrequently: true });
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctx.globalCompositeOperation = 'source-over';
+    ctx.clearRect(0, 0, w, h);
+
+    ctx.save();
+    ctx.beginPath();
+    ctx.arc(w / 2, h / 2, w / 2, 0, Math.PI * 2);
+    ctx.clip();
+
+    const g = ctx.createRadialGradient(w * 0.34, h * 0.27, w * 0.04, w * 0.5, h * 0.52, w * 0.64);
+    g.addColorStop(0, '#F2C08A');
+    g.addColorStop(0.28, '#DB8A57');
+    g.addColorStop(0.56, '#BC6037');
+    g.addColorStop(0.8, '#984320');
+    g.addColorStop(1, '#7A3215');
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, w, h);
+
+    // sun-ray brushed arcs
+    ctx.save();
+    ctx.translate(w / 2, h / 2);
+    for (let i = 0; i < 40; i++) {
+      const a = (i / 40) * Math.PI * 2;
+      ctx.strokeStyle = i % 2 ? 'rgba(255,226,184,0.20)' : 'rgba(94,36,12,0.16)';
+      ctx.lineWidth = i % 2 ? 1.5 : 1;
+      ctx.beginPath();
+      ctx.moveTo(Math.cos(a) * w * 0.21, Math.sin(a) * w * 0.21);
+      ctx.lineTo(Math.cos(a) * w * 0.49, Math.sin(a) * w * 0.49);
+      ctx.stroke();
+    }
+    ctx.restore();
+
+    // embossed rings
+    ctx.strokeStyle = 'rgba(255,232,200,0.5)';
+    ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.arc(w / 2, h / 2, w * 0.375, 0, Math.PI * 2); ctx.stroke();
+    ctx.strokeStyle = 'rgba(84,32,10,0.42)';
+    ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.arc(w / 2, h / 2 + 1.1, w * 0.375, 0, Math.PI * 2); ctx.stroke();
+
+    // soft centre sun disc
+    const cg = ctx.createRadialGradient(w / 2, h * 0.45, 2, w / 2, h / 2, w * 0.2);
+    cg.addColorStop(0, 'rgba(255,232,200,0.30)');
+    cg.addColorStop(1, 'rgba(255,232,200,0)');
+    ctx.fillStyle = cg;
+    ctx.beginPath(); ctx.arc(w / 2, h / 2, w * 0.2, 0, Math.PI * 2); ctx.fill();
+
+    // flecks
+    let seed = 1218;
+    const rnd = () => { seed = (seed * 1103515245 + 12345) % 2147483648; return seed / 2147483648; };
+    for (let i = 0; i < 160; i++) {
+      const rr = Math.sqrt(rnd()) * w * 0.48;
+      const aa = rnd() * Math.PI * 2;
+      ctx.fillStyle = rnd() > 0.5 ? 'rgba(255,238,212,0.28)' : 'rgba(80,28,10,0.2)';
+      ctx.fillRect(w / 2 + Math.cos(aa) * rr, h / 2 + Math.sin(aa) * rr, 1.3, 1.3);
+    }
+
+    // scratch prompt
+    ctx.fillStyle = 'rgba(255,244,228,0.9)';
+    ctx.font = '400 9px "Tenor Sans", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    try { ctx.letterSpacing = '3.2px'; } catch (e) {}
+    ctx.fillText('SCRATCH', w / 2 + 1.6, h * 0.66);
+
+    ctx.restore();
+
+    // outer rim
+    ctx.strokeStyle = 'rgba(88,34,12,0.4)';
+    ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.arc(w / 2, h / 2, w / 2 - 0.5, 0, Math.PI * 2); ctx.stroke();
+
+    scratch.value = 0;
+  }
+
+  function eraseSegment(x0, y0, x1, y1) {
+    if (!ctx) return;
+    ctx.save();
+    ctx.globalCompositeOperation = 'destination-out';
+    const r = 25;
+    const dist = Math.hypot(x1 - x0, y1 - y0);
+    const steps = Math.max(1, Math.ceil(dist / 7));
+    for (let i = 0; i <= steps; i++) {
+      const t = i / steps;
+      const x = x0 + (x1 - x0) * t;
+      const y = y0 + (y1 - y0) * t;
+      const gr = ctx.createRadialGradient(x, y, 3, x, y, r);
+      gr.addColorStop(0, 'rgba(0,0,0,1)');
+      gr.addColorStop(0.68, 'rgba(0,0,0,0.92)');
+      gr.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = gr;
+      ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  function measureScratch() {
+    if (!ctx) return 0;
+    const w = canvas.width, h = canvas.height;
+    const data = ctx.getImageData(0, 0, w, h).data;
+    let cleared = 0, total = 0;
+    const cx = w / 2, cy = h / 2, rad = (w / 2) * 0.96;
+    const step = Math.max(4, Math.round(w / 72));
+    for (let y = 0; y < h; y += step) {
+      for (let x = 0; x < w; x += step) {
+        const dx = x - cx, dy = y - cy;
+        if (dx * dx + dy * dy > rad * rad) continue;
+        total++;
+        if (data[(y * w + x) * 4 + 3] < 40) cleared++;
+      }
+    }
+    return total ? cleared / total : 0;
+  }
+
+  function revealScratch() {
+    if (scratch.revealed) return;
+    scratch.revealed = true;
+    medWrap.classList.add('revealed');
+    foilRevealBurst();
+  }
+  function resetScratch() {
+    scratch.revealed = false;
+    medWrap.classList.remove('revealed');
+    clearFoilFx();
+    paintFoil();
+  }
+
+  let dragging = false, lastPt = null;
+  function canvasPt(e) {
+    const r = canvas.getBoundingClientRect();
+    return { x: e.clientX - r.left, y: e.clientY - r.top };
+  }
+  canvas.addEventListener('pointerdown', e => {
+    if (scratch.revealed) return;
+    e.preventDefault();
+    dragging = true;
+    try { canvas.setPointerCapture(e.pointerId); } catch (err) {}
+    lastPt = canvasPt(e);
+    eraseSegment(lastPt.x, lastPt.y, lastPt.x + 0.01, lastPt.y);
+    emitFoilGlitter(e, 4);
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (!dragging || scratch.revealed) return;
+    e.preventDefault();
+    const pt = canvasPt(e);
+    eraseSegment(lastPt.x, lastPt.y, pt.x, pt.y);
+    emitFoilGlitter(e, 2);
+    lastPt = pt;
+    scratch.value = measureScratch();
+    if (scratch.value > 0.46) revealScratch();
+  });
+  const endDrag = () => {
+    if (!dragging) return;
+    dragging = false;
+    scratch.value = measureScratch();
+    if (scratch.value > 0.46) revealScratch();
+  };
+  canvas.addEventListener('pointerup', endDrag);
+  canvas.addEventListener('pointercancel', endDrag);
+  canvas.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); revealScratch(); }
+  });
+  $('#revealAll').addEventListener('click', revealScratch);
+  $('#scratchAgain').addEventListener('click', resetScratch);
+
+  /* ---------- Timeline (day → night moments) ---------- */
+  const tlItems = $$('.tl-item');
+  const timelineList = $('#timelineList');
+  const timelineSec = $('#timeline');
+  function highlightRow(i) {
+    tlItems.forEach((it, idx) => it.classList.toggle('active', idx === i));
+  }
+  function highlightRowByMood(mood) {
+    if (N.rowPinned) return;
+    // keep the row that belongs to the tapped mood
+    const idx = tlItems.findIndex(it => it.dataset.tl === mood);
+    if (idx >= 0) highlightRow(idx);
+  }
+  tlItems.forEach((it, idx) => it.addEventListener('click', () => {
+    N.rowPinned = true;
+    highlightRow(idx);
+    setMood(it.dataset.tl, { manual: true });
+  }));
+
+  /* ---------- Scroll-linked gentle day → night transition ---------- */
+  let scrollTick = false;
+  function onScroll() {
+    if (!N.opened || scrollTick) return;
+    scrollTick = true;
+    requestAnimationFrame(() => {
+      scrollTick = false;
+      updateParallax();
+      if (!N.pinned) {
+        const r = timelineSec.getBoundingClientRect();
+        const vh = window.innerHeight;
+        const p = Math.max(0, Math.min(1, (vh * 0.62 - r.top) / (r.height + vh * 0.25)));
+        const m = p < 0.24 ? 'day' : p < 0.52 ? 'dusk' : 'night';
+        if (m !== N.mood) setMood(m);
+        if (!N.rowPinned) highlightRow(Math.min(4, Math.floor(p * 5)));
+      }
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', () => {
+    if (!scratch.revealed) paintFoil();
+    if (ATMO.running) setupAtmo();
+    sizeFoilFx();
+    onScroll();
+  });
+
+  /* ---------- Sprig ink draw-on + reveal ---------- */
+  const sprig = $('#sprig');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('in');
+      if (entry.target.contains(sprig)) setTimeout(() => sprig.classList.add('drawn'), 200);
+      io.unobserve(entry.target);
+    });
+  }, { threshold: 0.14 });
+  $$('.reveal').forEach(el => {
+    const sec = el.closest('section');
+    if (sec) {
+      const sibs = Array.from(sec.querySelectorAll('.reveal'));
+      const idx = sibs.indexOf(el);
+      if (idx > 0) el.style.setProperty('--rd', Math.min(idx, 5) * 90 + 'ms');
+    }
+    io.observe(el);
+  });
+
+  /* ---------- Countdown to 18 Sep 2027, 17:00 CEST (15:00 UTC) ---------- */
+  const TARGET = Date.UTC(2027, 8, 18, 15, 0, 0);
+  const cd = { d: '000', h: '00', m: '00', s: '00', done: false };
+  function updateCountdown() {
+    const now = Date.now();
+    let diff = TARGET - now;
+    const row = $('#cdRow');
+    const label = $('#cdLabel');
+    const dict = I18N[N.lang] || I18N.en;
+    if (diff <= 0) {
+      cd.done = true; cd.d = '000'; cd.h = '00'; cd.m = '00'; cd.s = '00';
+      if (row) row.style.display = 'none';
+      if (label) { label.textContent = dict.cdDone; }
+      return;
+    }
+    const days = Math.floor(diff / 86400000); diff -= days * 86400000;
+    const hours = Math.floor(diff / 3600000); diff -= hours * 3600000;
+    const mins = Math.floor(diff / 60000); diff -= mins * 60000;
+    const secs = Math.floor(diff / 1000);
+    cd.d = String(days).padStart(3, '0');
+    cd.h = String(hours).padStart(2, '0');
+    cd.m = String(mins).padStart(2, '0');
+    cd.s = String(secs).padStart(2, '0');
+    $('#cdDays').textContent = cd.d;
+    $('#cdHours').textContent = cd.h;
+    $('#cdMins').textContent = cd.m;
+    $('#cdSecs').textContent = cd.s;
+  }
+  setInterval(updateCountdown, 1000);
+  updateCountdown();
+
+  /* ---------- Flip cards ---------- */
+  $$('.flip').forEach(card => card.addEventListener('click', () => {
+    const flipped = card.classList.toggle('flipped');
+    card.setAttribute('aria-pressed', flipped ? 'true' : 'false');
+  }));
+
+  /* ---------- Wishes toggle ---------- */
+  const wishesSec = $('#wishes');
+  const wishesToggle = $('#wishesToggle');
+  wishesToggle.addEventListener('click', () => {
+    const open = wishesSec.classList.toggle('open');
+    wishesToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  /* ---------- RSVP ---------- */
+  const rsvpCard = $('#rsvpCard');
+  const rsvpForm = $('#rsvpForm');
+  let attending = 'yes';
+  let guestCount = 2;
+  let meal = 'lamb';
+
+  $$('.att-opt').forEach(b => b.addEventListener('click', () => {
+    attending = b.dataset.att;
+    $$('.att-opt').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+    $('#guestField').style.opacity = attending === 'no' ? '.4' : '1';
+    $('#mealField').style.opacity = attending === 'no' ? '.4' : '1';
+  }));
+  $('#stepMinus').addEventListener('click', () => {
+    guestCount = Math.max(1, guestCount - 1);
+    $('#guestCount').textContent = guestCount;
+  });
+  $('#stepPlus').addEventListener('click', () => {
+    guestCount = Math.min(8, guestCount + 1);
+    $('#guestCount').textContent = guestCount;
+  });
+  $$('.meal-opt').forEach(b => b.addEventListener('click', () => {
+    meal = b.dataset.meal;
+    $$('.meal-opt').forEach(x => x.setAttribute('aria-checked', x === b ? 'true' : 'false'));
+  }));
+
+  function renderRsvp() {
+    if (!N.rsvp) return;
+    const dict = I18N[N.lang] || I18N.en;
+    const name = N.rsvp.name || dict.fallbackName;
+    const tpl = N.rsvp.attending === 'yes' ? dict.rsvpYesMsg : dict.rsvpNoMsg;
+    $('#doneMsg').textContent = tpl.replace('{name}', name);
+  }
+  rsvpForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const nameEl = $('#guestName');
+    const name = nameEl.value.trim();
+    if (!name) {
+      nameEl.focus();
+      nameEl.style.borderBottomColor = '#E8905A';
+      return;
+    }
+    N.rsvp = {
+      name: name,
+      attending: attending,
+      guests: attending === 'yes' ? guestCount : 0,
+      meal: attending === 'yes' ? meal : null,
+      song: $('#guestSong').value.trim(),
+      note: $('#guestNote').value.trim()
+    };
+    renderRsvp();
+    rsvpCard.classList.add('done');
+  });
+
+  /* ---------- .ics calendar export ---------- */
+  function icsEscape(s) { return String(s).replace(/\\/g, '\\\\').replace(/[,;]/g, m => '\\' + m).replace(/\n/g, '\\n'); }
+  function buildIcs() {
+    const lines = [
+      'BEGIN:VCALENDAR',
+      'VERSION:2.0',
+      'PRODID:-//The Fine Rustic Invitations//N12 Solera Patio//EN',
+      'CALSCALE:GREGORIAN',
+      'METHOD:PUBLISH',
+      'BEGIN:VEVENT',
+      'UID:n12-solera-patio-camila-mateo-20270918@invites.thefinerustic.com',
+      'DTSTAMP:20261230T220000Z',
+      'DTSTART:20270918T150000Z',
+      'DTEND:20270918T223000Z',
+      'SUMMARY:' + icsEscape('Camila & Mateo — Wedding · Finca Solera, Sevilla'),
+      'LOCATION:' + icsEscape('Finca Solera, Sevilla, Spain'),
+      'DESCRIPTION:' + icsEscape('Ceremony 17:00 · Vermouth 18:15 · Dinner 20:00 · First Dance 22:00 · Espresso 00:30 (CEST)'),
+      'BEGIN:VALARM',
+      'TRIGGER:-P1D',
+      'ACTION:DISPLAY',
+      'DESCRIPTION:Camila & Mateo — Wedding tomorrow in Sevilla',
+      'END:VALARM',
+      'END:VEVENT',
+      'END:VCALENDAR'
+    ];
+    return lines.join('\r\n') + '\r\n';
+  }
+  function downloadIcs() {
+    const blob = new Blob([buildIcs()], { type: 'text/calendar;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'camila-mateo-solera-patio.ics';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(() => { URL.revokeObjectURL(url); a.remove(); }, 1200);
+  }
+  $('#icsBtn').addEventListener('click', downloadIcs);
+
+  /* ============================================================
+     V2 · Sparkle, texture & living atmosphere
+     (all decorative loops respect prefers-reduced-motion)
+     ============================================================ */
+  const RM_OK = () => !(RM && RM.matches);
+  const FX = { ripples: 0, taps: 0 };
+
+  /* ---------- pre-rendered glow & star sprites (cheap drawImage particles) ---------- */
+  function makeGlowSprite(rgb) {
+    const s = 64, c = document.createElement('canvas'); c.width = c.height = s;
+    const g = c.getContext('2d');
+    const rg = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+    rg.addColorStop(0, 'rgba(' + rgb + ',1)');
+    rg.addColorStop(0.22, 'rgba(' + rgb + ',.55)');
+    rg.addColorStop(0.55, 'rgba(' + rgb + ',.16)');
+    rg.addColorStop(1, 'rgba(' + rgb + ',0)');
+    g.fillStyle = rg; g.fillRect(0, 0, s, s);
+    return c;
+  }
+  function makeSparkSprite(rgb) {
+    const s = 64, c = document.createElement('canvas'); c.width = c.height = s;
+    const g = c.getContext('2d'); const cx = s / 2, cy = s / 2, R = s / 2;
+    const rg = g.createRadialGradient(cx, cy, 0, cx, cy, R * 0.42);
+    rg.addColorStop(0, 'rgba(' + rgb + ',.95)');
+    rg.addColorStop(0.3, 'rgba(' + rgb + ',.42)');
+    rg.addColorStop(1, 'rgba(' + rgb + ',0)');
+    g.fillStyle = rg; g.beginPath(); g.arc(cx, cy, R * 0.42, 0, 6.2832); g.fill();
+    const rays = [[0, R * 0.98, 0.085], [Math.PI / 2, R * 0.98, 0.085], [Math.PI / 4, R * 0.58, 0.068], [-Math.PI / 4, R * 0.58, 0.068]];
+    rays.forEach(([rot, len, wf]) => {
+      g.save(); g.translate(cx, cy); g.rotate(rot);
+      const lg = g.createLinearGradient(-len, 0, len, 0);
+      lg.addColorStop(0, 'rgba(' + rgb + ',0)');
+      lg.addColorStop(0.5, 'rgba(' + rgb + ',.96)');
+      lg.addColorStop(1, 'rgba(' + rgb + ',0)');
+      g.fillStyle = lg;
+      g.beginPath(); g.moveTo(-len, 0); g.lineTo(0, -len * wf); g.lineTo(len, 0); g.lineTo(0, len * wf); g.closePath(); g.fill();
+      g.restore();
+    });
+    return c;
+  }
+  const SPR = {
+    sparkGold: makeSparkSprite('255,236,190'),
+    sparkWhite: makeSparkSprite('255,250,236'),
+    sparkAmber: makeSparkSprite('218,140,48'),
+    glowGold: makeGlowSprite('255,226,160'),
+    glowAmber: makeGlowSprite('255,186,104'),
+    glowFirefly: makeGlowSprite('255,236,150'),
+    glowWhite: makeGlowSprite('255,248,228'),
+    dotGold: makeGlowSprite('255,222,158'),
+    dotAmber: makeGlowSprite('198,120,38')
+  };
+  function mulberry(seed) {
+    return function () {
+      seed |= 0; seed = seed + 0x6D2B79F5 | 0;
+      let t = Math.imul(seed ^ seed >>> 15, 1 | seed);
+      t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t;
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+  }
+
+  /* ============================================================
+     1 · Wax-seal click delight — golden light ring + starburst burst
+     ============================================================ */
+  const gateStage = $('#gateStage');
+  const sealFx = $('#sealFx');
+  const sfxCtx = sealFx.getContext('2d');
+  const SEAL = { fired: false, frames: 0, alive: 0, running: false, raf: 0, last: 0, t: 0, parts: [], ring: null, flash: 0, w: 0, h: 0, dpr: 1 };
+
+  function sizeSealFx() {
+    const r = gateStage.getBoundingClientRect();
+    SEAL.dpr = Math.min(window.devicePixelRatio || 1, 2);
+    SEAL.w = Math.max(1, Math.round(r.width)); SEAL.h = Math.max(1, Math.round(r.height));
+    sealFx.width = Math.round(SEAL.w * SEAL.dpr); sealFx.height = Math.round(SEAL.h * SEAL.dpr);
+    sfxCtx.setTransform(SEAL.dpr, 0, 0, SEAL.dpr, 0, 0);
+  }
+
+  function fireSealBurst() {
+    SEAL.fired = true; SEAL.frames = 0;
+    if (!RM_OK()) { SEAL.alive = 0; return; }
+    sizeSealFx();
+    const svg = sealBtn.querySelector('.seal-svg');
+    const sr = svg.getBoundingClientRect(), gr = gateStage.getBoundingClientRect();
+    const cx = sr.left + sr.width / 2 - gr.left;
+    const cy = sr.top + sr.height / 2 - gr.top;
+    const rnd = mulberry(1209);
+    const parts = [];
+    const NP = 30;
+    for (let i = 0; i < NP; i++) {
+      const linger = i >= 26; // a few slow, long-lived gold stardust sparkles that drift over the opening doors
+      const ang = (i / NP) * Math.PI * 2 + (rnd() - 0.5) * 0.42;
+      const speed = linger ? 36 + rnd() * 42 : 95 + rnd() * 155;
+      const star = linger || i % 3 === 0;
+      parts.push({
+        x: cx + Math.cos(ang) * 42, y: cy + Math.sin(ang) * 42,
+        vx: Math.cos(ang) * speed, vy: Math.sin(ang) * speed - (linger ? 58 : 20),
+        age: 0, life: linger ? 1.25 + rnd() * 0.45 : 0.62 + rnd() * 0.55,
+        size: star ? (linger ? 13 + rnd() * 9 : 11 + rnd() * 12) : 3 + rnd() * 4.5,
+        rot: rnd() * 6.28, vr: (rnd() - 0.5) * 2.2,
+        star, sp: rnd() < 0.5 ? SPR.sparkGold : SPR.sparkWhite,
+        dot: rnd() < 0.4 ? SPR.dotGold : SPR.glowGold
+      });
+    }
+    SEAL.parts = parts;
+    SEAL.ring = { r0: 48, r1: 200, age: 0, life: 0.8, cx, cy };
+    SEAL.flash = 1; SEAL.t = 0; SEAL.last = 0; SEAL.alive = parts.length;
+    if (!SEAL.running) { SEAL.running = true; SEAL.raf = requestAnimationFrame(sealBurstLoop); }
+  }
+
+  function sealBurstLoop(now) {
+    if (!SEAL.running) return;
+    SEAL.raf = requestAnimationFrame(sealBurstLoop);
+    if (!SEAL.last) SEAL.last = now;
+    const dt = Math.min(0.05, (now - SEAL.last) / 1000) || 0.016; SEAL.last = now; SEAL.t += dt;
+    const ctx = sfxCtx, w = SEAL.w, h = SEAL.h;
+    ctx.setTransform(SEAL.dpr, 0, 0, SEAL.dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    let alive = 0;
+    if (SEAL.flash > 0) {
+      SEAL.flash = Math.max(0, SEAL.flash - dt / 0.34);
+      const fx = SEAL.ring ? SEAL.ring.cx : w / 2, fy = SEAL.ring ? SEAL.ring.cy : h / 2;
+      const fr = 34 + (1 - SEAL.flash) * 130;
+      ctx.save(); ctx.globalCompositeOperation = 'screen'; ctx.globalAlpha = SEAL.flash * 0.85;
+      ctx.drawImage(SPR.glowGold, fx - fr, fy - fr, fr * 2, fr * 2);
+      ctx.restore();
+    }
+    if (SEAL.ring) {
+      const R = SEAL.ring; R.age += dt;
+      const p = R.age / R.life;
+      if (p >= 1) SEAL.ring = null;
+      else {
+        const e = 1 - Math.pow(1 - p, 3);
+        const rad = R.r0 + (R.r1 - R.r0) * e;
+        const a = Math.pow(1 - p, 1.4);
+        ctx.save(); ctx.globalCompositeOperation = 'screen';
+        const g = ctx.createRadialGradient(R.cx, R.cy, rad * 0.72, R.cx, R.cy, rad * 1.2);
+        g.addColorStop(0, 'rgba(255,226,166,0)');
+        g.addColorStop(0.72, 'rgba(255,228,168,' + (0.36 * a) + ')');
+        g.addColorStop(0.86, 'rgba(255,244,212,' + (0.88 * a) + ')');
+        g.addColorStop(1, 'rgba(255,226,166,0)');
+        ctx.fillStyle = g; ctx.beginPath(); ctx.arc(R.cx, R.cy, rad * 1.2, 0, 6.2832); ctx.fill();
+        ctx.strokeStyle = 'rgba(255,246,218,' + (0.85 * a) + ')';
+        ctx.lineWidth = 1 + 0.9 * (1 - p);
+        ctx.beginPath(); ctx.arc(R.cx, R.cy, rad, 0, 6.2832); ctx.stroke();
+        ctx.restore();
+        alive++;
+      }
+    }
+    ctx.save(); ctx.globalCompositeOperation = 'screen';
+    for (let i = 0; i < SEAL.parts.length; i++) {
+      const q = SEAL.parts[i];
+      if (q.age >= q.life) continue;
+      q.age += dt;
+      const drag = Math.pow(0.9, dt * 60);
+      q.vx *= drag; q.vy = q.vy * drag + 34 * dt;
+      q.x += q.vx * dt; q.y += q.vy * dt; q.rot += q.vr * dt;
+      const p = Math.min(1, q.age / q.life);
+      const env = p < 0.18 ? (p / 0.18) : Math.pow(1 - (p - 0.18) / 0.82, 1.6);
+      const tw = 0.72 + 0.28 * Math.sin(q.age * 34 + i * 1.7);
+      const a = env * tw;
+      ctx.globalAlpha = a;
+      if (q.star) {
+        const s = q.size * (0.55 + 0.45 * env);
+        ctx.save(); ctx.translate(q.x, q.y); ctx.rotate(q.rot * 0.25); ctx.drawImage(q.sp, -s, -s, s * 2, s * 2); ctx.restore();
+      } else {
+        const s = q.size;
+        ctx.drawImage(q.dot, q.x - s * 1.9, q.y - s * 1.9, s * 3.8, s * 3.8);
+        ctx.globalAlpha = Math.min(1, a * 1.1);
+        ctx.drawImage(q.dot, q.x - s * 0.55, q.y - s * 0.55, s * 1.1, s * 1.1);
+      }
+      alive++;
+    }
+    ctx.restore();
+    SEAL.alive = alive; SEAL.frames++;
+    if (alive === 0 && !SEAL.ring && SEAL.flash <= 0.001) {
+      ctx.clearRect(0, 0, w, h);
+      SEAL.running = false; SEAL.alive = 0;
+    }
+  }
+
+  /* ============================================================
+     2 · Living courtyard atmosphere (hero canvas overlay)
+     ============================================================ */
+  const heroEl = $('#hero');
+  const heroArtEl = $('.hero-art');
+  const heroCopyEl = $('.hero-copy');
+  const atmoCanvas = $('#heroAtmo');
+  const actx = atmoCanvas.getContext('2d');
+  const ATMO = {
+    running: false, raf: 0, last: 0, t: 0, frames: 0, w: 0, h: 0, dpr: 1, inView: true,
+    wD: 1, wK: 0, wN: 0,
+    motes: [], embers: [], flies: [], twinkles: [],
+    shoot: null, nextShoot: Infinity, shootCount: 0,
+    tapSparks: [], tapCount: 0,
+    modeFrames: { day: 0, dusk: 0, night: 0 }
+  };
+  const LANTERNS = [[0.038, 0.552, 64, 0.0], [0.52, 0.622, 58, 1.7], [0.812, 0.612, 62, 3.1]];
+  const BULBS = [[0.34, 0.519], [0.40, 0.523], [0.45, 0.525], [0.50, 0.520], [0.55, 0.533], [0.60, 0.540], [0.65, 0.524], [0.705, 0.536], [0.75, 0.530], [0.78, 0.515], [0.81, 0.510], [0.86, 0.515]];
+  const FLY_HOMES = [[0.16, 0.50], [0.26, 0.56], [0.34, 0.48], [0.42, 0.60], [0.10, 0.62], [0.22, 0.42], [0.48, 0.52], [0.58, 0.47], [0.64, 0.56], [0.72, 0.50], [0.86, 0.55], [0.80, 0.66], [0.30, 0.70]];
+
+  function setupAtmo() {
+    const r = heroEl.getBoundingClientRect();
+    ATMO.dpr = Math.min(window.devicePixelRatio || 1, 2);
+    ATMO.w = Math.max(1, Math.round(r.width)); ATMO.h = Math.max(1, Math.round(r.height));
+    atmoCanvas.width = Math.round(ATMO.w * ATMO.dpr); atmoCanvas.height = Math.round(ATMO.h * ATMO.dpr);
+    actx.setTransform(ATMO.dpr, 0, 0, ATMO.dpr, 0, 0);
+    const rnd = mulberry(18092027);
+    ATMO.motes = [];
+    for (let i = 0; i < 30; i++) ATMO.motes.push({ x: rnd(), y: rnd(), r: 0.7 + rnd() * 1.4, sp: 0.004 + rnd() * 0.009, drift: 0.006 + rnd() * 0.012, ph: rnd() * 6.28, tw: 0.8 + rnd() * 1.7, sz: 15 + rnd() * 22 });
+    ATMO.embers = [];
+    for (let i = 0; i < 22; i++) ATMO.embers.push({ x: rnd(), y: rnd(), vy: 0.018 + rnd() * 0.03, sw: 8 + rnd() * 20, sf: 0.6 + rnd() * 1.2, ph: rnd() * 6.28, sz: 5 + rnd() * 8, tw: 2.2 + rnd() * 3 });
+    ATMO.flies = [];
+    for (let i = 0; i < FLY_HOMES.length; i++) {
+      ATMO.flies.push({
+        hx: FLY_HOMES[i][0], hy: FLY_HOMES[i][1],
+        ax: 0.03 + rnd() * 0.04, ay: 0.018 + rnd() * 0.028,
+        s1: 0.22 + rnd() * 0.34, s2: 0.45 + rnd() * 0.5, s3: 0.26 + rnd() * 0.34, s4: 0.5 + rnd() * 0.6,
+        p1: rnd() * 6.28, p2: rnd() * 6.28, p3: rnd() * 6.28, p4: rnd() * 6.28,
+        bf: 0.9 + rnd() * 1.3, ph: rnd() * 6.28, sz: 20 + rnd() * 18
+      });
+    }
+    ATMO.twinkles = [];
+    let guard = 0;
+    while (ATMO.twinkles.length < 13 && guard++ < 200) {
+      const x = 0.04 + rnd() * 0.92, y = 0.03 + rnd() * 0.28;
+      if (Math.hypot((x - 0.78) / 0.14, (y - 0.155) / 0.095) < 1) continue; // keep the crescent moon clear
+      ATMO.twinkles.push({ x, y, per: 3.2 + rnd() * 3.6, ph: rnd(), b: 0.55 + rnd() * 0.45, sz: 7 + rnd() * 9 });
+    }
+  }
+
+  function drawDay(ctx, w, h, t, a) {
+    // soft diagonal golden sunbeams breathing gently from the upper right
+    const beams = [
+      { ox: 0.87 * w, oy: -0.05 * h, ang: 0.42, len: 1.2 * h, wid: 0.34 * w, sp: 0.31, ph: 0.0, al: 1.0 },
+      { ox: 0.70 * w, oy: -0.07 * h, ang: 0.50, len: 1.1 * h, wid: 0.19 * w, sp: 0.24, ph: 1.9, al: 0.82 },
+      { ox: 0.52 * w, oy: -0.07 * h, ang: 0.36, len: 1.0 * h, wid: 0.14 * w, sp: 0.38, ph: 3.4, al: 0.62 },
+      { ox: 0.99 * w, oy: 0.05 * h, ang: 0.55, len: 0.95 * h, wid: 0.12 * w, sp: 0.28, ph: 4.6, al: 0.6 }
+    ];
+    ctx.save();
+    ctx.globalCompositeOperation = 'screen';
+    // warm sun bloom at the upper-right sky where the rays enter
+    const bloom = 0.7 + 0.3 * Math.sin(t * 0.31);
+    const bg = ctx.createRadialGradient(0.9 * w, 0.02 * h, 0, 0.9 * w, 0.02 * h, 0.62 * w);
+    bg.addColorStop(0, 'rgba(255,226,160,' + (0.30 * a * bloom).toFixed(4) + ')');
+    bg.addColorStop(0.5, 'rgba(255,214,140,' + (0.10 * a * bloom).toFixed(4) + ')');
+    bg.addColorStop(1, 'rgba(255,210,140,0)');
+    ctx.globalAlpha = 1; ctx.fillStyle = bg; ctx.fillRect(0, 0, w, h * 0.8);
+    beams.forEach(b => {
+      const breath = 0.62 + 0.38 * Math.sin(t * b.sp + b.ph);
+      const L = b.len, W = b.wid * (0.9 + 0.1 * breath);
+      ctx.save(); ctx.translate(b.ox, b.oy); ctx.rotate(b.ang);
+      const g = ctx.createLinearGradient(0, 0, 0, L);
+      g.addColorStop(0, 'rgba(255,232,176,' + (0.42 * a * b.al * breath).toFixed(4) + ')');
+      g.addColorStop(0.35, 'rgba(255,222,158,' + (0.2 * a * b.al * breath).toFixed(4) + ')');
+      g.addColorStop(1, 'rgba(255,214,150,0)');
+      const strips = 7;
+      for (let i = 0; i < strips; i++) {
+        const f = (i + 0.5) / strips;
+        const edge = Math.sin(f * Math.PI);
+        ctx.globalAlpha = edge * edge * (0.55 + 0.45 * edge);
+        ctx.fillStyle = g;
+        const sw = W / strips + 0.6;
+        ctx.fillRect(-W / 2 + f * W - sw / 2, 0, sw, L);
+      }
+      ctx.restore();
+    });
+    ctx.restore();
+    // sunlit gold dust motes drifting slowly
+    ctx.save(); ctx.globalCompositeOperation = 'screen';
+    for (let i = 0; i < ATMO.motes.length; i++) {
+      const m = ATMO.motes[i];
+      const fx = (((m.x + Math.sin(t * 0.19 + m.ph) * 0.02 + t * m.drift) % 1) + 1) % 1;
+      const fy = ((((m.y - t * m.sp) % 1) + 1) % 1) * 0.96;
+      const al = a * (0.28 + 0.72 * (0.5 + 0.5 * Math.sin(t * m.tw + m.ph * 2)));
+      const px = fx * w, py = fy * h;
+      ctx.globalAlpha = al * 0.55;
+      ctx.drawImage(SPR.glowGold, px - m.sz / 2, py - m.sz / 2, m.sz, m.sz);
+      ctx.globalAlpha = al;
+      ctx.fillStyle = 'rgba(255,244,214,1)';
+      ctx.beginPath(); ctx.arc(px, py, m.r, 0, 6.2832); ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  function drawDusk(ctx, w, h, t, a) {
+    ctx.save(); ctx.globalCompositeOperation = 'screen';
+    const br = 0.72 + 0.28 * Math.sin(t * 0.27);
+    const cx = 0.74 * w, cy = 0.12 * h, rr = 0.98 * w;
+    const g = ctx.createRadialGradient(cx, cy, 0, cx, cy, rr);
+    g.addColorStop(0, 'rgba(255,176,104,' + (0.28 * a * br).toFixed(4) + ')');
+    g.addColorStop(0.35, 'rgba(255,140,84,' + (0.13 * a * br).toFixed(4) + ')');
+    g.addColorStop(1, 'rgba(180,80,60,0)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, w, h * 0.75);
+    const hz = ctx.createLinearGradient(0, h * 0.36, 0, h * 0.72);
+    hz.addColorStop(0, 'rgba(255,150,92,0)');
+    hz.addColorStop(0.5, 'rgba(255,160,98,' + (0.10 * a).toFixed(4) + ')');
+    hz.addColorStop(1, 'rgba(255,150,92,0)');
+    ctx.fillStyle = hz; ctx.fillRect(0, h * 0.34, w, h * 0.4);
+    for (let i = 0; i < ATMO.embers.length; i++) {
+      const e = ATMO.embers[i];
+      const fy = ((((e.y - t * e.vy) % 1) + 1) % 1);
+      const fx = e.x + Math.sin(t * e.sf + e.ph) * (e.sw / w);
+      const fade = Math.sin(Math.min(1, Math.max(0, fy)) * Math.PI);
+      const fl = 0.45 + 0.55 * (0.5 + 0.5 * Math.sin(t * e.tw + e.ph * 3));
+      const al = a * fade * fl;
+      if (al < 0.01) continue;
+      const px = fx * w, py = fy * h;
+      ctx.globalAlpha = al * 0.9;
+      ctx.drawImage(SPR.glowAmber, px - e.sz, py - e.sz, e.sz * 2, e.sz * 2);
+      ctx.globalAlpha = Math.min(1, al * 1.2);
+      ctx.fillStyle = 'rgba(255,214,150,1)';
+      ctx.beginPath(); ctx.arc(px, py, 1.0 + e.sz * 0.06, 0, 6.2832); ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  function drawNight(ctx, w, h, t, a) {
+    ctx.save(); ctx.globalCompositeOperation = 'screen';
+    // amber lantern pulse on the three hanging lanterns
+    for (let i = 0; i < LANTERNS.length; i++) {
+      const L = LANTERNS[i];
+      const pulse = 0.62 + 0.26 * Math.sin(t * 1.45 + L[3]) + 0.12 * Math.sin(t * 3.3 + L[3] * 2.1);
+      const px = L[0] * w, py = L[1] * h, r = L[2];
+      const gr = ctx.createRadialGradient(px, py, 0, px, py, r);
+      gr.addColorStop(0, 'rgba(255,206,130,' + (0.42 * a * pulse).toFixed(4) + ')');
+      gr.addColorStop(0.4, 'rgba(255,168,86,' + (0.16 * a * pulse).toFixed(4) + ')');
+      gr.addColorStop(1, 'rgba(255,140,70,0)');
+      ctx.globalAlpha = 1; ctx.fillStyle = gr;
+      ctx.beginPath(); ctx.arc(px, py, r, 0, 6.2832); ctx.fill();
+      ctx.globalAlpha = a * pulse * 0.9;
+      ctx.drawImage(SPR.glowAmber, px - r * 0.28, py - r * 0.28, r * 0.56, r * 0.56);
+    }
+    // gentle pulses along the festoon string lights
+    for (let i = 0; i < BULBS.length; i++) {
+      const b = BULBS[i];
+      const pulse = 0.5 + 0.5 * Math.sin(t * 1.1 + i * 1.37);
+      const px = b[0] * w, py = b[1] * h, s = 16 + pulse * 8;
+      ctx.globalAlpha = a * (0.26 + 0.4 * pulse);
+      ctx.drawImage(SPR.glowGold, px - s / 2, py - s / 2, s, s);
+    }
+    // needle-sparkle twinkling stars in the sky
+    for (let i = 0; i < ATMO.twinkles.length; i++) {
+      const s = ATMO.twinkles[i];
+      const p = ((t / s.per + s.ph) % 1 + 1) % 1;
+      const tw = Math.pow(Math.abs(Math.sin(p * Math.PI)), 14);
+      const al = a * (0.1 + 0.9 * tw) * s.b;
+      if (al < 0.02) continue;
+      const px = s.x * w, py = s.y * h, sz = s.sz * (0.72 + 0.5 * tw);
+      ctx.globalAlpha = Math.min(1, al);
+      ctx.save(); ctx.translate(px, py); ctx.rotate(Math.sin(t * 0.1 + i) * 0.14); ctx.drawImage(SPR.sparkWhite, -sz, -sz, sz * 2, sz * 2); ctx.restore();
+    }
+    // organic glowing fireflies drifting around the arches & olive trees
+    for (let i = 0; i < ATMO.flies.length; i++) {
+      const f = ATMO.flies[i];
+      const fx = f.hx + Math.sin(t * f.s1 + f.p1) * f.ax + Math.sin(t * f.s2 + f.p2) * f.ax * 0.45;
+      const fy = f.hy + Math.sin(t * f.s3 + f.p3) * f.ay + Math.cos(t * f.s4 + f.p4) * f.ay * 0.4;
+      const blink = 0.12 + 0.88 * Math.pow(0.5 + 0.5 * Math.sin(t * f.bf + f.ph), 2.2);
+      const px = fx * w, py = fy * h;
+      const s = f.sz * (0.82 + 0.18 * blink);
+      ctx.globalAlpha = a * blink * 0.9;
+      ctx.drawImage(SPR.glowFirefly, px - s / 2, py - s / 2, s, s);
+      ctx.globalAlpha = a * blink;
+      ctx.fillStyle = 'rgba(255,248,200,1)';
+      ctx.beginPath(); ctx.arc(px, py, 1.25, 0, 6.2832); ctx.fill();
+    }
+    ctx.restore();
+    // occasional delicate shooting star across the midnight watercolour sky
+    if (ATMO.shoot) {
+      const s = ATMO.shoot; const p = s.t / s.dur;
+      if (p >= 1) ATMO.shoot = null;
+      else {
+        ctx.save(); ctx.globalCompositeOperation = 'screen';
+        const e = 1 - Math.pow(1 - p, 2);
+        const hx = s.x0 + (s.x1 - s.x0) * e, hy = s.y0 + (s.y1 - s.y0) * e;
+        const dx = s.x1 - s.x0, dy = s.y1 - s.y0, dl = Math.hypot(dx, dy) || 1;
+        const ux = dx / dl, uy = dy / dl;
+        const tail = s.tail * (0.4 + 0.6 * Math.min(1, p * 2.2));
+        const tx = hx - ux * tail, ty = hy - uy * tail;
+        const env = Math.sin(Math.min(1, p * 1.1) * Math.PI);
+        const lg = ctx.createLinearGradient(hx, hy, tx, ty);
+        lg.addColorStop(0, 'rgba(255,250,236,' + (0.95 * env).toFixed(4) + ')');
+        lg.addColorStop(0.35, 'rgba(255,236,196,' + (0.5 * env).toFixed(4) + ')');
+        lg.addColorStop(1, 'rgba(255,230,180,0)');
+        ctx.strokeStyle = lg; ctx.lineCap = 'round';
+        ctx.lineWidth = 4.4; ctx.globalAlpha = 0.3; ctx.beginPath(); ctx.moveTo(hx, hy); ctx.lineTo(tx, ty); ctx.stroke();
+        ctx.lineWidth = 1.55; ctx.globalAlpha = 1; ctx.beginPath(); ctx.moveTo(hx, hy); ctx.lineTo(tx, ty); ctx.stroke();
+        ctx.globalAlpha = Math.min(1, env); ctx.drawImage(SPR.sparkWhite, hx - 15, hy - 15, 30, 30);
+        ctx.restore();
+      }
+    }
+  }
+
+  function startShootingStar() {
+    const paths = [
+      [0.10, 0.07, 0.60, 0.215],
+      [0.62, 0.06, 0.06, 0.24],
+      [0.20, 0.04, 0.66, 0.17]
+    ];
+    const pick = paths[ATMO.shootCount % paths.length];
+    ATMO.shoot = { t: 0, dur: 1.15, x0: pick[0] * ATMO.w, y0: pick[1] * ATMO.h, x1: pick[2] * ATMO.w, y1: pick[3] * ATMO.h, tail: 122 };
+    ATMO.shootCount++;
+    ATMO.nextShoot = ATMO.t + 5.5 + Math.random() * 3.5;
+  }
+
+  function addTapSparks(x, y) {
+    if (!RM_OK()) return;
+    const n = 7;
+    ATMO.tapCount += n; FX.taps++;
+    for (let i = 0; i < n; i++) {
+      const ang = (i / n) * 6.2832 + Math.random() * 0.6;
+      const rad = i === 0 ? 0 : 6 + Math.random() * 20;
+      ATMO.tapSparks.push({
+        x: x + Math.cos(ang) * rad, y: y + Math.sin(ang) * rad,
+        age: -Math.random() * 0.1, life: 0.62 + Math.random() * 0.45,
+        size: 7 + Math.random() * 8, dx: (Math.random() - 0.5) * 16, dy: -6 - Math.random() * 14,
+        rot: (Math.random() - 0.5) * 0.5
+      });
+    }
+  }
+  function drawTapSparks(ctx, dt) {
+    if (!ATMO.tapSparks.length) return;
+    ctx.save(); ctx.globalCompositeOperation = 'screen';
+    for (let i = ATMO.tapSparks.length - 1; i >= 0; i--) {
+      const s = ATMO.tapSparks[i]; s.age += dt;
+      if (s.age >= s.life) { ATMO.tapSparks.splice(i, 1); continue; }
+      if (s.age < 0) continue;
+      const p = s.age / s.life;
+      const env = p < 0.2 ? p / 0.2 : Math.pow(1 - (p - 0.2) / 0.8, 1.8);
+      const px = s.x + s.dx * p, py = s.y + s.dy * p - 4 * p;
+      const sz = s.size * (0.5 + 0.5 * Math.min(1, p / 0.2));
+      ctx.globalAlpha = env;
+      ctx.save(); ctx.translate(px, py); ctx.rotate(s.rot); ctx.drawImage(SPR.sparkGold, -sz, -sz, sz * 2, sz * 2); ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  function atmoLoop(now) {
+    if (!ATMO.running) return;
+    ATMO.raf = requestAnimationFrame(atmoLoop);
+    if (!ATMO.last) ATMO.last = now;
+    const dtRaw = (now - ATMO.last) / 1000; ATMO.last = now;
+    if (document.hidden || !ATMO.inView) return;
+    const dt = Math.min(0.05, dtRaw > 0 ? dtRaw : 0.016);
+    ATMO.t += dt;
+    const t = ATMO.t;
+    const k = Math.min(1, dt * 2.4);
+    ATMO.wD += ((N.mood === 'day' ? 1 : 0) - ATMO.wD) * k;
+    ATMO.wK += ((N.mood === 'dusk' ? 1 : 0) - ATMO.wK) * k;
+    ATMO.wN += ((N.mood === 'night' ? 1 : 0) - ATMO.wN) * k;
+    const ctx = actx, w = ATMO.w, h = ATMO.h;
+    ctx.setTransform(ATMO.dpr, 0, 0, ATMO.dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    if (ATMO.wD > 0.015) drawDay(ctx, w, h, t, ATMO.wD);
+    if (ATMO.wK > 0.015) drawDusk(ctx, w, h, t, ATMO.wK);
+    if (ATMO.wN > 0.015) drawNight(ctx, w, h, t, ATMO.wN);
+    if (ATMO.wN > 0.55 && !ATMO.shoot && t > ATMO.nextShoot) startShootingStar();
+    if (ATMO.shoot) ATMO.shoot.t += dt;
+    drawTapSparks(ctx, dt);
+    ATMO.frames++;
+    if (ATMO.wD > 0.5) ATMO.modeFrames.day++;
+    if (ATMO.wK > 0.5) ATMO.modeFrames.dusk++;
+    if (ATMO.wN > 0.5) ATMO.modeFrames.night++;
+  }
+  function startAtmo() {
+    if (!RM_OK()) return;
+    if (!ATMO.running) { setupAtmo(); ATMO.running = true; ATMO.last = 0; ATMO.raf = requestAnimationFrame(atmoLoop); }
+  }
+  function stopAtmo() {
+    ATMO.running = false;
+    if (ATMO.raf) cancelAnimationFrame(ATMO.raf); ATMO.raf = 0;
+    ATMO.shoot = null; ATMO.tapSparks = [];
+    if (actx && ATMO.w) { actx.setTransform(ATMO.dpr, 0, 0, ATMO.dpr, 0, 0); actx.clearRect(0, 0, ATMO.w, ATMO.h); }
+  }
+  new IntersectionObserver(entries => { entries.forEach(en => { ATMO.inView = en.isIntersecting; }); }, { threshold: 0.01 }).observe(heroEl);
+  heroEl.addEventListener('pointerdown', e => {
+    if (!N.opened) return;
+    if (e.target && e.target.closest && e.target.closest('a')) return;
+    const r = atmoCanvas.getBoundingClientRect();
+    addTapSparks(e.clientX - r.left, e.clientY - r.top);
+    if (!ATMO.running && RM_OK()) startAtmo();
+  });
+
+  /* ---------- subtle multi-layer scroll parallax ---------- */
+  function updateParallax() {
+    if (!heroArtEl || !heroCopyEl) return;
+    if (RM && RM.matches) {
+      heroArtEl.style.translate = ''; heroArtEl.style.scale = ''; heroCopyEl.style.setProperty('--py', '0px');
+      return;
+    }
+    const y = window.scrollY || window.pageYOffset || 0;
+    const h = heroEl.offsetHeight || window.innerHeight;
+    if (y > h + 60) return;
+    const p = Math.max(0, Math.min(1, y / h));
+    heroArtEl.style.translate = '0 ' + (y * 0.16).toFixed(2) + 'px';
+    heroArtEl.style.scale = (1 + p * 0.035).toFixed(4);
+    heroCopyEl.style.setProperty('--py', (-y * 0.115).toFixed(2) + 'px');
+  }
+
+  /* ============================================================
+     3 · Foil glitter on the scratch-off date medallion
+     ============================================================ */
+  const foilFx = $('#foilFx');
+  const ffxCtx = foilFx.getContext('2d');
+  const FOIL = { w: 0, h: 0, dpr: 1, running: false, raf: 0, last: 0, t: 0, frames: 0, parts: [], rings: [], spawned: 0, bursts: 0, alive: 0 };
+
+  function sizeFoilFx() {
+    const w = foilFx.offsetWidth, h = foilFx.offsetHeight;
+    if (!w || !h) return;
+    FOIL.dpr = Math.min(window.devicePixelRatio || 1, 2) || 1;
+    FOIL.w = w; FOIL.h = h;
+    foilFx.width = Math.round(FOIL.w * FOIL.dpr); foilFx.height = Math.round(FOIL.h * FOIL.dpr);
+    ffxCtx.setTransform(FOIL.dpr, 0, 0, FOIL.dpr, 0, 0);
+  }
+  function startFoilFx() {
+    if (FOIL.running) return;
+    FOIL.running = true; FOIL.last = 0; FOIL.raf = requestAnimationFrame(foilFxLoop);
+  }
+  function clearFoilFx() {
+    FOIL.parts.length = 0; FOIL.rings.length = 0; FOIL.alive = 0;
+    if (FOIL.running) { FOIL.running = false; if (FOIL.raf) cancelAnimationFrame(FOIL.raf); FOIL.raf = 0; }
+    if (FOIL.w) { ffxCtx.setTransform(FOIL.dpr, 0, 0, FOIL.dpr, 0, 0); ffxCtx.clearRect(0, 0, FOIL.w, FOIL.h); }
+  }
+  function pushFoilPart(q) {
+    if (FOIL.parts.length > 170) FOIL.parts.shift();
+    FOIL.parts.push(q); FOIL.spawned++;
+  }
+  function emitFoilGlitter(e, n) {
+    if (!RM_OK()) return;
+    if (!FOIL.w) sizeFoilFx();
+    if (!FOIL.w) return;
+    const r = foilFx.getBoundingClientRect();
+    const gx = e.clientX - r.left, gy = e.clientY - r.top;
+    for (let i = 0; i < n; i++) {
+      const a = Math.random() * 6.2832, sp = 14 + Math.random() * 52;
+      const star = Math.random() < 0.55;
+      pushFoilPart({
+        x: gx + (Math.random() - 0.5) * 16, y: gy + (Math.random() - 0.5) * 16,
+        vx: Math.cos(a) * sp, vy: Math.sin(a) * sp - 40, age: 0,
+        life: 0.85 + Math.random() * 0.65,
+        size: star ? 9 + Math.random() * 10 : 1.6 + Math.random() * 2.6,
+        rot: Math.random() * 6.28, vr: (Math.random() - 0.5) * 3,
+        star, grav: 36, sp1: Math.random() < 0.5 ? SPR.sparkAmber : SPR.sparkGold,
+        sp2: Math.random() < 0.5 ? SPR.dotAmber : SPR.dotGold
+      });
+    }
+    startFoilFx();
+  }
+  function foilRevealBurst() {
+    if (!RM_OK()) return;
+    if (!FOIL.w) sizeFoilFx();
+    if (!FOIL.w) return;
+    FOIL.bursts++;
+    const cx = FOIL.w / 2, cy = FOIL.h / 2;
+    const medR = Math.min(FOIL.w, FOIL.h) / 2 - 47;
+    FOIL.rings.push({ cx, cy, r0: medR * 0.74, r1: medR + 24, age: 0, life: 0.86, delay: 0 });
+    FOIL.rings.push({ cx, cy, r0: medR * 0.9, r1: medR + 12, age: 0, life: 0.64, delay: 0.09 });
+    for (let i = 0; i < 28; i++) {
+      const ang = (i / 28) * 6.2832 + Math.random() * 0.2, sp = 26 + Math.random() * 74;
+      pushFoilPart({
+        x: cx + Math.cos(ang) * medR * 0.94, y: cy + Math.sin(ang) * medR * 0.94,
+        vx: Math.cos(ang) * sp, vy: Math.sin(ang) * sp - 28, age: 0, life: 0.78 + Math.random() * 0.6,
+        size: 9 + Math.random() * 10, rot: Math.random() * 6.28, vr: (Math.random() - 0.5) * 2,
+        star: true, grav: 56, sp1: Math.random() < 0.55 ? SPR.sparkAmber : SPR.sparkGold, sp2: Math.random() < 0.5 ? SPR.dotAmber : SPR.dotGold
+      });
+    }
+    for (let i = 0; i < 46; i++) {
+      const ang = Math.random() * 6.2832, rr = Math.sqrt(Math.random()) * medR * 0.95;
+      const star = Math.random() < 0.34;
+      pushFoilPart({
+        x: cx + Math.cos(ang) * rr, y: cy + Math.sin(ang) * rr - 10,
+        vx: (Math.random() - 0.5) * 48, vy: -32 + Math.random() * 46, age: 0, life: 1.0 + Math.random() * 0.85,
+        size: star ? 5 + Math.random() * 6 : 1.3 + Math.random() * 2.3,
+        rot: Math.random() * 6.28, vr: (Math.random() - 0.5) * 4,
+        star, grav: 64, sp1: Math.random() < 0.5 ? SPR.sparkAmber : SPR.sparkGold, sp2: Math.random() < 0.5 ? SPR.dotAmber : SPR.dotGold
+      });
+    }
+    startFoilFx();
+  }
+  function foilFxLoop(now) {
+    if (!FOIL.running) return;
+    FOIL.raf = requestAnimationFrame(foilFxLoop);
+    if (!FOIL.last) FOIL.last = now;
+    const dt = Math.min(0.05, (now - FOIL.last) / 1000) || 0.016; FOIL.last = now; FOIL.t += dt;
+    const ctx = ffxCtx, w = FOIL.w, h = FOIL.h;
+    ctx.setTransform(FOIL.dpr, 0, 0, FOIL.dpr, 0, 0);
+    ctx.clearRect(0, 0, w, h);
+    let alive = 0;
+    ctx.save();
+    ctx.globalCompositeOperation = 'screen';
+    for (let i = FOIL.rings.length - 1; i >= 0; i--) {
+      const R = FOIL.rings[i]; R.age += dt;
+      const p = (R.age - R.delay) / R.life;
+      if (p >= 1) { FOIL.rings.splice(i, 1); continue; }
+      if (p < 0) { alive++; continue; }
+      const e = 1 - Math.pow(1 - p, 3);
+      const rad = R.r0 + (R.r1 - R.r0) * e;
+      const al = Math.pow(1 - p, 1.5);
+      const g = ctx.createRadialGradient(R.cx, R.cy, rad * 0.8, R.cx, R.cy, rad * 1.13);
+      g.addColorStop(0, 'rgba(255,228,168,0)');
+      g.addColorStop(0.78, 'rgba(255,226,164,' + (0.3 * al) + ')');
+      g.addColorStop(0.9, 'rgba(255,246,214,' + (0.85 * al) + ')');
+      g.addColorStop(1, 'rgba(255,226,164,0)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(R.cx, R.cy, rad * 1.13, 0, 6.2832); ctx.fill();
+      ctx.strokeStyle = 'rgba(255,246,216,' + (0.8 * al) + ')'; ctx.lineWidth = 0.9 + 0.9 * (1 - p);
+      ctx.beginPath(); ctx.arc(R.cx, R.cy, rad, 0, 6.2832); ctx.stroke();
+      alive++;
+    }
+    // gold-foil glitter flakes keep their warm amber body on both terracotta and ivory
+    ctx.globalCompositeOperation = 'source-over';
+    for (let i = FOIL.parts.length - 1; i >= 0; i--) {
+      const q = FOIL.parts[i]; q.age += dt;
+      if (q.age >= q.life) { FOIL.parts.splice(i, 1); continue; }
+      const drag = Math.pow(0.9, dt * 60);
+      q.vx *= drag; q.vy = q.vy * drag + q.grav * dt;
+      q.x += q.vx * dt; q.y += q.vy * dt; q.rot += q.vr * dt;
+      const p = q.age / q.life;
+      const env = p < 0.16 ? p / 0.16 : Math.pow(1 - (p - 0.16) / 0.84, 1.15);
+      const tw = 0.72 + 0.28 * Math.sin(q.age * 26 + i * 2.1);
+      const al = env * tw;
+      ctx.globalAlpha = al;
+      if (q.star) {
+        const s = q.size * (0.62 + 0.38 * env);
+        ctx.globalAlpha = Math.min(1, al * 0.75);
+        ctx.drawImage(q.sp2, q.x - s * 1.5, q.y - s * 1.5, s * 3, s * 3);
+        ctx.globalAlpha = Math.min(1, al * 1.1);
+        ctx.save(); ctx.translate(q.x, q.y); ctx.rotate(q.rot * 0.4); ctx.drawImage(q.sp1, -s, -s, s * 2, s * 2); ctx.restore();
+      } else {
+        const s = q.size;
+        ctx.drawImage(q.sp2, q.x - s * 2.8, q.y - s * 2.8, s * 5.6, s * 5.6);
+        ctx.globalAlpha = Math.min(1, al * 1.15);
+        ctx.fillStyle = 'rgba(240,180,96,1)';
+        ctx.beginPath(); ctx.arc(q.x, q.y, s * 0.8, 0, 6.2832); ctx.fill();
+      }
+      alive++;
+    }
+    ctx.restore();
+    FOIL.alive = alive; FOIL.frames++;
+    if (!alive) { ctx.clearRect(0, 0, w, h); FOIL.running = false; }
+  }
+
+  /* ============================================================
+     4 · Tactile micro-interactions
+     ============================================================ */
+  function makeRipple(el, e, cls) {
+    if (!RM_OK()) return;
+    const r = el.getBoundingClientRect();
+    const x = (e && e.clientX != null) ? e.clientX - r.left : r.width / 2;
+    const y = (e && e.clientY != null) ? e.clientY - r.top : r.height / 2;
+    const size = Math.max(r.width, r.height) * 1.9;
+    const sp = document.createElement('span');
+    sp.className = 'ripple' + (cls ? ' ' + cls : '');
+    sp.style.width = sp.style.height = Math.round(size) + 'px';
+    sp.style.left = x.toFixed(1) + 'px'; sp.style.top = y.toFixed(1) + 'px';
+    el.appendChild(sp);
+    FX.ripples++;
+    setTimeout(() => { if (sp.parentNode) sp.parentNode.removeChild(sp); }, 780);
+  }
+  moodBtns.forEach(b => b.addEventListener('click', e => {
+    makeRipple(b, e);
+    b.classList.remove('burst'); void b.offsetWidth; b.classList.add('burst');
+    setTimeout(() => b.classList.remove('burst'), 720);
+  }));
+  tlItems.forEach(it => it.addEventListener('click', e => {
+    makeRipple(it, e, 'ripple--amber');
+    it.classList.remove('pulsing'); void it.offsetWidth; it.classList.add('pulsing');
+    setTimeout(() => it.classList.remove('pulsing'), 820);
+  }));
+
+  // specular foil highlight on the 3D flip cards (pointer tilt on desktop + gentle sweep on flip)
+  $$('.flip').forEach(card => {
+    card.addEventListener('pointermove', e => {
+      if (e.pointerType === 'touch') return;
+      const r = card.getBoundingClientRect();
+      const gx = Math.max(0, Math.min(100, (e.clientX - r.left) / r.width * 100));
+      const gy = Math.max(0, Math.min(100, (e.clientY - r.top) / r.height * 100));
+      card.style.setProperty('--gx', gx.toFixed(1) + '%');
+      card.style.setProperty('--gy', gy.toFixed(1) + '%');
+    });
+    card.addEventListener('click', () => {
+      if (!RM_OK()) return;
+      card.classList.remove('flashing'); void card.offsetWidth; card.classList.add('flashing');
+      clearTimeout(card._flashT);
+      card._flashT = setTimeout(() => card.classList.remove('flashing'), 1020);
+    });
+  });
+
+  // per-row stagger indices
+  $$('.story-item').forEach((el, i) => el.style.setProperty('--i', i));
+  $$('.tl-item').forEach((el, i) => el.style.setProperty('--i', i));
+
+  // react to OS motion preference changes
+  if (RM) {
+    const onPref = () => {
+      if (RM.matches) { stopAtmo(); updateParallax(); }
+      else if (N.opened) startAtmo();
+    };
+    if (RM.addEventListener) RM.addEventListener('change', onPref);
+    else if (RM.addListener) RM.addListener(onPref);
+  }
+
+  /* ---------- Init ---------- */
+  function initAfterOpen() {
+    setMood('day');
+    paintFoil();
+    sizeFoilFx();
+    updateCountdown();
+    // hero image is already decoded behind the gate; just refresh scratch geometry
+    requestAnimationFrame(() => { if (!scratch.revealed) paintFoil(); sizeFoilFx(); });
+    startAtmo();
+    updateParallax();
+  }
+  applyLang('en');
+  // Paint foil early so the medallion is ready when scrolled to
+  window.addEventListener('load', () => { if (!scratch.revealed) paintFoil(); sizeFoilFx(); sizeSealFx(); });
+
+  /* ---------- Debug / QA hooks ---------- */
+  window.__n12 = {
+    state: () => ({
+      lang: N.lang, mood: N.mood, opened: N.opened, pinned: N.pinned, rowPinned: N.rowPinned,
+      scratched: +scratch.value.toFixed(3), revealed: scratch.revealed, rsvp: N.rsvp,
+      countdown: { d: cd.d, h: cd.h, m: cd.m, s: cd.s, done: cd.done },
+      scratchCanvas: [canvas.width, canvas.height],
+      sealBurst: { fired: SEAL.fired, frames: SEAL.frames, particles: SEAL.parts.length, alive: SEAL.alive, running: SEAL.running },
+      atmo: {
+        running: ATMO.running, frames: ATMO.frames, w: ATMO.w, h: ATMO.h, inView: ATMO.inView,
+        wD: +ATMO.wD.toFixed(3), wK: +ATMO.wK.toFixed(3), wN: +ATMO.wN.toFixed(3),
+        shootCount: ATMO.shootCount, shooting: !!ATMO.shoot, shootP: ATMO.shoot ? +(ATMO.shoot.t / ATMO.shoot.dur).toFixed(3) : null, tapSparks: ATMO.tapCount,
+        modeFrames: { day: ATMO.modeFrames.day, dusk: ATMO.modeFrames.dusk, night: ATMO.modeFrames.night }
+      },
+      glitter: { active: FOIL.running, frames: FOIL.frames, spawned: FOIL.spawned, bursts: FOIL.bursts, alive: FOIL.alive, w: FOIL.w, h: FOIL.h },
+      fx: { ripples: FX.ripples, taps: FX.taps }
+    }),
+    setLang: applyLang,
+    setMood: (m, manual) => setMood(m, { manual: manual !== false }),
+    openGate: openGate,
+    revealScratch: revealScratch,
+    resetScratch: resetScratch,
+    ics: buildIcs,
+    dicts: I18N
+  };
+})();
+</script>
+</body>
+</html>
